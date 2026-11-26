@@ -1,0 +1,161 @@
+# MineZcash pool directory seed. Listed, not endorsed.
+# Every field that can change has a `verified` flag in `checks`:
+#   true  = confirmed from the pool's own page on `checked_on`
+#   false = not confirmed yet ([verify] on the site)
+# `share_snapshot` is pool-reported hashrate share from equihash.com/pools on 2026-11-25. It's a snapshot, not live.
+# Sources and quotes: docs/RESEARCH-NOTES.md
+schema_version: 1
+checked_on: 2026-11-25
+network:
+  algorithm: "Equihash (200,9)"
+  block_time_seconds: 25          # NU7 / ZIP 218, verified
+  block_subsidy_zec: 0.520833     # derived from the ZIP 218 formula
+  miner_share_of_subsidy: 0.80    # ZIP 1016, verified
+
+pools:
+  # ---- Pools that don't require accounts or KYC ----
+  - id: zecminingpool
+    name: Zec Mining Pool
+    url: https://zecminingpool.com/
+    account_required: false
+    login: "address.worker (t1 or u1)"
+    shielded_payouts: "shielded coinbase; u1 addresses get shielded payouts"
+    scheme: [PPS]
+    fee: "0.1%"
+    min_payout_zec: 0.01
+    payout_frequency: hourly
+    stratum: ["stratum+tcp://pool.zecminingpool.com:3334"]
+    regions: []                    # not verified
+    tor_friendly: null             # not verified
+    share_snapshot: "~2.0%"
+    notes: "Newer pool (blocks since March 2026). Page figures dated 2026-10-22."
+    checks: {account_required: true, shielded_payouts: true, fee: true, min_payout: true, stratum: true, regions: false, tor_friendly: false}
+
+  - id: sluicey
+    name: Sluicey
+    url: https://sluicey.xyz/
+    account_required: false
+    login: "registered unified address (Orchard receiver) as the stratum username; email optional for alerts"
+    shielded_payouts: "paid directly in a ZIP-213 shielded coinbase (Ironwood); t1 workers are not paid"
+    scheme: [TIDES]
+    fee: "0.75%"                   # from equihash.com, not Sluicey's own page
+    min_payout_zec: null           # paid in the coinbase, no pool-held balance
+    payout_frequency: "per block found"
+    stratum: ["stratum+tcp://sluicey.xyz:3333"]
+    regions: [US]                  # per equihash.com, not verified on the pool's site
+    tor_friendly: null
+    share_snapshot: "~4.8%"
+    notes: "Non-custodial coinbase payouts. Newer pool."
+    checks: {account_required: true, shielded_payouts: true, fee: false, min_payout: true, stratum: true, regions: false, tor_friendly: false}
+
+  - id: 2miners
+    name: 2Miners
+    url: https://2miners.com/zec-mining-pool
+    account_required: false        # "No registration needed."
+    login: "wallet address (+ .worker)"
+    shielded_payouts: "t1 shown in the pool's own example; u1/shielded support not verified"
+    scheme: [PPLNS, SOLO]
+    fee: "1% (solo 1.5%)"
+    min_payout_zec: 0.1
+    payout_frequency: "every 2 hours"
+    stratum:
+      - "stratum+tcp://zec.2miners.com:1010"
+      - "stratum+tcp://us-zec.2miners.com:1010"
+      - "stratum+tcp://asia-zec.2miners.com:1010"
+      - "ssl: zec.2miners.com:11010"
+    regions: [EU, US, Asia]
+    tor_friendly: null
+    share_snapshot: "~4.0%"
+    checks: {account_required: true, shielded_payouts: false, fee: true, min_payout: true, stratum: true, regions: true, tor_friendly: false}
+
+  - id: kryptex
+    name: Kryptex
+    url: https://pool.kryptex.com/zec
+    account_required: false        # "wallet/worker or username/worker"; an account is only for BTC/USDT payouts
+    login: "wallet/worker"
+    shielded_payouts: null
+    scheme: [PPS+, SOLO]
+    fee: "3% (solo 1.5%)"
+    min_payout_zec: 0.025
+    stratum: ["zec.kryptex.network:7042", "zec-us.kryptex.network:7042", "zec-eu.kryptex.network:7042"]
+    regions: [Global, EU, NA, SA, SG, HK, RU, AE]
+    tor_friendly: null
+    share_snapshot: "~0.8%"
+    checks: {account_required: true, shielded_payouts: false, fee: true, min_payout: true, stratum: true, regions: true, tor_friendly: false}
+
+  - id: grandpool
+    name: Grand Pool
+    url: https://grandpool.io/pools/zcash
+    account_required: false        # WALLET.WORKER, no signup step in the guide
+    login: "WALLET.WORKER (worker name required)"
+    shielded_payouts: null
+    scheme: [PPLNS, SOLO]
+    fee: "0%"
+    min_payout_zec: 0.01
+    stratum: ["stratum+tcp://fr.grandpool.io:2050", "stratum+tcp://kz.grandpool.io:2050", "stratum+tcp://us.grandpool.io:2050"]
+    regions: [FR, KZ, US]
+    tor_friendly: null
+    share_snapshot: "~0.2%"
+    checks: {account_required: true, shielded_payouts: false, fee: true, min_payout: true, stratum: true, regions: true, tor_friendly: false}
+
+  # ---- Account required (listed for completeness) ----
+  - id: viabtc
+    name: ViaBTC
+    url: https://www.viabtc.com/
+    account_required: true         # site has Sign up / Log in; ZEC page not reachable by script
+    scheme: [PPS+, PPLNS]
+    fee: "2-4%"
+    min_payout_zec: 0.001
+    share_snapshot: "~29.3%"
+    checks: {account_required: false, shielded_payouts: false, fee: false, min_payout: false, stratum: false}
+  - id: f2pool
+    name: F2Pool
+    url: https://f2pool.io/mining/guides/how-to-mine-zcash/
+    account_required: true         # "Sign up for an f2pool account" + registered payout address
+    scheme: [PPS, PPS+]
+    fee: "3%"
+    min_payout_zec: 0.1
+    stratum: ["stratum+tcp://zec.f2pool.com:3357"]
+    share_snapshot: "~14.1%"
+    checks: {account_required: true, shielded_payouts: false, fee: false, min_payout: true, stratum: true}
+  - id: luxor
+    name: Luxor
+    url: https://luxor.tech/mining/coins/zec
+    account_required: true         # setup goes through their mining dashboard sign-in
+    scheme: [FPPS]
+    fee: "3%"
+    stratum: ["stratum+tcp://zec.global.luxor.tech:700"]
+    share_snapshot: "~12.2%"
+    checks: {account_required: true, shielded_payouts: false, fee: true, min_payout: false, stratum: true}
+  - id: antpool
+    name: AntPool
+    url: https://www.antpool.com/
+    account_required: true         # not verified (JS-only page)
+    scheme: [PPS, PPLNS, PPS+]
+    fee: "0-3%"
+    share_snapshot: "~5.3%"
+    checks: {account_required: false, shielded_payouts: false, fee: false, min_payout: false, stratum: false}
+  - id: mining-dutch
+    name: Mining-Dutch
+    url: https://www.mining-dutch.nl/pools/zcash.php
+    account_required: true         # Sign Up; payout threshold set on the account's Wallets page
+    scheme: [D-PPS, PROP, PPLNS, SOLO]
+    fee: "D-PPS 1.5%, PROP/PPLNS 1%, SOLO 0.5%"
+    share_snapshot: "~0.2%"
+    checks: {account_required: true, shielded_payouts: false, fee: true, min_payout: false, stratum: false}
+  - id: coolmine
+    name: CoolMine (ZEC + WEC merged mining)
+    url: https://coolmine.top/pools/zecwec/pplns
+    account_required: true         # "Create or sign in to your CoolMine account"
+    scheme: [PPLNS]
+    fee: "0%"
+    min_payout_zec: 0.01
+    checks: {account_required: true, shielded_payouts: false, fee: true, min_payout: true, stratum: false}
+
+solo:
+  - id: own-node
+    name: Your own node (e.g. Zebra)
+    url: https://zfnd.org/
+    account_required: false
+    shielded_payouts: "can mine to a shielded coinbase (ZIP 213)"
+    notes: "Pair with a stratum bridge. A Zakura Umbrel solo-mining app is planned as follow-on work."

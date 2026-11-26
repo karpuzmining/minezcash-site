@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mine Zcash — the permissionless way to acquire ZEC | minezcash.org</title>
+<meta name="description" content="A complete, independent guide to mining Zcash: hardware, pools, shielded payouts, profitability and hosting. Mining is permissionless acquisition, the foundation of the Zcash privacy stack.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<div class="topbar">NU7 is live: 25-second blocks and a per-block subsidy divided by three. Daily issuance is unchanged. <a href="#how">What changed for miners →</a></div>
+
+<nav class="main"><div class="wrap">
+  <a class="brand" href="#top">
+    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 11v18L20 38 4 29V11z" fill="#F3B724"/><path d="M13.5 13h13v3l-8.8 9H26.5v3h-13v-3l8.8-9H13.5z" fill="#0B0B0F"/><rect x="18.6" y="8.5" width="2.8" height="4.5" fill="#0B0B0F"/><rect x="18.6" y="28" width="2.8" height="4.5" fill="#0B0B0F"/></svg>
+    <div>minezcash<small>Permissionless ZEC</small></div>
+  </a>
+  <div class="nav-links">
+    <a href="#why">Why mine</a><a href="#account-free">Account-free pools</a><a href="#guide">Guide</a><a href="#hardware">Hardware</a><a href="#pools">Pools</a><a href="#calculator">Calculator</a><a href="#hosting">Hosting</a><a href="#faq">FAQ</a>
+    <a class="btn btn-gold" href="#guide">Start mining</a>
+  </div>
+  <button class="burger" aria-label="Menu">☰</button>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow gold">The Zcash miner's guide</div>
+        <h1 style="margin-top:18px">Private money starts with <em>permissionless</em> coins.</h1>
+        <p class="sub">Mining is how you earn ZEC independently, without an exchange or anyone's approval, and it can be done from home. There are two equal paths. <b style="color:#fff">Pool mining on pools that don't require accounts or KYC</b> gives steady payouts, with your address as the username. <b style="color:#fff">Solo mining</b> on your own node keeps every step under your control. Either way, the coins come straight from the protocol, and that's where Zcash privacy begins.</p>
+        <div class="ctas">
+          <a class="btn btn-gold" href="#account-free">Mine on an account-free pool →</a>
+          <a class="btn btn-ghost" href="#step-path">Go solo with your own node</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="eyebrow" style="color:#9e99a3;margin-bottom:16px">Two paths to permissionless ZEC</div>
+        <div class="hero-paths">
+          <div class="hp"><div class="t"><span class="pill">Path 1</span><b>Account-free pool mining</b></div>
+            <ol><li>Plug in an Equihash ASIC</li><li>Stratum URL + <b>your address as the username</b></li><li>No signup, no email, no ID</li><li>Steady, automatic payouts to your address</li></ol></div>
+          <div class="hp"><div class="t"><span class="pill o">Path 2</span><b>Solo mining, your own node</b></div>
+            <ol><li>Run a Zebra full node</li><li>Point your ASIC at your own stratum bridge</li><li>Mine to a <b>shielded coinbase</b> you control</li><li>Rare, whole-block rewards, no pool at all</li></ol></div>
+        </div>
+        <div class="addr-note"><b>Your payout address matters.</b> Where the pool supports it, use a unified (u1…) address for shielded payouts. Otherwise, shield each transparent payout promptly.</div>
+        <div class="cap">Either way: coins with no purchase history, private from the start.</div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><div class="v">Equihash<small>200,9</small></div><div class="k">Proof-of-work</div></div>
+      <div class="stat"><div class="v">0.5208<small>ZEC</small></div><div class="k">Block subsidy · 25s blocks</div></div>
+      <div class="stat"><div class="v">2<small>paths</small></div><div class="k">Account-free pool · solo node</div></div>
+      <div class="stat"><div class="v">0<small>accounts</small></div><div class="k">Needed on account-free pools</div></div>
+      <div class="stat"><div class="v"><span class="ph">[live]</span></div><div class="k">Network hashrate</div></div>
+    </div>
+    <div class="stats-note">Protocol values follow ZIP 218 and ZIP 1016. "Account-free" pools are pools that don't require accounts or KYC: their own docs say your address is the login with no signup; see the directory. Network hashrate, difficulty and price will come from a live feed.</div>
+  </div>
+</header>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="why-head">
+      <div>
+        <div class="eyebrow">Why mining matters</div>
+        <h2 class="display" style="margin-top:14px">Privacy is only as strong as the way you got your coins.</h2>
+      </div>
+      <p class="lead">Shielded transactions hide sender, receiver and amount. But if every coin first passes through a KYC exchange, there's a permanent record of who got them. Mining is the on-ramp with no gatekeeper, whether you join a pool that doesn't require an account or KYC or mine solo on your own node.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F3B724" stroke-width="2"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <h3>Permissionless acquisition</h3>
+        <p>Nobody can refuse to sell you a block reward. On a pool that doesn't require an account, hardware, electricity and an address are all you need: no signup, no withdrawal approvals, no frozen accounts. Solo, you don't even need the pool.</p>
+      </div>
+      <div class="pillar">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F3B724" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+        <h3>Clean, shielded from issuance</h3>
+        <p>A growing set of pools pay to shielded addresses, and solo miners can mine straight to a shielded coinbase. If your pool only pays transparent, shield each payout promptly. Coins that are never transparent leave nothing on-chain to trace.</p>
+      </div>
+      <div class="pillar">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F3B724" stroke-width="2"><path d="M12 3 3 8v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div>
+        <h3>Security from many hands</h3>
+        <p>Every home miner on a smaller pool, or solo, makes block production harder to censor. Moving hashrate away from the two or three largest pools helps everyone.</p>
+      </div>
+    </div>
+    <div class="stack">
+      <div>
+        <div class="eyebrow gold">The Zcash privacy stack</div>
+        <h3 style="margin-top:12px">Mining sits at the bottom of the stack. Everything else builds on it.</h3>
+        <p>Zero-knowledge proofs protect what you do with ZEC. Account-free pool mining and solo mining protect how you got it. Without an open way in, privacy turns into a privilege someone else hands out.</p>
+      </div>
+      <div class="layers">
+        <div class="layer">Private payments &amp; memos <span>Wallets: Zodl, Zingo!, Zkool</span></div>
+        <div class="layer">Shielded pools <span>Sapling · Orchard → Ironwood</span></div>
+        <div class="layer">Zero-knowledge proofs <span>Halo 2, no trusted setup</span></div>
+        <div class="layer">Consensus &amp; issuance <span>Proof-of-work, Equihash</span></div>
+        <div class="layer base">Permissionless acquisition <span>Account-free pools · solo mining</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="eyebrow">How Zcash mining works</div>
+    <h2 class="caps" style="margin-top:14px">Memory-hard work. Fixed supply.</h2>
+    <p class="lead" style="margin-top:18px">Miners race to find an Equihash solution for the next block. The winner gets that block's subsidy and part of its fees. Total supply is capped at 21 million ZEC, and the subsidy halves about every four years.</p>
+    <div class="how-grid">
+      <div class="fact"><h4>Algorithm</h4><div class="big">Equihash <small>(200,9)</small></div><p>A memory-hard proof-of-work. Hashrate is measured in solutions per second (Sol/s, kSol/s).</p></div>
+      <div class="fact"><h4>Block time</h4><div class="big">25 <small>sec</small></div><p>Down from 75s since NU7 (block 3,543,405, Nov 2026). Halving intervals tripled to match.</p></div>
+      <div class="fact"><h4>Block subsidy</h4><div class="big">0.5208 <small>ZEC</small></div><p>1.5625 ZEC per 75s block after the Nov 2024 halving, divided by three under NU7. About 1,800 ZEC is issued per day.</p></div>
+      <div class="fact"><h4>Supply cap</h4><div class="big">21M <small>ZEC</small></div><p>Same cap as Bitcoin. NU7 left the four-year halving schedule unchanged.</p></div>
+    </div>
+    <div class="split">
+      <div class="panel">
+        <h3>Where each block's subsidy goes</h3>
+        <p style="color:#56525c;font-size:.95rem">Under ZIP 1016 (activated with NU6.1, Nov 2025), running until the third halving:</p>
+        <div class="bar"><div style="flex:80;background:var(--ink);color:var(--gold)">80% Miners</div><div style="flex:12;background:var(--gold);color:var(--ink)">12%</div><div style="flex:8;background:var(--sand-2);color:var(--ink)">8%</div></div>
+        <div class="legend"><span><i style="background:var(--ink)"></i>Miners</span><span><i style="background:var(--gold)"></i>Coinholder-Controlled Fund</span><span><i style="background:var(--sand-2)"></i>Zcash Community Grants</span></div>
+        <p style="color:#56525c;font-size:.88rem;margin-top:16px">The Deferred Dev Fund Lockbox created by NU6 (2024) seeded the coinholder fund: 78,750 ZEC went to a 2-of-3 key-holder multisig when NU6.1 activated. An Oct 2026 draft ZIP proposes redirecting the 8% ZCG stream. It's still under discussion.</p>
+      </div>
+      <div class="panel">
+        <h3>Fees after NU7</h3>
+        <ul class="ticks">
+          <li><b>Miners keep 40%</b> of each block's transaction fees.</li>
+          <li><b>60% goes into a reserve</b> under the Network Sustainability Mechanism (ZIP 235).</li>
+          <li>The reserve will be slowly reissued through future block rewards starting at block 8,939,664 (ZIP 237), expected around 2031.</li>
+          <li>The goal is a fee-funded security budget as subsidies keep halving.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="nokyc" id="account-free">
+  <div class="wrap">
+    <div class="eyebrow">Path 1 · Pools that don't require accounts or KYC</div>
+    <h2 class="display" style="margin-top:14px">Pool mining, without an account.</h2>
+    <p class="lead" style="margin-top:16px">For most home miners, a pool is the practical choice: one Z15 Pro might find a block on its own only rarely, but on a pool it earns a share of rewards continuously. A pool that doesn't require an account or KYC gives you steadier payouts without handing over an email, a phone number or an ID. Your ZEC address is your login.</p>
+
+    <div class="paths">
+      <div class="path dark"><span class="tag gold">Path 1</span><h3>Account-free pool</h3><p>Steadier payouts, nothing to sign up for. You trust the pool to count shares honestly and pay you. The best ones pay to shielded addresses or straight from a shielded coinbase.</p>
+        <ul><li>Address = username, worker name optional</li><li>Small, predictable payouts (hourly to daily)</li><li>Choose smaller pools to help decentralization</li></ul></div>
+      <div class="path"><span class="tag">Path 2</span><h3>Solo mining (your own node)</h3><p>Maximum sovereignty. No pool, no fee, and you build your own block templates. Income comes in whole blocks, so it's lumpy at home scale. <a href="#step-path" style="font-weight:600">See step 04 →</a></p>
+        <ul><li>Run Zebra plus a stratum bridge</li><li>Mine directly to a shielded coinbase</li><li>Best for larger fleets or patient miners</li></ul></div>
+    </div>
+
+    <h3 style="font-size:1.4rem;margin-top:56px">What makes a pool account-free</h3>
+    <div class="crit">
+      <div class="c"><h4>No signup, no email</h4><p>You connect and start hashing. No account form, no confirmation email, no phone number.</p></div>
+      <div class="c"><h4>Your address is your login</h4><p>The stratum username is your ZEC address (plus an optional .worker). Your stats page is looked up by that address.</p></div>
+      <div class="c"><h4>No ID, ever</h4><p>No identity checks to mine, to get paid, or when your balance grows.</p></div>
+      <div class="c"><h4>No withdrawal approvals</h4><p>Payouts go automatically to the address you mine with once you pass the threshold. Nobody has to "approve" them.</p></div>
+      <div class="c"><h4>Little or no custody</h4><p>Best case, the block's shielded coinbase pays you directly. Otherwise, look for low thresholds and frequent payouts so the pool holds as little as possible.</p></div>
+      <div class="c"><h4>Tor / VPN friendly</h4><p>Stratum and the dashboard should work over a VPN or Tor without being blocked. <span class="ph">[verify per pool]</span></p></div>
+    </div>
+
+    <div class="nk-grid">
+      <div class="box">
+        <h3>How to pick one</h3>
+        <ul class="ticks">
+          <li><b>Fee.</b> 0–3% is typical. A lower fee matters less than honest accounting and uptime.</li>
+          <li><b>Payout scheme.</b> <b>PPS / FPPS / PPS+</b> pays for every share, so income is steady and the pool carries the variance (usually a higher fee). <b>PPLNS / TIDES</b> pays from blocks the pool actually finds, so it varies with luck (usually a lower fee). <b>PROP</b> splits each round proportionally. <b>SOLO</b> on a pool pays you the whole block only when your machine finds it.</li>
+          <li><b>Minimum payout.</b> A lower threshold means less of your ZEC sits with the pool.</li>
+          <li><b>Shielded payout support.</b> Does it accept a u1 unified address, or pay from a shielded coinbase? If not, plan to shield.</li>
+          <li><b>Server regions.</b> Pick the closest stratum server for fewer stale shares.</li>
+          <li><b>Hashrate share and decentralization.</b> Prefer pools well under 25% of the network. Big enough to find blocks regularly, small enough not to concentrate power.</li>
+        </ul>
+      </div>
+      <div class="box red">
+        <h3>Red flags</h3>
+        <ul class="ticks">
+          <li>An account, email or ID is required before you can receive a payout</li>
+          <li>Withdrawals are "manual", need approval, or have rising limits</li>
+          <li>Payouts in another coin only, or a forced exchange/convert step</li>
+          <li>No public block list, payout history or per-address stats</li>
+          <li>Luck or fees that can't be checked against blocks on-chain</li>
+          <li>Very high thresholds, so the pool holds your coins for weeks</li>
+          <li>A single pool nearing 50% of network hashrate</li>
+          <li>Too-good-to-be-true fees on a brand-new pool with no track record</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="nk-grid">
+      <div class="box">
+        <h3>Connect in five steps</h3>
+        <ol class="connect">
+          <li><b>Create a shielded wallet</b> (Zodl, Zingo! or Zkool) and copy its <b>unified address (u1…)</b>. If your pool only accepts transparent, also generate a dedicated t1 address used only for mining.</li>
+          <li><b>Pick an account-free pool</b> from the <a href="#pools">directory</a>, ideally a smaller one with shielded payouts.</li>
+          <li><b>Open your ASIC's web UI</b> → Miner Configuration. URL = the pool's nearest stratum server (use the SSL port where offered).</li>
+          <li><b>Worker = your address + .rigname</b>; password <code>x</code> unless the pool says otherwise. Add a second account-free pool as failover.</li>
+          <li><b>Check the pool's stats page</b> for your address after a few minutes, then shield any transparent payouts promptly.</li>
+        </ol>
+      </div>
+      <div>
+        <pre class="code"><span class="c"># Shielded payouts (address-as-login)</span>
+URL:      <span class="g">stratum+tcp://pool.zecminingpool.com:3334</span>
+Worker:   u1yourunifiedaddress…<span class="g">.garage1</span>
+Password: x
+
+<span class="c"># Failover: no registration, t1 payouts</span>
+URL:      <span class="g">stratum+tcp://us-zec.2miners.com:1010</span>
+Worker:   t1yourminingaddress…<span class="g">.garage1</span>
+Password: x</pre>
+        <div class="callout" style="margin-top:14px"><b>The payout address is the privacy decision.</b> A u1 address on a pool that supports it means coins arrive shielded. A t1 address leaves your payouts public, so shield them on a schedule and never reuse that t1 address for anything else.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="guide" id="guide">
+  <div class="wrap">
+    <div class="eyebrow">Step-by-step guide</div>
+    <h2 class="display" style="margin-top:14px">From unboxing to shielded payouts.</h2>
+    <p class="lead" style="margin-top:16px">Written for home miners first, covering both paths: an account-free pool or your own node. Everything here also applies at hosting-facility scale.</p>
+    <div class="steps">
+
+      <div class="step" id="step-hardware">
+        <div class="num">01</div>
+        <div><h3>Choose your hardware</h3><p>GPU mining of Equihash 200,9 hasn't been competitive for years. Today's network is ASIC-only in practice. Compare <b>efficiency (J/kSol)</b> first, because power is your biggest ongoing cost. The Z15 Pro (3.31 J/kSol) is the efficiency leader. Older Z15s and Z11s can still make sense if you have cheap or surplus power.</p>
+          <div class="callout">Buy from reputable resellers, check the hashboards' warranty, and ask for a hashrate screenshot or video before you pay for used units.</div></div>
+        <div class="side"><h5>Quick pick</h5><ul class="ticks"><li><b>Best efficiency:</b> Antminer Z15 Pro, 840 kSol/s</li><li><b>Mid-range:</b> Z15K, 525–565 kSol/s (market-reported)</li><li><b>Budget / used:</b> Z15, Z11</li></ul><p style="margin-top:12px"><a href="#hardware" style="font-weight:600">See the full comparison table →</a></p></div>
+      </div>
+
+      <div class="step" id="step-power">
+        <div class="num">02</div>
+        <div><h3>Power, cooling &amp; noise at home</h3><p>A Z15 Pro draws about 2,780 W at the wall and needs <b>200–240 V AC</b>. Plan for a dedicated 240 V circuit with an electrician. Bitmain rates it at <b>75 dBA</b>, about as loud as a vacuum cleaner, and every watt comes out as heat.</p>
+          <div class="callout">Home setups that work: a garage or basement with ducted intake and exhaust, a sound-dampened enclosure, or putting the heat to use (winter space heating). If noise or power is a dealbreaker, see <a href="#hosting">hosting</a>.</div></div>
+        <div class="side"><h5>Pre-flight checklist</h5><ul class="ticks"><li>240 V circuit sized for continuous load (NEC 80% rule)</li><li>PDU or C13/C19 cords rated for the draw</li><li>Intake air below 40 °C; operating range 0–40 °C</li><li>Ethernet (RJ45). These machines have no Wi-Fi</li><li>Your utility rate in $/kWh, including delivery charges</li></ul></div>
+      </div>
+
+      <div class="step" id="step-wallet">
+        <div class="num">03</div>
+        <div><h3>Set up a shielded wallet first</h3><p>Before you configure the miner, create the wallet that will receive your rewards. Use a wallet that generates a <b>unified address (u1…)</b>, which carries shielded receivers. Since NU6.3, new Orchard-protocol funds land in the <b>Ironwood</b> pool, so use an up-to-date, Ironwood-ready wallet.</p>
+          <div class="callout">Write down your seed phrase offline. Note your wallet's birthday height so a restore is fast.</div></div>
+        <div class="side"><h5>Recommended wallets</h5><ul class="ticks"><li><b>Zodl</b> (formerly Zashi): simple, shielded-by-default mobile</li><li><b>Zingo!</b>: mobile and desktop, memos, power features</li><li><b>Zkool</b>: Ywallet's successor, multi-account, Ledger, desktop</li><li>Hardware: Keystone (with Zodl), Ledger</li></ul><p style="margin-top:10px;font-size:.85rem;color:var(--grey)">Ywallet no longer supports Zcash after Ironwood. Migrate your seed to Zkool.</p></div>
+      </div>
+
+      <div class="step" id="step-path">
+        <div class="num">04</div>
+        <div><h3>Choose your path: account-free pool or solo</h3><p><b>Account-free pool:</b> steadier payouts, with your address as the login and no account. Compare fee, payout scheme (PPS/FPPS steady, PPLNS/TIDES luck-based), minimum payout, server region and <b>whether it pays to shielded addresses</b>. A Z15 Pro has a tiny share of a network running at tens of GSol/s, so a pool is the practical choice for most home miners.</p>
+          <p style="margin-top:12px"><b>Solo / own node:</b> run <b>Zebra</b> from the Zcash Foundation (zcashd is deprecated), put a stratum bridge in front of its <code>getblocktemplate</code>, and mine to your own shielded coinbase. No pool, no fee, no third party at all, but payouts arrive one whole block at a time.</p>
+          <div class="callout">Decentralization matters: a handful of pools find most blocks. Consider a smaller account-free pool, or solo, over the largest operators.</div></div>
+        <div class="side"><h5>Side by side</h5><ul class="ticks"><li><b>Pool:</b> steady payouts · fee 0–3% · trust the pool's accounting</li><li><b>Solo:</b> lumpy payouts · 0% fee · full control of templates and coinbase</li><li><b>Both:</b> no account or KYC required, and shielded rewards are possible</li></ul><p style="margin-top:12px"><a href="#account-free" style="font-weight:600">Account-free pool guide →</a> · <a href="#pools" style="font-weight:600">Directory →</a></p></div>
+      </div>
+
+      <div class="step" id="step-config">
+        <div class="num">05</div>
+        <div><h3>Configure the miner</h3><p>Connect the ASIC to your network, find its IP in your router's client list, and open the web dashboard. Default credentials are printed in the manual. <b>Change them immediately.</b> Under <i>Miner Configuration</i>, add up to three pools. On an account-free pool, the username is simply your ZEC address plus a worker name. Account-based pools use an account name instead.</p></div>
+        <div><pre class="code"><span class="c"># Pool 1: account-free, shielded payouts (example)</span>
+URL:      <span class="g">stratum+tcp://pool.zecminingpool.com:3334</span>
+Worker:   u1yourunifiedaddress….<span class="g">garage-z15pro-1</span>
+Password: x
+
+<span class="c"># Pool 2: account-free failover (example: 2Miners US)</span>
+URL:      <span class="g">stratum+tcp://us-zec.2miners.com:1010</span>
+Worker:   t1yourminingaddress….<span class="g">garage-z15pro-1</span>
+Password: x
+
+<span class="c"># Pool 3: account-free failover (example: Kryptex US)</span>
+URL:      <span class="g">stratum+tcp://zec-us.kryptex.network:7042</span>
+Worker:   youraddress/<span class="g">garage-z15pro-1</span></pre>
+          <p style="font-size:.82rem;color:var(--grey);margin-top:10px">Use one worker name per machine so a failing hashboard is easy to spot. Each pool decides whether it accepts u1 unified addresses or only t1 addresses, so check its docs. Solo miners point this at their own stratum bridge instead.</p></div>
+      </div>
+
+      <div class="step" id="step-shield">
+        <div class="num">06</div>
+        <div><h3>Shield your rewards</h3><p>This is the step that turns mining into private acquisition. <b>Best case:</b> an account-free pool that pays shielded (to your u1 address, or directly from a shielded coinbase), or your own solo node mining to a shielded coinbase. The coins are never transparent. Under ZIP 213 shielded coinbase notes are spendable after normal confirmations, without the 100-block transparent coinbase maturity wait.</p>
+          <div class="flowline"><span class="p">Block found</span>→<span class="p s">Shielded coinbase</span>→<span class="p s">Shielded payout</span>→<span class="p s">Your u1 wallet</span></div>
+          <p style="margin-top:18px"><b>If your pool only pays transparent (t1…):</b> use a dedicated transparent address for payouts, shield every payout into your own shielded balance (Zodl and Zingo! have a one-tap “Shield” action), and never spend directly from the t-address.</p>
+          <div class="flowline"><span class="p">Pool payout</span>→<span class="p">t1 address</span>→<span class="p s">Shield</span>→<span class="p s">Shielded balance</span></div></div>
+        <div class="side"><h5>Privacy hygiene</h5><ul class="ticks"><li>Don't reuse a transparent payout address across pools or exchanges</li><li>Shield before you spend, and spend only from your shielded balance</li><li>Shield on a schedule rather than at the moment each payout lands, to cut timing links</li><li>Keep mining and exchange activity on separate addresses</li><li>Know your local tax rules. Mined coins are often taxable income</li></ul></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="hardware" id="hardware">
+  <div class="wrap">
+    <div class="eyebrow">Hardware comparison</div>
+    <h2 class="caps" style="margin-top:14px">Equihash ASICs</h2>
+    <p class="lead" style="margin-top:16px">Manufacturer specs unless marked otherwise. Efficiency (joules per kilosol) is what decides profitability once the machine is paid for.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Model</th><th>Released</th><th>Hashrate</th><th>Power</th><th>Efficiency</th><th>Input</th><th>Noise</th><th>Price</th></tr></thead>
+      <tbody>
+        <tr><td><b>Antminer Z15 Pro</b> <span class="tag gold">Best efficiency</span></td><td>Jun 2023</td><td>840 kSol/s</td><td>2,780 W</td><td><div class="eff">3.31 J/kSol<div class="track"><i style="width:100%"></i></div></div></td><td>200–240 V</td><td>75 dBA</td><td><span class="ph">[live price]</span></td></tr>
+        <tr><td><b>Antminer Z15K (565)</b> <span class="tag">Market-reported</span></td><td>2026</td><td>565 kSol/s</td><td>2,483 W</td><td><div class="eff">4.39 J/kSol<div class="track"><i style="width:75%"></i></div></div></td><td><span class="ph">[verify]</span></td><td><span class="ph">[verify]</span></td><td><span class="ph">[live price]</span></td></tr>
+        <tr><td><b>Antminer Z15K (525)</b> <span class="tag">Market-reported</span></td><td>2026</td><td>525 kSol/s</td><td>2,483 W</td><td><div class="eff">4.73 J/kSol<div class="track"><i style="width:70%"></i></div></div></td><td><span class="ph">[verify]</span></td><td><span class="ph">[verify]</span></td><td><span class="ph">[live price]</span></td></tr>
+        <tr><td><b>Antminer Z15</b></td><td>Jun 2020</td><td>420 kSol/s</td><td>1,510 W</td><td><div class="eff">3.60 J/kSol<div class="track"><i style="width:92%"></i></div></div></td><td>200–240 V</td><td><span class="ph">[verify]</span></td><td><span class="ph">[live price]</span></td></tr>
+        <tr><td><b>Antminer Z15j</b></td><td>Jun 2020</td><td>320 kSol/s</td><td>1,510 W</td><td><div class="eff">4.72 J/kSol<div class="track"><i style="width:70%"></i></div></div></td><td>200–240 V</td><td><span class="ph">[verify]</span></td><td>Used only</td></tr>
+        <tr><td><b>Antminer Z15e</b></td><td>Jun 2020</td><td>200 kSol/s</td><td>1,510 W</td><td><div class="eff">7.55 J/kSol<div class="track"><i style="width:44%"></i></div></div></td><td>200–240 V</td><td><span class="ph">[verify]</span></td><td>Used only</td></tr>
+        <tr><td><b>Innosilicon A9++ ZMaster</b></td><td>2019</td><td>140 kSol/s</td><td>1,550 W</td><td><div class="eff">11.07 J/kSol<div class="track"><i style="width:30%"></i></div></div></td><td><span class="ph">[verify]</span></td><td><span class="ph">[verify]</span></td><td>Used only</td></tr>
+        <tr><td><b>Antminer Z11</b></td><td>Apr 2019</td><td>135 kSol/s</td><td>1,418 W</td><td><div class="eff">10.50 J/kSol<div class="track"><i style="width:32%"></i></div></div></td><td><span class="ph">[verify]</span></td><td><span class="ph">[verify]</span></td><td>Used only</td></tr>
+      </tbody>
+    </table></div>
+    <p class="tnote">Bitmain's next-generation Zcash miner has been reported but not officially specified. It will be added when Bitmain publishes specs. Typical hashrate varies ±3% and power ±5% per Bitmain.</p>
+  </div>
+</section>
+
+<section class="pools" id="pools">
+  <div class="wrap">
+    <div class="eyebrow">Pool directory</div>
+    <h2 class="caps" style="margin-top:14px">Where to point your hashrate</h2>
+    <p class="lead" style="margin-top:16px">Pools that don't require accounts or KYC come first. "No account needed" means the pool's own docs say your address is the login with no signup. Everything else is marked <span class="ph">[verify]</span> until we've confirmed it. Fees and endpoints come from each pool's documentation, so check before you connect.</p>
+    <div class="filters"><span class="chip on">All</span><span class="chip">No account needed</span><span class="chip">Shielded payouts</span><span class="chip">PPS / FPPS</span><span class="chip">PPLNS / TIDES</span><span class="chip">Solo</span></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Pool</th><th>No account needed</th><th>Shielded payouts</th><th>Scheme</th><th>Fee</th><th>Min. payout</th><th>Stratum (example)</th><th>Pool share*</th></tr></thead>
+      <tbody>
+        <tr class="grp nk"><td colspan="8">No account or KYC required · your address is your login</td></tr>
+        <tr><td><b>Zec Mining Pool</b><br><span style="font-size:.78rem;color:var(--grey)">zecminingpool.com</span></td><td><span class="yes">✓ Address login</span></td><td><span class="yes">✓ Shielded coinbase + u1 payouts</span></td><td>PPS</td><td>0.1%</td><td>0.01 ZEC · hourly</td><td class="mono">pool.zecminingpool.com:3334</td><td>~2%</td></tr>
+        <tr><td><b>Sluicey</b><br><span style="font-size:.78rem;color:var(--grey)">sluicey.xyz</span></td><td><span class="yes">✓ Unified address = account</span><br><span style="font-size:.72rem;color:var(--grey)">email optional, alerts only</span></td><td><span class="yes">✓ Paid in shielded coinbase (Ironwood)</span><br><span style="font-size:.72rem;color:var(--grey)">u1 only, t1 not paid</span></td><td>TIDES</td><td>0.75% <span class="ph">[verify]</span></td><td>None: paid in coinbase</td><td class="mono">sluicey.xyz:3333</td><td>~5%</td></tr>
+        <tr><td><b>2Miners</b><br><span style="font-size:.78rem;color:var(--grey)">zec.2miners.com</span></td><td><span class="yes">✓ "No registration needed"</span></td><td><span class="no">t1 payouts</span> <span class="ph">[verify]</span></td><td>PPLNS · Solo</td><td>1% (solo 1.5%)</td><td>0.1 ZEC · every 2h</td><td class="mono">us-zec.2miners.com:1010<br>SSL :11010</td><td>~4%</td></tr>
+        <tr><td><b>Kryptex</b><br><span style="font-size:.78rem;color:var(--grey)">pool.kryptex.com/zec</span></td><td><span class="yes">✓ wallet/worker</span><br><span style="font-size:.72rem;color:var(--grey)">account optional (non-ZEC payouts)</span></td><td><span class="ph">[verify]</span></td><td>PPS+ · Solo</td><td>3% (solo 1.5%)</td><td>0.025 ZEC</td><td class="mono">zec-us.kryptex.network:7042</td><td>~1%</td></tr>
+        <tr><td><b>Grand Pool</b><br><span style="font-size:.78rem;color:var(--grey)">grandpool.io</span></td><td><span class="yes">✓ WALLET.WORKER</span></td><td><span class="ph">[verify]</span></td><td>PPLNS · Solo</td><td>0%</td><td>0.01 ZEC</td><td class="mono">us.grandpool.io:2050</td><td>&lt;1%</td></tr>
+        <tr class="grp"><td colspan="8">Account required · listed for completeness</td></tr>
+        <tr class="dim"><td><b>ViaBTC</b> <span class="tag">Largest pool</span></td><td><span class="no">Account</span> <span class="ph">[verify KYC tier]</span></td><td><span class="ph">[verify]</span></td><td>PPS+, PPLNS</td><td>2–4%</td><td>0.001 ZEC</td><td class="mono"><span class="ph">[see pool docs]</span></td><td>~29%</td></tr>
+        <tr class="dim"><td><b>F2Pool</b></td><td><span class="no">Account + registered payout address</span></td><td><span class="ph">[verify]</span></td><td>PPS, PPS+</td><td>3%</td><td>0.1 ZEC</td><td class="mono">zec.f2pool.com:3357</td><td>~14%</td></tr>
+        <tr class="dim"><td><b>Luxor</b></td><td><span class="no">Account (dashboard)</span></td><td><span class="ph">[verify]</span></td><td>FPPS</td><td>3%</td><td>0.1 ZEC</td><td class="mono">zec.global.luxor.tech:700</td><td>~12%</td></tr>
+        <tr class="dim"><td><b>AntPool</b></td><td><span class="no">Account</span> <span class="ph">[verify]</span></td><td><span class="ph">[verify]</span></td><td>PPS, PPLNS, PPS+</td><td>0–3%</td><td>0.001 ZEC</td><td class="mono"><span class="ph">[see pool docs]</span></td><td>~5%</td></tr>
+        <tr class="dim"><td><b>Mining-Dutch</b></td><td><span class="no">Sign-up account</span></td><td><span class="ph">[verify]</span></td><td>D-PPS, PROP, PPLNS, Solo</td><td>1–1.5% (solo 0.5%)</td><td>User-set</td><td class="mono"><span class="ph">[see pool docs]</span></td><td>&lt;1%</td></tr>
+        <tr class="dim"><td><b>CoolMine</b> (ZEC + WEC merged)</td><td><span class="no">Account</span></td><td><span class="ph">[verify]</span></td><td>PPLNS</td><td>0%</td><td>0.01 ZEC</td><td class="mono"><span class="ph">[see pool docs]</span></td><td>&lt;0.1%</td></tr>
+        <tr class="grp"><td colspan="8">Path 2 · no pool at all</td></tr>
+        <tr><td><b>Your own node (Zebra)</b> <span class="tag gold">Sovereign</span></td><td><span class="yes">✓ Nothing to sign up for</span></td><td><span class="yes">✓ Shielded coinbase</span></td><td>Solo</td><td>0%</td><td>Whole block</td><td class="mono">your-node:port</td><td>None</td></tr>
+      </tbody>
+    </table></div>
+    <p class="tnote">*Pool share is a snapshot of pool-reported hashrate (equihash.com, Nov 25 2026). The live site will update it automatically. Listing isn't endorsement. Pools can change fees, endpoints or address support at any time, and newer pools have shorter track records. Pools can request corrections via <span class="ph">[contact]</span>.</p>
+    <div class="conc">
+      <div class="eyebrow gold">Decentralize the hashrate</div>
+      <div class="bar"><div style="flex:29.3;background:#3a3940;color:#fff">ViaBTC 29%</div><div style="flex:23.4;background:#4b4a52;color:#fff">Foundry 23%</div><div style="flex:14.1;background:#5c5b63;color:#fff">F2Pool 14%</div><div style="flex:33.2;background:var(--gold);color:var(--ink)">Everyone else 33%</div></div>
+      <p>Three pools report about two-thirds of Zcash's pool hashrate (snapshot). If your numbers work just as well on a smaller account-free pool, or solo, point your machines there. It's the simplest thing a home miner can do for Zcash's censorship resistance.</p>
+    </div>
+  </div>
+</section>
+
+<section class="calc" id="calculator">
+  <div class="wrap">
+    <div class="eyebrow gold">Profitability calculator</div>
+    <h2 class="display" style="margin-top:14px">Estimate costs and revenue.</h2>
+    <p class="lead" style="margin-top:14px">Defaults are <b>example values</b> (a Z15 Pro at $0.08/kWh, plus a Nov 25 2026 network and price snapshot). Edit any field. The live site will pull network hashrate and price automatically.</p>
+    <div class="calc-grid">
+      <form class="calc-in" id="calc" onsubmit="return false">
+        <div class="field full"><label>Miner preset</label>
+          <select id="preset">
+            <option value="840,2780">Antminer Z15 Pro: 840 kSol/s · 2,780 W</option>
+            <option value="565,2483">Antminer Z15K: 565 kSol/s · 2,483 W</option>
+            <option value="420,1510">Antminer Z15: 420 kSol/s · 1,510 W</option>
+            <option value="320,1510">Antminer Z15j: 320 kSol/s · 1,510 W</option>
+            <option value="135,1418">Antminer Z11: 135 kSol/s · 1,418 W</option>
+            <option value="custom">Custom</option>
+          </select></div>
+        <div class="field"><label>Your hashrate (kSol/s)</label><input id="hr" type="number" value="840" step="1"></div>
+        <div class="field"><label>Power draw (W)</label><input id="pw" type="number" value="2780" step="10"></div>
+        <div class="field"><label>Electricity ($/kWh)</label><input id="kwh" type="number" value="0.08" step="0.005"><div class="hint">Example rate. Use your all-in rate.</div></div>
+        <div class="field"><label>Pool fee (%)</label><input id="fee" type="number" value="1" step="0.1"></div>
+        <div class="field"><label>ZEC price (USD)</label><input id="px" type="number" value="765" step="1"><div class="hint">Example: snapshot, Nov 25 2026</div></div>
+        <div class="field"><label>Network hashrate (GSol/s)</label><input id="net" type="number" value="36.9" step="0.1"><div class="hint">Example: 24h average, Nov 25 2026</div></div>
+        <div class="field"><label>Block subsidy (ZEC)</label><input id="sub" type="number" value="0.520833" step="0.0001"></div>
+        <div class="field"><label>Miner share of subsidy (%)</label><input id="share" type="number" value="80" step="1"></div>
+        <div class="field"><label>Block time (s)</label><input id="bt" type="number" value="25" step="1"></div>
+        <div class="field"><label>Uptime (%)</label><input id="up" type="number" value="98" step="1"></div>
+      </form>
+      <div class="calc-out">
+        <div>
+          <div class="k">Estimated net profit / day</div>
+          <div class="profit" id="o-profit">$0</div>
+          <div id="o-month" style="font-weight:600">≈ $0 / month</div>
+          <div class="calc-rows">
+            <div><span>ZEC mined / day</span><span id="o-zec">0</span></div>
+            <div><span>Revenue / day</span><span id="o-rev">$0</span></div>
+            <div><span>Power cost / day</span><span id="o-pow">$0</span></div>
+            <div><span>Break-even electricity</span><span id="o-be">$0/kWh</span></div>
+            <div><span>Efficiency</span><span id="o-eff">0 J/kSol</span></div>
+          </div>
+        </div>
+        <div class="disc">Estimate only, not a promise of returns. It leaves out transaction fees (miners keep 40% after NU7), pool luck, hardware cost, cooling, taxes and difficulty changes. This isn't financial advice.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hosting" id="hosting">
+  <div class="wrap">
+    <div class="eyebrow">Hosting options</div>
+    <h2 class="caps" style="margin-top:14px">Too loud for the garage?</h2>
+    <p class="lead" style="margin-top:16px">You can still own the hardware and the keys. Here are three ways to run Equihash ASICs, from fully DIY to fully managed.</p>
+    <div class="host-grid">
+      <div class="host"><span class="tag">DIY</span><h3>Home mining</h3><p>The lowest overhead and the most sovereign option, with heat you can reuse. You handle the 240 V wiring, the noise and the airflow.</p><ul><li>Best with cheap or solar power</li><li>Full physical control</li></ul></div>
+      <div class="host"><span class="tag">Co-location</span><h3>Self-managed rack space</h3><p>Rent power and space in a facility, ship your machines, and manage them remotely. You get industrial rates but still do the hands-on work yourself.</p><ul><li>Check contract minimums and power terms</li><li>Ask about remote reboot and hands-on fees</li></ul></div>
+      <div class="host feature"><span class="tag gold">Managed hosting</span><h3>BlockOps Mining</h3><p>Hosted Equihash ASICs with the setup, monitoring and repairs handled for you. Your machine, your pool, your payout address. It's a good option for Z15-class hardware that's too loud or power-hungry for home.</p><ul><li>U.S. facilities <span class="ph">[confirm sites &amp; rate]</span></li><li>Z15 / Z15 Pro hosting <span class="ph">[confirm]</span></li></ul><p style="font-size:.75rem;margin-top:12px"><span class="ph">[TODO: affiliate disclosure if a relationship exists]</span></p><!-- TODO(Ryan): disclose any paid/affiliate relationship with BlockOps or remove the feature styling --><a class="btn btn-gold" href="https://blockopsmining.com/" target="_blank" rel="noopener">Request hosting from BlockOps →</a></div>
+    </div>
+    <p class="tnote">Whatever you choose, keep your payout set to your own shielded address. Hosting should never mean custody of your coins.</p>
+  </div>
+</section>
+
+<section class="future" id="future">
+  <div class="wrap">
+    <div class="eyebrow">The road ahead</div>
+    <h2 class="display" style="margin-top:14px">What's changing for miners</h2>
+    <p class="lead" style="margin-top:14px">Zcash ships network upgrades regularly. Here's where things stand, presented neutrally. Follow the ZIPs and the community forum for the latest.</p>
+    <div class="future-grid">
+      <div class="future-card"><span class="tag green">Live · Nov 2026</span><h3>NU7: 25-second blocks</h3><p>Blocks are three times faster and the per-block subsidy is a third of what it was, so daily issuance is unchanged. NU7 also brought the Network Sustainability Mechanism (60% of fees into a reserve, 40% to miners) and per-pool shielded action limits. Miners and pools had to upgrade nodes (e.g. Zebra 7.0.0).</p></div>
+      <div class="future-card"><span class="tag green">Live · 2026</span><h3>NU6.3: the Ironwood pool</h3><p>Ironwood is a new Orchard-protocol shielded pool with quantum recoverability. The old Orchard pool can only be spent from, and coinbase can no longer create Orchard outputs. Pools that pay shielded coinbase now target Ironwood, and wallets have to be Ironwood-ready.</p></div>
+      <div class="future-card"><span class="tag gold">Proposed · not activated</span><h3>Crosslink: hybrid PoW/PoS</h3><p>Shielded Labs is developing Crosslink, a hybrid design that keeps proof-of-work block production and adds a proof-of-stake finality layer. It's in incentivized feature-net testing. Mainnet activation and any change to the reward split depend on community and coinholder consensus. Supporters point to faster finality and staking yield for holders. Others want PoW's permissionless issuance kept intact. Both views are worth reading.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap faq-grid">
+    <div>
+      <div class="eyebrow">FAQ</div>
+      <h2 class="display" style="margin-top:14px">Questions miners ask</h2>
+      <p style="margin-top:16px;color:#4b4852">Still stuck? Ask in the community forum or the Zcash R&amp;D Discord. Don't share your seed phrase with anyone who DMs you offering help.</p>
+    </div>
+    <div>
+      <details open><summary>Why call mining “permissionless acquisition”?</summary><p>It's the only way with no counterparty at all. Peer-to-peer trades and being paid in ZEC also avoid exchanges, but they need someone on the other side. A block subsidy comes straight from the protocol, so nobody can refuse it, log it or reverse it.</p></details>
+      <details><summary>Can I mine Zcash with a GPU or CPU?</summary><p>Technically yes. Equihash 200,9 runs on GPUs. But the network is dominated by ASICs that are orders of magnitude more efficient, so GPU mining ZEC directly isn't profitable at normal power prices.</p></details>
+      <details><summary>What does an account-free pool see?</summary><p>It sees your payout address, your IP address and your hashrate, but no name, email or ID. Use a shielded (u1) payout address where supported, consider a VPN or Tor for stratum and dashboard access, and avoid pools that require an account or identity verification if privacy is your goal.</p></details>
+      <details><summary>Pool or solo: which should I pick?</summary><p>Most home miners should start on a smaller account-free pool for steady payouts. Solo mining on your own Zebra node removes the pool entirely, but at home scale blocks are rare, so income comes in big, irregular chunks. Some pools offer a "solo" mode as a middle ground: no node to run, but the whole block reward when you find one.</p></details>
+      <details><summary>What changed for miners with NU7?</summary><p>Blocks come every ~25 seconds and pay about 0.52 ZEC instead of 1.5625, so you earn the same per day, spread across more blocks. Fees are split 40% to miners and 60% to the sustainability reserve. Your ASIC doesn't change. Your pool or node software does.</p></details>
+      <details><summary>Do I have to pay tax on mined ZEC?</summary><p>In many countries mined coins are taxed as income when received. Keep records of your rewards and costs. Shielded doesn't mean exempt. Talk to a tax professional where you live.</p></details>
+      <details><summary>Will Zcash move to proof-of-stake?</summary><p>No change has been activated. Crosslink, a hybrid PoW/PoS proposal, is in testing. Any activation would require a network upgrade with broad community and coinholder support. We'll update this page as decisions are made.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="resources" style="background:#fff">
+  <div class="wrap">
+    <div class="eyebrow">Resources</div>
+    <h2 class="caps" style="margin-top:14px">Go deeper</h2>
+    <div class="res-grid">
+      <a class="res" href="https://zips.z.cash/" target="_blank" rel="noopener"><b>Zcash Improvement Proposals</b><span>ZIP 218 (25s blocks), 1016 (funding), 213 (shielded coinbase)</span></a>
+      <a class="res" href="https://zfnd.org/" target="_blank" rel="noopener"><b>Zebra full node</b><span>Zcash Foundation's node and mining RPCs</span></a>
+      <a class="res" href="https://zechub.wiki/" target="_blank" rel="noopener"><b>ZecHub wiki</b><span>Community-run explainers and wallet directory</span></a>
+      <a class="res" href="https://forum.zcashcommunity.com/" target="_blank" rel="noopener"><b>Community forum</b><span>Governance, upgrades and mining threads</span></a>
+      <a class="res" href="https://z.cash/" target="_blank" rel="noopener"><b>z.cash</b><span>Learn Zcash, network stats, ecosystem</span></a>
+      <a class="res" href="https://zodl.com/" target="_blank" rel="noopener"><b>Zodl wallet</b><span>Shielded-by-default mobile wallet</span></a>
+      <a class="res" href="https://shieldedlabs.net/" target="_blank" rel="noopener"><b>Shielded Labs</b><span>Crosslink research and roadmap</span></a>
+      <a class="res" href="https://www.youtube.com/@karpuzmining" target="_blank" rel="noopener"><b>Karpuz Mining on YouTube</b><span>Home-mining builds, tests and teardowns</span></a>
+    </div>
+    <div class="cta-band">
+      <h3>Every hash from a home miner is a vote for open money.</h3>
+      <a class="btn btn-dark" href="#account-free">Find an account-free pool →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top" style="margin-bottom:16px"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 11v18L20 38 4 29V11z" fill="#F3B724"/><path d="M13.5 13h13v3l-8.8 9H26.5v3h-13v-3l8.8-9H13.5z" fill="#0B0B0F"/><rect x="18.6" y="8.5" width="2.8" height="4.5" fill="#0B0B0F"/><rect x="18.6" y="28" width="2.8" height="4.5" fill="#0B0B0F"/></svg><div>minezcash.org</div></a>
+        <p>A field guide to mining Zcash: permissionless acquisition for the privacy stack.</p>
+        <div class="indep"><b>Independent community resource.</b> Not affiliated with or endorsed by ZODL, the Electric Coin Company, the Zcash Foundation, Shielded Labs or Bootstrap. “Zcash” is used descriptively. Not affiliated with the @mineZcash account on X.</div>
+      </div>
+      <div><h6>Guide</h6><a href="#why">Why mine</a><a href="#account-free">Account-free pool mining</a><a href="#how">How it works</a><a href="#guide">Step by step</a><a href="#step-shield">Shield rewards</a></div>
+      <div><h6>Tools</h6><a href="#hardware">Hardware</a><a href="#pools">Pools</a><a href="#calculator">Calculator</a><a href="#hosting">Hosting</a></div>
+      <div><h6>Community</h6><a href="https://x.com/karpuzmining">X: @karpuzmining</a><a href="https://www.youtube.com/@karpuzmining">YouTube</a><a href="https://forum.zcashcommunity.com/">Zcash Forum</a><a href="#">Contact <span class="ph">[email]</span></a></div>
+    </div>
+    <div class="legal"><span>© 2026 minezcash.org · Content is informational and isn't financial, tax or legal advice.</span><span>Data sources and update times are shown next to each figure.</span></div>
+  </div>
+</footer>
+
+<script src="assets/calculator.js" defer></script>
+</body>
+</html>
