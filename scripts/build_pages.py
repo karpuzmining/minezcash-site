@@ -186,7 +186,7 @@ def build() -> None:
             "canonical": SITE + page["path"],
             "root": page["root"],
             "css_ver": css_ver,
-            "scripts": script_tags(page["root"], page["scripts"], page.get("show_donate", True)),
+            "scripts": script_tags(page["root"], page["scripts"], True),
             **nav,
         }
         donate_tpl = (TPL / "partials" / "donate.html").read_text()
