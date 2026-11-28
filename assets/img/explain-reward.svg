@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none" role="img">
+  <title>Block reward</title>
+  <circle cx="40" cy="40" r="22" stroke="#C4A35A" stroke-width="1.6"/>
+  <path d="M33 28 V52 M47 28 V52 M33 28 H44 C48.4 28 51 31.2 51 35.5 S48.4 43 44 43 H33" stroke="#E8C97A" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M33 43 H45" stroke="#E8C97A" stroke-width="1.7"/>
+</svg>

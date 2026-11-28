@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none" role="img">
+  <title>A block of transactions</title>
+  <rect x="18" y="28" width="44" height="14" rx="2" stroke="#C4A35A" stroke-width="1.6"/>
+  <rect x="18" y="46" width="44" height="14" rx="2" stroke="#C4A35A" stroke-width="1.6"/>
+  <rect x="22" y="14" width="44" height="14" rx="2" stroke="#E8C97A" stroke-width="1.6"/>
+  <path d="M28 21 H54 M28 35 H54 M28 53 H54" stroke="#E8C97A" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

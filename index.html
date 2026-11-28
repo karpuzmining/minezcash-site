@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://minezcash.org/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=1158a78a">
+<link rel="stylesheet" href="assets/site.css?v=7c426295">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -118,6 +118,51 @@
 </section>
 
 
+
+<section class="explainer" id="what-mining">
+  <div class="wrap">
+    <div class="eyebrow gold">How it works</div>
+    <h2 class="display" style="margin-top:14px">What Zcash mining is, and how it works</h2>
+    <p class="lead" style="margin-top:16px">Mining is how new ZEC is issued and how transactions are added to the chain. Anyone can take part. Here is the short version.</p>
+
+    <div class="explain-grid">
+      <article class="explain-card">
+        <img src="assets/img/explain-blocks.svg" width="48" height="48" alt="">
+        <h3>1. Bundle a block</h3>
+        <p>Miners collect pending transactions and bundle them into a candidate block.</p>
+      </article>
+      <article class="explain-card">
+        <img src="assets/img/explain-work.svg" width="48" height="48" alt="">
+        <h3>2. Proof of work</h3>
+        <p>They compete to find a valid Equihash (200,9) solution for that block — a memory-hard proof of work. Hashrate is measured in solutions per second (Sol/s). Home and hosted machines are typically ASICs, such as the Antminer Z15 Pro.</p>
+      </article>
+      <article class="explain-card">
+        <img src="assets/img/explain-time.svg" width="48" height="48" alt="">
+        <h3>3. Block time and difficulty</h3>
+        <p>The network targets a new block about every 25 seconds. That was 75 seconds until NU7 in November 2026. Difficulty adjusts so the pace holds as hashrate changes.</p>
+      </article>
+      <article class="explain-card">
+        <img src="assets/img/explain-reward.svg" width="48" height="48" alt="">
+        <h3>4. The block reward</h3>
+        <p>The winning miner is paid through the block's coinbase transaction, which can go to a shielded address. After the November 2024 halving, the subsidy was 1.5625 ZEC per 75-second block. NU7 divided that per-block subsidy by three, to 0.52083333 ZEC, because blocks come three times as often — daily issuance stays the same. Of each subsidy, 80% goes to the miner, 12% to a coinholder-controlled fund, and 8% to Zcash Community Grants.</p>
+      </article>
+      <article class="explain-card">
+        <img src="assets/img/explain-pool.svg" width="48" height="48" alt="">
+        <h3>5. Pools</h3>
+        <p>Most miners join a pool, which combines hashrate and splits rewards — typically PPS or PPLNS. A solo pool pays the whole miner share of a block when that pool finds one. Pools that don't require accounts or KYC are listed first in the directory.</p>
+      </article>
+      <article class="explain-card">
+        <img src="assets/img/explain-home.svg" width="48" height="48" alt="">
+        <h3>6. What you need at home</h3>
+        <p>A miner, a dedicated 200–240&nbsp;V circuit, a pool to point it at, and a wallet for payouts. The home mining guide covers the rest.</p>
+      </article>
+    </div>
+
+    <p style="margin-top:32px"><a class="btn btn-gold" href="how-it-works/">How mining works in more detail →</a> <a class="btn btn-dark" href="home-mining/" style="margin-left:10px">Home mining guide</a></p>
+    <p class="tnote">Figures are current as of November 2026. Sources: <a href="https://zips.z.cash/zip-0218" target="_blank" rel="noopener">ZIP 218</a>, <a href="https://zips.z.cash/zip-0259" target="_blank" rel="noopener">ZIP 259</a>, <a href="https://zips.z.cash/zip-0214" target="_blank" rel="noopener">ZIP 214</a>, <a href="https://zips.z.cash/zip-1016" target="_blank" rel="noopener">ZIP 1016</a>.</p>
+  </div>
+</section>
+
 <section class="home home-highlight" id="home">
   <div class="wrap">
     <div class="eyebrow gold">Mining at home</div>
@@ -162,7 +207,6 @@
           <li><a href="https://github.com/karpuzmining/minezcash" target="_blank" rel="noopener">github.com/karpuzmining/minezcash</a> — the project</li>
           <li><a href="https://github.com/karpuzmining/minezcash-site" target="_blank" rel="noopener">github.com/karpuzmining/minezcash-site</a> — this site</li>
         </ul>
-        <p style="margin-top:16px"><a href="#donate" style="font-weight:600;text-decoration:underline;text-underline-offset:2px">If you'd like to support the work, donations are welcome.</a></p>
       </div>
     </div>
 
@@ -175,35 +219,6 @@
 </section>
 
 
-<section class="donate" id="donate">
-  <div class="wrap">
-    <div class="donate-quiet">
-      <h2>Support the work</h2>
-      <p>Donations fund ongoing educational tools and development projects that help move the Zcash community forward: guides, calculators, open-source tooling, and home-mining research and videos. They aren't required, they don't change how pools or hardware are listed, and they aren't a promise of any product or return. Donations to MineZcash are not tax-deductible.</p>
-      <div class="donate-grid">
-        <article class="donate-card feature">
-          <div class="donate-qr"><img src="assets/qr-u1.svg" width="112" height="112" alt="QR code for the shielded MineZcash donation address"></div>
-          <div class="donate-addr-wrap" data-address="u1wjqgm5ux0xf0g47xwnn0h5c8jk0hpe7auje26d7dnsut30v7dh90akq48v339h33tghfvjrx6rfdj78mryux2e6qsdgs4cvwtpucekcmszgur22upnhvg5dhz5k89p0yg92ly09y2xkyp40q7fgw6uhvxuq2wdnt4pf35w6fjqnf9s0g">
-            <h3>Shielded address</h3>
-            <p>Preferred. A shielded donation keeps the sender and the amount private.</p>
-            <a class="donate-addr" id="addr-u1" href="zcash:u1wjqgm5ux0xf0g47xwnn0h5c8jk0hpe7auje26d7dnsut30v7dh90akq48v339h33tghfvjrx6rfdj78mryux2e6qsdgs4cvwtpucekcmszgur22upnhvg5dhz5k89p0yg92ly09y2xkyp40q7fgw6uhvxuq2wdnt4pf35w6fjqnf9s0g">u1wjqgm5ux0xf0g47xwnn0h5c8jk0hpe7auje26d7dnsut30v7dh90akq48v339h33tghfvjrx6rfdj78mryux2e6qsdgs4cvwtpucekcmszgur22upnhvg5dhz5k89p0yg92ly09y2xkyp40q7fgw6uhvxuq2wdnt4pf35w6fjqnf9s0g</a>
-            <button type="button" class="copy-addr">Copy address</button>
-          </div>
-        </article>
-        <article class="donate-card">
-          <div class="donate-qr"><img src="assets/qr-t1.svg" width="112" height="112" alt="QR code for the transparent MineZcash donation address"></div>
-          <div class="donate-addr-wrap" data-address="t1S3Xfe5iqCWz9HZLtUaaxcbZ84j6NbPVg2">
-            <h3>Transparent address</h3>
-            <p>Use this if your wallet can't send to a unified address. The sender and amount are visible on-chain.</p>
-            <a class="donate-addr" id="addr-t1" href="zcash:t1S3Xfe5iqCWz9HZLtUaaxcbZ84j6NbPVg2">t1S3Xfe5iqCWz9HZLtUaaxcbZ84j6NbPVg2</a>
-            <button type="button" class="copy-addr">Copy address</button>
-          </div>
-        </article>
-      </div>
-      <p class="tnote">Scan the QR code with a Zcash wallet, or copy the address. The QR codes encode a ZIP 321 payment URI (<code>zcash:</code> plus the address). Always check the address in your wallet before you send.</p>
-    </div>
-  </div>
-</section>
 
 <footer>
   <div class="wrap">
@@ -221,7 +236,6 @@
   </div>
 </footer>
 
-<script src="assets/donate.js?v=8ceb24d3" defer></script>
 <script src="assets/nav.js?v=2d7d8bea" defer></script>
 <script src="assets/analytics.js?v=a1ba3a44" defer></script>
 </body>

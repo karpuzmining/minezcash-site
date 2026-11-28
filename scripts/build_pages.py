@@ -30,6 +30,7 @@ PAGES = [
         "description": "A guide to Zcash home mining and heat reuse: garage setups, hardware, pools, hosted mining and hashrate rental. Mining is permissionless acquisition, the foundation of the Zcash privacy stack.",
         "scripts": [],
         "nav": "index",
+        "show_donate": False,
     },
     {
         "slug": "home-mining",
@@ -146,8 +147,11 @@ def subst(template: str, mapping: dict[str, str]) -> str:
     return out
 
 
-def script_tags(root: str, extras: list[str]) -> str:
-    files = list(extras) + ["donate.js", "nav.js", "analytics.js"]
+def script_tags(root: str, extras: list[str], include_donate: bool = True) -> str:
+    files = list(extras)
+    if include_donate:
+        files.append("donate.js")
+    files += ["nav.js", "analytics.js"]
     # de-dupe, keep order
     seen = set()
     tags = []
@@ -182,9 +186,11 @@ def build() -> None:
             "canonical": SITE + page["path"],
             "root": page["root"],
             "css_ver": css_ver,
-            "scripts": script_tags(page["root"], page["scripts"]),
+            "scripts": script_tags(page["root"], page["scripts"], page.get("show_donate", True)),
             **nav,
         }
+        donate_tpl = (TPL / "partials" / "donate.html").read_text()
+        mapping["donate_block"] = subst(donate_tpl, mapping) if page.get("show_donate", True) else ""
         html = subst(header, mapping) + "\n" + subst(body, mapping) + "\n" + subst(footer, mapping)
         if "{{" in html:
             leftover.append((page["slug"], html[html.find("{{"):html.find("{{")+40]))

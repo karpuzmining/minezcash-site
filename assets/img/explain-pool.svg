@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none" role="img">
+  <title>Mining pools</title>
+  <circle cx="26" cy="30" r="8" stroke="#C4A35A" stroke-width="1.5"/>
+  <circle cx="54" cy="30" r="8" stroke="#C4A35A" stroke-width="1.5"/>
+  <circle cx="26" cy="54" r="8" stroke="#C4A35A" stroke-width="1.5"/>
+  <circle cx="54" cy="54" r="8" stroke="#C4A35A" stroke-width="1.5"/>
+  <circle cx="40" cy="42" r="10" stroke="#E8C97A" stroke-width="1.7"/>
+  <path d="M32 34 L34 36 M48 34 L46 36 M32 50 L34 48 M48 50 L46 48" stroke="#C4A35A" stroke-width="1.2"/>
+</svg>

@@ -87,6 +87,51 @@
 </section>
 
 
+
+<section class="explainer" id="what-mining">
+  <div class="wrap">
+    <div class="eyebrow gold">How it works</div>
+    <h2 class="display" style="margin-top:14px">What Zcash mining is, and how it works</h2>
+    <p class="lead" style="margin-top:16px">Mining is how new ZEC is issued and how transactions are added to the chain. Anyone can take part. Here is the short version.</p>
+
+    <div class="explain-grid">
+      <article class="explain-card">
+        <img src="{{root}}assets/img/explain-blocks.svg" width="48" height="48" alt="">
+        <h3>1. Bundle a block</h3>
+        <p>Miners collect pending transactions and bundle them into a candidate block.</p>
+      </article>
+      <article class="explain-card">
+        <img src="{{root}}assets/img/explain-work.svg" width="48" height="48" alt="">
+        <h3>2. Proof of work</h3>
+        <p>They compete to find a valid Equihash (200,9) solution for that block — a memory-hard proof of work. Hashrate is measured in solutions per second (Sol/s). Home and hosted machines are typically ASICs, such as the Antminer Z15 Pro.</p>
+      </article>
+      <article class="explain-card">
+        <img src="{{root}}assets/img/explain-time.svg" width="48" height="48" alt="">
+        <h3>3. Block time and difficulty</h3>
+        <p>The network targets a new block about every 25 seconds. That was 75 seconds until NU7 in November 2026. Difficulty adjusts so the pace holds as hashrate changes.</p>
+      </article>
+      <article class="explain-card">
+        <img src="{{root}}assets/img/explain-reward.svg" width="48" height="48" alt="">
+        <h3>4. The block reward</h3>
+        <p>The winning miner is paid through the block's coinbase transaction, which can go to a shielded address. After the November 2024 halving, the subsidy was 1.5625 ZEC per 75-second block. NU7 divided that per-block subsidy by three, to 0.52083333 ZEC, because blocks come three times as often — daily issuance stays the same. Of each subsidy, 80% goes to the miner, 12% to a coinholder-controlled fund, and 8% to Zcash Community Grants.</p>
+      </article>
+      <article class="explain-card">
+        <img src="{{root}}assets/img/explain-pool.svg" width="48" height="48" alt="">
+        <h3>5. Pools</h3>
+        <p>Most miners join a pool, which combines hashrate and splits rewards — typically PPS or PPLNS. A solo pool pays the whole miner share of a block when that pool finds one. Pools that don't require accounts or KYC are listed first in the directory.</p>
+      </article>
+      <article class="explain-card">
+        <img src="{{root}}assets/img/explain-home.svg" width="48" height="48" alt="">
+        <h3>6. What you need at home</h3>
+        <p>A miner, a dedicated 200–240&nbsp;V circuit, a pool to point it at, and a wallet for payouts. The home mining guide covers the rest.</p>
+      </article>
+    </div>
+
+    <p style="margin-top:32px"><a class="btn btn-gold" href="{{root}}how-it-works/">How mining works in more detail →</a> <a class="btn btn-dark" href="{{root}}home-mining/" style="margin-left:10px">Home mining guide</a></p>
+    <p class="tnote">Figures are current as of November 2026. Sources: <a href="https://zips.z.cash/zip-0218" target="_blank" rel="noopener">ZIP 218</a>, <a href="https://zips.z.cash/zip-0259" target="_blank" rel="noopener">ZIP 259</a>, <a href="https://zips.z.cash/zip-0214" target="_blank" rel="noopener">ZIP 214</a>, <a href="https://zips.z.cash/zip-1016" target="_blank" rel="noopener">ZIP 1016</a>.</p>
+  </div>
+</section>
+
 <section class="home home-highlight" id="home">
   <div class="wrap">
     <div class="eyebrow gold">Mining at home</div>
@@ -131,7 +176,6 @@
           <li><a href="https://github.com/karpuzmining/minezcash" target="_blank" rel="noopener">github.com/karpuzmining/minezcash</a> — the project</li>
           <li><a href="https://github.com/karpuzmining/minezcash-site" target="_blank" rel="noopener">github.com/karpuzmining/minezcash-site</a> — this site</li>
         </ul>
-        <p style="margin-top:16px"><a href="#donate" style="font-weight:600;text-decoration:underline;text-underline-offset:2px">If you'd like to support the work, donations are welcome.</a></p>
       </div>
     </div>
 
