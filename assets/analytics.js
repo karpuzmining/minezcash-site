@@ -1,7 +1,7 @@
 /* Google Analytics 4 loader for minezec.org.
  *
  * Leave MEASUREMENT_ID empty and nothing is loaded (the default).
- * When Ryan supplies a G- ID, put it in the string below and deploy.
+ * When a G- ID is supplied, put it in the string below and deploy.
  * IP anonymization is on; ads / Google signals stay off.
  */
 const MEASUREMENT_ID = '';
