@@ -61,7 +61,7 @@ add(f'<rect width="{W}" height="{H}" fill="url(#bp-grid-fine)"/>')
 add(f'<rect width="{W}" height="{H}" fill="url(#bp-grid)"/>')
 
 # sheet header
-text(40, 36, "MINEZEC  /  FIELD GUIDE", 12, GD, "start", 600)
+text(40, 36, "ZCASH  /  FIELD GUIDE", 12, GD, "start", 600)
 text(40, 58, "SHEET  01  OF  01", 11)
 text(1960, 36, "REV B", 11, GD, "end")
 

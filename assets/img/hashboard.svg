@@ -5,7 +5,7 @@
 <defs><pattern id="bp-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8A7040" stroke-width="0.4" opacity="0.35"/></pattern><pattern id="bp-grid-fine" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M 8 0 L 0 0 0 8" fill="none" stroke="#8A7040" stroke-width="0.3" opacity="0.18"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 9 L5 0 L10 9" fill="none" stroke="#8A7040" stroke-width="1.2"/></marker></defs>
 <rect width="2000" height="720" fill="url(#bp-grid-fine)"/>
 <rect width="2000" height="720" fill="url(#bp-grid)"/>
-<text x="40" y="36" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="12" text-anchor="start" font-weight="600" letter-spacing=".06em" >MINEZEC  /  FIELD GUIDE</text>
+<text x="40" y="36" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="12" text-anchor="start" font-weight="600" letter-spacing=".06em" >ZCASH  /  FIELD GUIDE</text>
 <text x="40" y="58" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="500" letter-spacing=".06em" >SHEET  01  OF  01</text>
 <text x="1960" y="36" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="end" font-weight="500" letter-spacing=".06em" >REV B</text>
 <rect x="90" y="170" width="1820" height="370" rx="6" fill="rgba(196,163,90,0.03)" stroke="#C4A35A" stroke-width="2"/>

@@ -1,6 +1,6 @@
 # minezec-site
 
-Source for **[minezec.org](https://minezec.org)**, a guide to permissionless Zcash mining: mining at home, hosted mining, hashrate rental, pools that don't require accounts or KYC, solo mining on your own node, hardware, a calculator, and heat reuse. This repo is the website half of the [MineZEC](https://github.com/karpuzmining/minezec) project.
+Source for **[minezec.org](https://minezec.org)**, a guide to permissionless Zcash mining: mining at home, hosted mining, hashrate rental, pools that don't require accounts or KYC, solo mining on your own node, hardware, a calculator, and heat reuse. This repo is the website half of the [MineZEC](https://github.com/karpuzmining/minezcash) project.
 
 The live site is static HTML, CSS and JavaScript plus a small PHP click tracker. You can open the pages locally without PHP; the tracker only runs on a PHP host.
 
@@ -95,7 +95,7 @@ Framework preset: *None*. Output directory: `/`. Leave the build command empty i
 
 ## Content rules
 
-Neutral and sourced. Pools are listed, not endorsed. No profit promises. The Terra Hosting link is an affiliate link and is disclosed next to the listing and in the footer; the BlockOps link is not. See CONTRIBUTING.md in the [MineZEC](https://github.com/karpuzmining/minezec) repo.
+Neutral and sourced. Pools are listed, not endorsed. No profit promises. The Terra Hosting link is an affiliate link and is disclosed next to the listing and in the footer; the BlockOps link is not. See CONTRIBUTING.md in the [MineZEC](https://github.com/karpuzmining/minezcash) repo.
 
 MineZEC is an independent community resource. It is not affiliated with ZODL, ECC, Shielded Labs, ZCG or Bootstrap, and **not affiliated with the @mineZcash account on X.**
 
