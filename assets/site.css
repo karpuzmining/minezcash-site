@@ -58,6 +58,11 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;hei
 .flow-step span{font-size:.82rem;color:#a9a4ae}
 .flow-arrow{text-align:center;color:var(--gold);font-size:.8rem;line-height:1}
 .hero-card .cap{font-size:.75rem;color:#8d8892;margin-top:14px;text-align:center}
+
+.hero-support{margin-top:18px}
+.hero-support a{color:var(--gold);font-weight:600;font-size:.95rem;text-decoration:none}
+.hero-support a:hover{text-decoration:underline}
+
 .stats{margin-top:84px;border-top:1px solid rgba(255,255,255,.08);display:grid;grid-template-columns:repeat(5,1fr)}
 .stat{padding:28px 20px;border-right:1px solid rgba(255,255,255,.08)}
 .stat:last-child{border-right:0}
@@ -83,6 +88,27 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;hei
 .layer.base{background:var(--gold);color:var(--ink);border-color:var(--gold)}
 .layer.base span{color:#5a4300}
 
+
+
+/* DONATE */
+.donate{background:var(--sand)}
+.donate-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:48px}
+.donate-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px;display:flex;flex-direction:column;min-width:0}
+.donate-card.feature{background:var(--ink);color:#fff;border-color:var(--ink)}
+.donate-card h3{font-size:1.3rem;margin:12px 0 10px}
+.donate-card p{font-size:.95rem;color:#4b4852;margin-bottom:8px}
+.donate-card.feature h3{color:#fff}
+.donate-card.feature p{color:#bdb8c3}
+.donate-card .tag{align-self:flex-start}
+.donate-qr{width:184px;max-width:100%;background:#fff;border-radius:12px;padding:10px;margin:16px 0;flex:0 0 auto}
+.donate-addr-wrap{width:100%;align-self:stretch}
+.donate-qr img{width:100%;height:auto;display:block}
+.donate-addr-wrap{min-width:0}
+.donate-addr{font-family:var(--mono);font-size:.78rem;line-height:1.55;word-break:break-all;overflow-wrap:anywhere;color:var(--ink);text-decoration:none;display:block;margin:8px 0 16px}
+.donate-addr:hover{text-decoration:underline}
+.donate-card.feature .donate-addr{color:var(--gold)}
+.donate-card .copy-addr{align-self:flex-start;padding:10px 18px;font-size:.9rem;cursor:pointer}
+.donate-card .copy-addr:disabled{opacity:.85;cursor:default}
 
 /* HOME MINING */
 .home{background:var(--sand)}
@@ -270,7 +296,7 @@ footer a:hover{color:var(--gold)}
   .hero-grid,.why-head,.stack,.calc-grid,.faq-grid,.split{grid-template-columns:1fr}
   .stats{grid-template-columns:repeat(2,1fr)}
   .stat{border-bottom:1px solid rgba(255,255,255,.08)}
-  .pillars,.host-grid,.future-grid{grid-template-columns:1fr}
+  .pillars,.host-grid,.future-grid,.donate-grid{grid-template-columns:1fr}
   .how-grid,.res-grid{grid-template-columns:1fr 1fr}
   .step{grid-template-columns:1fr;gap:18px}
   .step .num{font-size:3rem}
@@ -278,6 +304,8 @@ footer a:hover{color:var(--gold)}
   .cta-band{flex-direction:column;align-items:flex-start}
 }
 @media (max-width:560px){
+  .donate-card{padding:24px}
+  .donate-card .copy-addr{width:100%;justify-content:center}
   body{font-size:16px}
   section{padding:76px 0}
   .wrap{padding:0 20px}

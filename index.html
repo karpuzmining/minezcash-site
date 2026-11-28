@@ -19,7 +19,7 @@
     <div>minezcash<small>Permissionless ZEC</small></div>
   </a>
   <div class="nav-links">
-    <a href="#why">Why mine</a><a href="#home">Home mining</a><a href="#account-free">Account-free pools</a><a href="#guide">Guide</a><a href="#hardware">Hardware</a><a href="#pools">Pools</a><a href="#calculator">Calculator</a><a href="#hosting">Hosting</a><a href="#faq">FAQ</a>
+    <a href="#why">Why mine</a><a href="#home">Home mining</a><a href="#account-free">Account-free pools</a><a href="#guide">Guide</a><a href="#hardware">Hardware</a><a href="#pools">Pools</a><a href="#calculator">Calculator</a><a href="#hosting">Hosting</a><a href="#faq">FAQ</a><a href="#donate">Donate</a>
     <a class="btn btn-gold" href="#guide">Start mining</a>
   </div>
   <button class="burger" aria-label="Menu">☰</button>
@@ -36,6 +36,7 @@
           <a class="btn btn-gold" href="#account-free">Mine on an account-free pool →</a>
           <a class="btn btn-ghost" href="#step-path">Go solo with your own node</a>
         </div>
+        <p class="hero-support"><a href="#donate">Support MineZcash →</a></p>
       </div>
       <div class="hero-card">
         <div class="eyebrow" style="color:#9e99a3;margin-bottom:16px">Two paths to permissionless ZEC</div>
@@ -504,6 +505,38 @@ Worker:   youraddress/<span class="g">garage-z15pro-1</span></pre>
   </div>
 </section>
 
+<section class="donate" id="donate">
+  <div class="wrap">
+    <div class="eyebrow gold">Support MineZcash</div>
+    <h2 class="display" style="margin-top:14px">Donate to the project.</h2>
+    <p class="lead" style="margin-top:16px">Donations fund the guide, the videos and the open-source tools. They aren't required, they don't change how pools or hardware are listed, and they aren't a promise of any product or return. Donations to MineZcash are not tax-deductible.</p>
+
+    <div class="donate-grid">
+      <article class="donate-card feature">
+        <span class="tag gold">Recommended</span>
+        <h3>Shielded unified address</h3>
+        <p>A shielded donation keeps the sender and the amount private. This is the preferred way to support the project.</p>
+        <div class="donate-qr"><img src="assets/qr-u1.svg" width="184" height="184" alt="QR code for the shielded MineZcash donation address"></div>
+        <div class="donate-addr-wrap" data-address="u1wjqgm5ux0xf0g47xwnn0h5c8jk0hpe7auje26d7dnsut30v7dh90akq48v339h33tghfvjrx6rfdj78mryux2e6qsdgs4cvwtpucekcmszgur22upnhvg5dhz5k89p0yg92ly09y2xkyp40q7fgw6uhvxuq2wdnt4pf35w6fjqnf9s0g">
+          <a class="donate-addr" id="addr-u1" href="zcash:u1wjqgm5ux0xf0g47xwnn0h5c8jk0hpe7auje26d7dnsut30v7dh90akq48v339h33tghfvjrx6rfdj78mryux2e6qsdgs4cvwtpucekcmszgur22upnhvg5dhz5k89p0yg92ly09y2xkyp40q7fgw6uhvxuq2wdnt4pf35w6fjqnf9s0g">u1wjqgm5ux0xf0g47xwnn0h5c8jk0hpe7auje26d7dnsut30v7dh90akq48v339h33tghfvjrx6rfdj78mryux2e6qsdgs4cvwtpucekcmszgur22upnhvg5dhz5k89p0yg92ly09y2xkyp40q7fgw6uhvxuq2wdnt4pf35w6fjqnf9s0g</a>
+          <button type="button" class="btn btn-gold copy-addr">Copy address</button>
+        </div>
+      </article>
+      <article class="donate-card">
+        <span class="tag">Alternative</span>
+        <h3>Transparent address</h3>
+        <p>Use this if your wallet can't send to a unified address. The sender and amount are visible on-chain.</p>
+        <div class="donate-qr"><img src="assets/qr-t1.svg" width="184" height="184" alt="QR code for the transparent MineZcash donation address"></div>
+        <div class="donate-addr-wrap" data-address="t1S3Xfe5iqCWz9HZLtUaaxcbZ84j6NbPVg2">
+          <a class="donate-addr" id="addr-t1" href="zcash:t1S3Xfe5iqCWz9HZLtUaaxcbZ84j6NbPVg2">t1S3Xfe5iqCWz9HZLtUaaxcbZ84j6NbPVg2</a>
+          <button type="button" class="btn btn-dark copy-addr">Copy address</button>
+        </div>
+      </article>
+    </div>
+    <p class="tnote">Scan the QR code with a Zcash wallet, or copy the address. The QR codes encode a ZIP 321 payment URI (<code>zcash:</code> plus the address). Always check the address in your wallet before you send.</p>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <div class="foot">
@@ -513,13 +546,14 @@ Worker:   youraddress/<span class="g">garage-z15pro-1</span></pre>
         <div class="indep"><b>Independent community resource.</b> Not affiliated with or endorsed by ZODL, the Electric Coin Company, the Zcash Foundation, Shielded Labs or Bootstrap. “Zcash” is used descriptively. Not affiliated with the @mineZcash account on X.</div>
       </div>
       <div><h6>Guide</h6><a href="#why">Why mine</a><a href="#home">Home mining</a><a href="#account-free">Account-free pool mining</a><a href="#how">How it works</a><a href="#guide">Step by step</a><a href="#step-shield">Shield rewards</a></div>
-      <div><h6>Tools</h6><a href="#hardware">Hardware</a><a href="#pools">Pools</a><a href="#calculator">Calculator</a><a href="#hosting">Hosting</a></div>
-      <div><h6>Community</h6><a href="https://x.com/karpuzmining">X: @karpuzmining</a><a href="https://www.youtube.com/@karpuzmining">YouTube</a><a href="https://forum.zcashcommunity.com/">Zcash Forum</a></div>
+      <div><h6>Tools</h6><a href="#hardware">Hardware</a><a href="#pools">Pools</a><a href="#calculator">Calculator</a><a href="#hosting">Hosting</a><a href="#donate">Donate</a></div>
+      <div><h6>Community</h6><a href="https://x.com/karpuzmining">X: @karpuzmining</a><a href="https://www.youtube.com/@karpuzmining">YouTube</a><a href="https://forum.zcashcommunity.com/">Zcash Forum</a><a href="#donate">Support MineZcash</a></div>
     </div>
     <div class="legal"><span>© 2026 minezcash.org · Content is informational and isn't financial, tax or legal advice.</span><span>Data sources and update times are shown next to each figure.</span></div>
   </div>
 </footer>
 
 <script src="assets/calculator.js" defer></script>
+<script src="assets/donate.js" defer></script>
 </body>
 </html>
