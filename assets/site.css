@@ -17,7 +17,8 @@ h1,h2,h3{color:var(--ink);line-height:1.1}
 h2.display{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4.4vw,3.6rem);letter-spacing:-.01em}
 h2.caps{font-weight:800;text-transform:uppercase;font-size:clamp(1.8rem,3.6vw,3rem);letter-spacing:-.01em}
 .lead{font-size:1.15rem;color:#3b3a45;max-width:720px}
-section{padding:110px 0}
+section{padding:110px 0;scroll-margin-top:84px}
+#top{scroll-margin-top:84px}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:.98rem;text-decoration:none;border:2px solid transparent;transition:.2s}
 .btn-gold{background:var(--gold);color:var(--ink)}
 .btn-gold:hover{background:var(--gold-2)}
@@ -82,8 +83,23 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;hei
 .layer.base{background:var(--gold);color:var(--ink);border-color:var(--gold)}
 .layer.base span{color:#5a4300}
 
+
+/* HOME MINING */
+.home{background:var(--sand)}
+.home .split{margin-top:44px}
+.home .panel h3{margin-top:12px}
+.home .panel p{color:#4b4852}
+.home .box{margin-top:22px}
+.home .box p{color:#4b4852;font-size:.98rem}
+.home .box.red ul.ticks li:before{border-radius:50%;background:var(--gold)}
+.home .conc{margin-top:28px}
+.home-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+@media (max-width:560px){
+  .home-ctas .btn{width:100%;justify-content:center}
+}
+
 /* HOW */
-.how{background:var(--sand)}
+.how{background:var(--paper)}
 .how-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:52px}
 .fact{background:#fff;border-radius:var(--radius);padding:28px 24px;border:1px solid var(--line)}
 .fact .big{font-size:2rem;font-weight:800;color:var(--ink);letter-spacing:-.02em}
