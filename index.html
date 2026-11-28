@@ -18,11 +18,11 @@
     <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 11v18L20 38 4 29V11z" fill="#F3B724"/><path d="M13.5 13h13v3l-8.8 9H26.5v3h-13v-3l8.8-9H13.5z" fill="#0B0B0F"/><rect x="18.6" y="8.5" width="2.8" height="4.5" fill="#0B0B0F"/><rect x="18.6" y="28" width="2.8" height="4.5" fill="#0B0B0F"/></svg>
     <div>minezcash<small>Permissionless ZEC</small></div>
   </a>
-  <div class="nav-links">
-    <a href="#why">Why mine</a><a href="#home">Home</a><a href="#how">How it works</a><a href="#decentralize">Decentralization</a><a href="#guide">Guide</a><a href="#pools">Pools</a><a href="#calculator">Calculator</a><a href="#hosting">Hosting</a><a href="#faq">FAQ</a><a href="#donate">Donate</a>
+  <div class="nav-links" id="site-nav">
+    <a href="#why">Why mine</a><a href="#home">At home</a><a href="#how">How it works</a><a href="#decentralize">Decentralization</a><a href="#guide">Guide</a><a href="#pools">Pools</a><a href="#calculator">Calculator</a><a href="#hosting">Hosted</a><a href="#rental">Rental</a><a href="#faq">FAQ</a><a href="#donate">Donate</a>
     <a class="btn btn-gold" href="#home">Start</a>
   </div>
-  <button class="burger" aria-label="Menu">☰</button>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
 </div></nav>
 
 <header class="hero" id="top">
@@ -31,23 +31,23 @@
       <div>
         <div class="eyebrow gold">The Zcash miner's guide</div>
         <h1 style="margin-top:18px">Private money starts with <em>permissionless</em> coins.</h1>
-        <p class="sub">Mining is how you earn ZEC independently, without an exchange or anyone's approval. There are three ways in: <b style="color:#fff">run machines at home</b>, <b style="color:#fff">use a hosting provider</b>, or <b style="color:#fff">rent hashrate</b>. Point any of them at a pool that doesn't require an account or KYC, with your address as the login.</p>
+        <p class="sub">Mining is how you earn ZEC independently, without an exchange or anyone's approval. This guide covers three approaches: <b style="color:#fff">mining at home</b>, <b style="color:#fff">hosted mining</b>, and <b style="color:#fff">hashrate rental</b>. Point any of them at a pool that doesn't require an account or KYC, with your address as the login.</p>
         <div class="ctas">
-          <a class="btn btn-gold" href="#home">Mine at home →</a>
-          <a class="btn btn-ghost" href="#hosting">Use a host</a>
-          <a class="btn btn-ghost" href="#rental">Rent hashrate</a>
+          <a class="btn btn-gold" href="#home">Mining at home →</a>
+          <a class="btn btn-ghost" href="#hosting">Hosted mining</a>
+          <a class="btn btn-ghost" href="#rental">Hashrate rental</a>
         </div>
-        <p class="hero-support"><a href="#donate">Support MineZcash →</a></p>
+        <p class="hero-support"><a href="#how">Learn how mining works →</a></p>
       </div>
       <div class="hero-card">
         <div class="eyebrow" style="color:#9e99a3;margin-bottom:16px">Three ways to mine ZEC</div>
         <div class="hero-paths">
-          <a class="hp" href="#home"><div class="t"><span class="pill">Home</span><b>Run machines yourself</b></div>
-            <p>In the garage or outdoors, or as heat reuse for a room or a tank of water you already pay to heat.</p></a>
-          <a class="hp" href="#hosting"><div class="t"><span class="pill o">Hosted</span><b>Use a hosting provider</b></div>
-            <p>Your machine in a professional facility, such as BlockOps, with setup and repairs handled. You keep your pool and payout address.</p></a>
-          <a class="hp" href="#rental"><div class="t"><span class="pill o">Rental</span><b>Rent Equihash hashrate</b></div>
-            <p>Services like NiceHash and MiningRigRentals let you point rented hashrate at a pool. It can cost more than it earns, and prices move.</p></a>
+          <a class="hp" href="#home"><div class="t"><span class="pill">At home</span><b>Mining at home</b></div>
+            <p>You own and run the machine yourself — in a garage, outdoors, or as heat for a room or water you already pay to warm. You handle power, noise and cooling.</p></a>
+          <a class="hp" href="#hosting"><div class="t"><span class="pill o">Hosted</span><b>Hosted mining</b></div>
+            <p>Your machine in a data-center facility that handles power, cooling and repairs. You still choose the pool and the payout address.</p></a>
+          <a class="hp" href="#rental"><div class="t"><span class="pill o">Rental</span><b>Hashrate rental</b></div>
+            <p>You rent Equihash hashrate on a marketplace and point it at a pool. There's no hardware to house, but costs can exceed earnings, and prices move.</p></a>
         </div>
         <div class="addr-note"><b>Your payout address matters.</b> Where the pool supports it, use a unified (u1…) address for shielded payouts. Otherwise, shield each transparent payout promptly.</div>
         <div class="cap">Any route: coins with no purchase history, private from the start.</div>
@@ -58,7 +58,7 @@
     <div class="stats">
       <div class="stat"><div class="v">Equihash<small>200,9</small></div><div class="k">Proof-of-work</div></div>
       <div class="stat"><div class="v">0.5208<small>ZEC</small></div><div class="k">Block subsidy · 25s blocks</div></div>
-      <div class="stat"><div class="v">3<small>ways</small></div><div class="k">Home · Hosted · Rental</div></div>
+      <div class="stat"><div class="v">3<small>ways</small></div><div class="k">At home · Hosted · Rental</div></div>
       <div class="stat"><div class="v">0<small>accounts</small></div><div class="k">Needed on account-free pools</div></div>
       <div class="stat"><div class="v" id="net-hr">44.24<small>GSol/s</small></div><div class="k">Network hashrate</div></div>
     </div>
@@ -111,7 +111,7 @@
 
 <section class="home" id="home">
   <div class="wrap">
-    <div class="eyebrow gold">Home mining</div>
+    <div class="eyebrow gold">Mining at home</div>
     <h2 class="display" style="margin-top:14px">Heat you were going to pay for anyway.</h2>
     <p class="lead" style="margin-top:16px">Every watt a miner draws becomes heat. Used well, that isn't waste: it's warmth you were probably going to buy from a space heater, a furnace or a water tank. Point the exhaust, or the water loop, at a job you already pay for, and the electricity does two things at once: it mines ZEC, and it heats your home.</p>
 
@@ -499,13 +499,13 @@ Worker:   youraddress/<span class="g">garage-z15pro-1</span></pre>
 
 <section class="hosting" id="hosting">
   <div class="wrap">
-    <div class="eyebrow">Hosting options</div>
-    <h2 class="caps" style="margin-top:14px">Too loud for the garage?</h2>
-    <p class="lead" style="margin-top:16px">You can still own the hardware and the keys. Here are three ways to run Equihash ASICs, from fully DIY to fully managed.</p>
+    <div class="eyebrow">Hosted mining</div>
+    <h2 class="caps" style="margin-top:14px">Your hardware, someone else's power and cooling.</h2>
+    <p class="lead" style="margin-top:16px">You can still own the machine and the keys. In hosted mining, it lives in a facility that supplies power and cooling. You can rent rack space and manage it yourself, or use a managed host that also handles setup and repairs.</p>
     <div class="host-grid">
-      <div class="host"><span class="tag">DIY</span><h3>Home mining</h3><p>The lowest overhead, with heat you can reuse (see Home mining above). You handle the 240 V wiring, the noise and the airflow.</p><ul><li>Best with cheap or solar power</li><li>Full physical control</li></ul></div>
+      <div class="host"><span class="tag">DIY</span><h3>Mining at home</h3><p>The lowest overhead, with heat you can reuse (see Mining at home above). You handle the 240 V wiring, the noise and the airflow.</p><ul><li>Works well with cheap or solar power</li><li>Full physical control</li></ul></div>
       <div class="host"><span class="tag">Co-location</span><h3>Self-managed rack space</h3><p>Rent power and space in a facility, ship your machines, and manage them remotely. You get industrial rates but still do the hands-on work yourself.</p><ul><li>Check contract minimums and power terms</li><li>Ask about remote reboot and hands-on fees</li></ul></div>
-      <div class="host feature"><span class="tag gold">Managed hosting</span><h3>BlockOps Mining</h3><p>Hosted Equihash ASICs with the setup, monitoring and repairs handled for you. Your machine, your pool, your payout address. It's a good option for Z15-class hardware that's too loud or power-hungry for home.</p><ul><li>Managed setup, monitoring and repairs</li><li>You keep the machine, the pool choice and the payout address</li></ul><p style="font-size:.75rem;margin-top:12px">No affiliate relationship. Mention MineZcash when you contact them.</p><a class="btn btn-gold" href="/go.php?to=blockops" target="_blank" rel="noopener">Request hosting from BlockOps →</a></div>
+      <div class="host"><span class="tag">Managed hosting</span><h3>A facility that runs the machine</h3><p>You own the hardware; the host handles racking, power, cooling, monitoring and repairs. You still choose the pool and the payout address. One operator in this category is BlockOps, which hosts Equihash ASICs, including Z15-class machines that are often too loud or power-hungry for home.</p><ul><li>Managed setup, monitoring and repairs</li><li>You keep the machine, the pool choice and the payout address</li></ul><p style="font-size:.75rem;margin-top:12px">No affiliate relationship. Mention MineZcash when you contact them.</p><a class="btn btn-dark" href="/go.php?to=blockops" target="_blank" rel="noopener">BlockOps website →</a></div>
     </div>
     <p class="tnote">Whatever you choose, keep your payout set to your own shielded address. Hosting should never mean custody of your coins.</p>
   </div>
@@ -621,8 +621,8 @@ Worker:   youraddress/<span class="g">garage-z15pro-1</span></pre>
         <p>A field guide to mining Zcash: permissionless acquisition for the privacy stack.</p>
         <div class="indep"><b>Independent community resource.</b> Not affiliated with or endorsed by ZODL, the Electric Coin Company, Shielded Labs or Bootstrap. “Zcash” is used descriptively. Not affiliated with the @mineZcash account on X.</div>
       </div>
-      <div><h6>Guide</h6><a href="#why">Why mine</a><a href="#home">Home mining</a><a href="#how">How mining works</a><a href="#decentralize">Decentralization</a><a href="#account-free">Account-free pool mining</a><a href="#guide">Step by step</a><a href="#step-shield">Shield rewards</a></div>
-      <div><h6>Tools</h6><a href="#hardware">Hardware</a><a href="#pools">Pools</a><a href="#calculator">Calculator</a><a href="#hosting">Hosting</a><a href="#donate">Donate</a></div>
+      <div><h6>Guide</h6><a href="#why">Why mine</a><a href="#home">Mining at home</a><a href="#how">How mining works</a><a href="#decentralize">Decentralization</a><a href="#account-free">Account-free pool mining</a><a href="#guide">Step by step</a><a href="#step-shield">Shield rewards</a></div>
+      <div><h6>Tools</h6><a href="#hardware">Hardware</a><a href="#pools">Pools</a><a href="#calculator">Calculator</a><a href="#hosting">Hosted mining</a><a href="#rental">Hashrate rental</a><a href="#donate">Donate</a></div>
       <div><h6>Community</h6><a href="https://x.com/karpuzmining">X: @karpuzmining</a><a href="https://www.youtube.com/@karpuzmining">YouTube</a><a href="https://forum.zcashcommunity.com/">Zcash Forum</a><a href="#donate">Support MineZcash</a></div>
     </div>
     <div class="legal"><span>© 2026 minezcash.org · Content is informational and isn't financial, tax or legal advice.</span><span>Data sources and update times are shown next to each figure.</span></div>
@@ -631,5 +631,6 @@ Worker:   youraddress/<span class="g">garage-z15pro-1</span></pre>
 
 <script src="assets/calculator.js" defer></script>
 <script src="assets/donate.js" defer></script>
+<script src="assets/nav.js" defer></script>
 </body>
 </html>

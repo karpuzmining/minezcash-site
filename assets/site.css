@@ -41,7 +41,8 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;hei
 .nav-links a{color:#d8d4dc;text-decoration:none;font-size:.88rem;font-weight:500;white-space:nowrap}
 .nav-links a:hover{color:var(--gold)}
 .nav-links .btn{padding:9px 20px;font-size:.88rem;color:var(--ink)}
-.burger{display:none;color:#fff;font-size:1.6rem;background:none;border:0}
+.burger{display:none;color:#fff;font-size:1.6rem;background:none;border:0;cursor:pointer;line-height:1;padding:8px}
+.burger:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:4px}
 
 /* HERO */
 .hero{background:radial-gradient(1200px 600px at 85% -10%,rgba(243,183,36,.22),transparent 60%),radial-gradient(800px 500px at -10% 110%,rgba(243,183,36,.08),transparent 60%),var(--ink);color:#fff;padding:56px 0 0;overflow:hidden;position:relative}
@@ -294,7 +295,11 @@ footer a:hover{color:var(--gold)}
 .indep{border:1px solid rgba(243,183,36,.35);color:#e8d6a4;border-radius:10px;padding:10px 14px;font-size:.8rem;margin-top:22px;max-width:420px}
 
 @media (max-width:1000px){
-  .nav-links{display:none}.burger{display:block}
+  .burger{display:block}
+  .nav-links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#0B0B0F;padding:8px 0 20px;border-bottom:1px solid rgba(255,255,255,.07);box-shadow:0 24px 48px rgba(0,0,0,.45);max-height:calc(100dvh - 72px);overflow-y:auto}
+  nav.main.is-open .nav-links{display:flex}
+  .nav-links a{padding:12px 28px;font-size:1rem}
+  .nav-links .btn{margin:12px 28px 4px;align-self:flex-start;color:var(--ink)}
   .hero-grid,.why-head,.stack,.calc-grid,.faq-grid,.split{grid-template-columns:1fr}
   .stats{grid-template-columns:repeat(2,1fr)}
   .stat{border-bottom:1px solid rgba(255,255,255,.08)}
@@ -306,6 +311,8 @@ footer a:hover{color:var(--gold)}
   .cta-band{flex-direction:column;align-items:flex-start}
 }
 @media (max-width:560px){
+  .nav-links a{padding-left:20px;padding-right:20px}
+  .nav-links .btn{margin-left:20px;margin-right:20px}
   .donate-card{padding:24px}
   .donate-card .copy-addr{width:100%;justify-content:center}
   body{font-size:16px}
