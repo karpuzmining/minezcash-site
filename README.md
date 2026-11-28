@@ -95,7 +95,7 @@ Framework preset: *None*. Output directory: `/`. Leave the build command empty i
 
 ## Content rules
 
-Neutral and sourced. Pools are listed, not endorsed. No profit promises. The Terra Hosting link is an affiliate link and is disclosed next to the listing and in the footer; the BlockOps link is not. See CONTRIBUTING.md in the [MineZEC](https://github.com/karpuzmining/minezcash) repo.
+Neutral and sourced. Pools are listed, not endorsed. No profit promises. See CONTRIBUTING.md in the [MineZEC](https://github.com/karpuzmining/minezcash) repo.
 
 MineZEC is an independent community resource. It is not affiliated with ZODL, ECC, Shielded Labs, ZCG or Bootstrap, and **not affiliated with the @mineZcash account on X.**
 

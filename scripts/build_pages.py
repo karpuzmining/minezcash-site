@@ -48,7 +48,7 @@ PAGES = [
         "root": "../",
         "path": "/hosting/",
         "title": "Hosted Zcash mining | minezec.org",
-        "description": "Hosted mining for Zcash ASICs: what a facility handles, and current hosting providers listed with an affiliate disclosure.",
+        "description": "Hosted mining for Zcash ASICs: what a facility handles, and current hosting providers listed.",
         "scripts": [],
         "nav": "hosting",
     },
