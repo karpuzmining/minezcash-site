@@ -18,5 +18,24 @@ function calc(){
 }
 $('preset').addEventListener('change',e=>{if(e.target.value!=='custom'){const[h,p]=e.target.value.split(',');$('hr').value=h;$('pw').value=p;}calc();});
 document.querySelectorAll('#calc input').forEach(i=>i.addEventListener('input',()=>{if(i.id==='hr'||i.id==='pw')$('preset').value='custom';calc();}));
-document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');}));
+(function(){
+  const chips=[...document.querySelectorAll('#pools .chip')];
+  if(!chips.length) return;
+  function apply(key){
+    document.querySelectorAll('#pools tbody tr').forEach(tr=>{
+      const tier=tr.getAttribute('data-tier')||'';
+      let show=true;
+      if(key==='all') show=true;
+      else if(key==='shielded') show=tr.hasAttribute('data-shielded') || (tr.classList.contains('grp') && tier==='best') || tier==='own';
+      else if(key==='solo') show=tr.hasAttribute('data-solo') || (tr.classList.contains('grp') && (tier==='best'||tier==='own')) || tier==='own';
+      else show=tier===key;
+      tr.style.display=show?'':'none';
+    });
+  }
+  chips.forEach(c=>c.addEventListener('click',()=>{
+    chips.forEach(x=>x.classList.remove('on'));
+    c.classList.add('on');
+    apply(c.getAttribute('data-filter')||'all');
+  }));
+})();
 calc();

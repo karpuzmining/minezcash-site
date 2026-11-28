@@ -6,6 +6,8 @@ declare(strict_types=1);
 
 const DESTINATIONS = [
     'blockops' => 'https://blockopsmining.com/?utm_source=minezcash&utm_medium=referral&utm_campaign=hosting',
+    // Affiliate landing (tinyurl.com/terrahosting resolves here). HTTPS, keeps ref=karpuzmining.
+    'terra' => 'https://terrahashes.com/?ref=karpuzmining',
 ];
 
 function redirect_to(string $url): void

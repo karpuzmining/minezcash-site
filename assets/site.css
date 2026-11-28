@@ -175,6 +175,10 @@ td.mono{font-family:var(--mono);font-size:.8rem}
 .eff .track i{display:block;height:100%;background:var(--gold)}
 .tnote{font-size:.8rem;color:var(--grey);margin-top:14px}
 .hardware{background:var(--sand)}
+.hardware table a{font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.hardware table a:hover{color:#7a5a00}
+.hardware .callout a,.hardware .lead a,.hardware .tnote a{font-weight:600;color:#4a3a00;text-decoration:underline;text-underline-offset:2px}
+.hardware .tnote a{color:inherit}
 .pools{background:#fff}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
 .chip{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.86rem;font-weight:600;cursor:pointer}
@@ -210,6 +214,16 @@ td.mono{font-family:var(--mono);font-size:.8rem}
 .host.feature h3{color:#fff}
 .host.feature p,.host.feature ul{color:#bdb8c3}
 .host .btn{margin-top:22px;align-self:flex-start}
+.host-providers{grid-template-columns:repeat(2,1fr);margin-top:28px}
+.host .disc-note{font-size:.75rem;margin-top:16px;color:var(--grey)}
+
+.path-picks{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.path-pick{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;text-decoration:none;color:inherit}
+.path-pick:hover{border-color:var(--gold)}
+.path-pick h4{margin:10px 0 6px;font-size:1.05rem;color:var(--ink)}
+.path-pick p{font-size:.88rem;color:#4b4852}
+
+button.chip{font:inherit;cursor:pointer}
 
 /* PoS */
 .future{background:#fff}
@@ -303,7 +317,7 @@ footer a:hover{color:var(--gold)}
   .hero-grid,.why-head,.stack,.calc-grid,.faq-grid,.split{grid-template-columns:1fr}
   .stats{grid-template-columns:repeat(2,1fr)}
   .stat{border-bottom:1px solid rgba(255,255,255,.08)}
-  .pillars,.host-grid,.future-grid,.donate-grid{grid-template-columns:1fr}
+  .pillars,.host-grid,.host-providers,.future-grid,.donate-grid,.path-picks{grid-template-columns:1fr}
   .how-grid,.res-grid{grid-template-columns:1fr 1fr}
   .step{grid-template-columns:1fr;gap:18px}
   .step .num{font-size:3rem}
