@@ -22,7 +22,7 @@ PAGES = [
         "path": "/",
         "title": "Zcash home mining — a permissionless way to acquire ZEC | minezcash.org",
         "description": "A guide to Zcash home mining and heat reuse: garage setups, hardware, pools, hosted mining and hashrate rental. Mining is permissionless acquisition, the foundation of the Zcash privacy stack.",
-        "scripts": ["donate.js"],
+        "scripts": [],
         "nav": "index",
     },
     {
@@ -119,7 +119,7 @@ def subst(template: str, mapping: dict[str, str]) -> str:
 
 
 def script_tags(root: str, extras: list[str]) -> str:
-    files = list(extras) + ["nav.js", "analytics.js"]
+    files = list(extras) + ["donate.js", "nav.js", "analytics.js"]
     # de-dupe, keep order
     seen = set()
     tags = []
