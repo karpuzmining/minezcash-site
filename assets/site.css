@@ -91,22 +91,26 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;hei
 
 
 
-/* DONATE — quiet, footer-adjacent */
-.donate{background:var(--paper);padding:36px 0 40px;border-top:1px solid var(--line)}
-.donate-quiet{border:1px solid var(--line);border-radius:14px;padding:24px 28px;background:var(--sand)}
+/* DONATE — compact block, earlier palette */
+.donate{background:var(--sand);padding:36px 0 40px}
+.donate-quiet{padding:0;border:0;background:transparent}
 .donate-quiet h2{font-family:var(--sans);font-size:1.05rem;font-weight:600;letter-spacing:0;line-height:1.3;margin:0 0 10px}
 .donate-quiet > p{font-size:.95rem;color:#4b4852;max-width:760px;margin:0 0 22px;line-height:1.55}
 .donate-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:0}
-.donate-card{display:flex;flex-direction:row;align-items:flex-start;gap:16px;min-width:0;padding:0;background:transparent;border:0}
+.donate-card{display:flex;flex-direction:row;align-items:flex-start;gap:16px;min-width:0;padding:16px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.donate-card.feature{background:var(--ink);color:#fff;border-color:var(--ink)}
 .donate-card h3{font-size:.95rem;margin:0 0 6px;font-weight:600}
 .donate-card p{font-size:.85rem;color:#4b4852;margin:0 0 8px}
+.donate-card.feature h3{color:#fff}
+.donate-card.feature p{color:#bdb8c3}
 .donate-qr{width:112px;flex:0 0 112px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px;margin:0}
 .donate-qr img{width:100%;height:auto;display:block}
 .donate-addr-wrap{min-width:0;flex:1}
 .donate-addr{font-family:var(--mono);font-size:.7rem;line-height:1.5;word-break:break-all;overflow-wrap:anywhere;color:var(--ink);text-decoration:none;display:block;margin:0 0 10px}
 .donate-addr:hover{text-decoration:underline}
-.donate .copy-addr{display:inline-flex;align-items:center;background:transparent;border:1px solid var(--line);color:var(--ink);padding:5px 12px;font-size:.78rem;font-weight:500;font-family:var(--sans);border-radius:6px;cursor:pointer;line-height:1.3}
-.donate .copy-addr:hover{border-color:var(--ink)}
+.donate-card.feature .donate-addr{color:var(--gold)}
+.donate .copy-addr{display:inline-flex;align-items:center;background:var(--gold);border:2px solid transparent;color:var(--ink);padding:5px 12px;font-size:.78rem;font-weight:600;font-family:var(--sans);border-radius:999px;cursor:pointer;line-height:1.3}
+.donate .copy-addr:hover{background:var(--gold-2)}
 .donate .copy-addr:disabled{opacity:.85;cursor:default}
 .donate .tnote{margin-top:16px}
 
@@ -382,11 +386,12 @@ footer a:hover{color:var(--gold)}
 
 /* ---- v6 multi-page, imagery, privacy note ---- */
 .nav-links a[aria-current="page"]{color:var(--gold)}
-.hashboard-band{position:relative;margin:0;background:#0B0B0F;color:var(--gold);overflow:hidden;border-top:1px solid rgba(243,183,36,.18);border-bottom:1px solid rgba(243,183,36,.18)}
-.hashboard-parallax{min-height:clamp(260px,42vw,660px);background-image:url("img/hashboard.svg?v=0d455733");background-repeat:no-repeat;background-position:center 50%;background-size:100% auto;background-attachment:fixed}
+.hashboard-band{position:relative;margin:0;padding:77px 0;background:#0B0B0F;color:var(--gold);overflow:hidden;border-top:1px solid rgba(243,183,36,.18);border-bottom:1px solid rgba(243,183,36,.18)}
+.hashboard-parallax{min-height:clamp(182px,29.4vw,462px);background-image:url("img/hashboard.svg?v=0d455733");background-repeat:no-repeat;background-position:center;background-size:auto calc(clamp(182px,29.4vw,462px) * .94);background-attachment:fixed}
 .hashboard-caption{position:absolute;bottom:14px;right:24px;left:24px;margin:0;text-align:right;font-family:var(--mono),ui-monospace,monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);opacity:.85}
 @media (max-width:800px){
-  .hashboard-parallax{background-attachment:scroll;background-size:auto 150%;background-position:center 40%;min-height:260px}
+  .hashboard-band{padding:53px 0}
+  .hashboard-parallax{background-attachment:scroll;background-size:contain;background-position:center;min-height:182px}
   .hashboard-caption{text-align:left}
 }
 @media (prefers-reduced-motion:reduce){
