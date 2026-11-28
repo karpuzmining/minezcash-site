@@ -56,9 +56,9 @@
       <div class="stat"><div class="v">0.5208<small>ZEC</small></div><div class="k">Block subsidy · 25s blocks</div></div>
       <div class="stat"><div class="v">2<small>paths</small></div><div class="k">Account-free pool · solo node</div></div>
       <div class="stat"><div class="v">0<small>accounts</small></div><div class="k">Needed on account-free pools</div></div>
-      <div class="stat"><div class="v"><span class="ph">[live]</span></div><div class="k">Network hashrate</div></div>
+      <div class="stat"><div class="v" id="net-hr">44.24<small>GSol/s</small></div><div class="k">Network hashrate</div></div>
     </div>
-    <div class="stats-note">Protocol values follow ZIP 218 and ZIP 1016. "Account-free" pools are pools that don't require accounts or KYC: their own docs say your address is the login with no signup; see the directory. Network hashrate, difficulty and price will come from a live feed.</div>
+    <div class="stats-note">Protocol values follow ZIP 218 and ZIP 1016. "Account-free" pools are pools that don't require accounts or KYC: their own docs say your address is the login with no signup; see the directory. Network hashrate as of Nov 27 2026; difficulty and price will come from a live feed.</div>
   </div>
 </header>
 
@@ -360,7 +360,7 @@ Worker:   youraddress/<span class="g">garage-z15pro-1</span></pre>
         <div class="field"><label>Electricity ($/kWh)</label><input id="kwh" type="number" value="0.08" step="0.005"><div class="hint">Example rate. Use your all-in rate.</div></div>
         <div class="field"><label>Pool fee (%)</label><input id="fee" type="number" value="1" step="0.1"></div>
         <div class="field"><label>ZEC price (USD)</label><input id="px" type="number" value="765" step="1"><div class="hint">Example: snapshot, Nov 25 2026</div></div>
-        <div class="field"><label>Network hashrate (GSol/s)</label><input id="net" type="number" value="36.9" step="0.1"><div class="hint">Example: 24h average, Nov 25 2026</div></div>
+        <div class="field"><label>Network hashrate (GSol/s)</label><input id="net" type="number" value="44.24" step="0.01"><div class="hint">Network hashrate, Nov 27 2026</div></div>
         <div class="field"><label>Block subsidy (ZEC)</label><input id="sub" type="number" value="0.520833" step="0.0001"></div>
         <div class="field"><label>Miner share of subsidy (%)</label><input id="share" type="number" value="80" step="1"></div>
         <div class="field"><label>Block time (s)</label><input id="bt" type="number" value="25" step="1"></div>
