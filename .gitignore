@@ -1,2 +1,7 @@
 .DS_Store
 *.bak
+.env
+.env.*
+.secrets/
+clicks.csv
+*.sql
