@@ -3,6 +3,7 @@ DirectoryIndex index.html
 
 <IfModule mod_rewrite.c>
 RewriteEngine On
+RewriteRule ^\.well-known/ - [L]
 # HTTP → HTTPS, then www → apex. Combined to avoid a double hop and loops.
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
