@@ -67,7 +67,7 @@ PAGES = [
         "out": "pools/index.html",
         "root": "../",
         "path": "/pools/",
-        "title": "Zcash mining pools — privacy tiers | minezcash.org",
+        "title": "Zcash mining pools | minezcash.org",
         "description": "A directory of Zcash mining pools grouped by privacy: no-account pools first, then account pools, with fees, payout schemes and shielded-payout notes.",
         "scripts": ["calculator.js"],
         "nav": "pools",

@@ -2,7 +2,7 @@
 # Every field that can change has a `verified` flag in `checks`:
 #   true  = confirmed from the pool's own page on `checked_on`
 #   false = not confirmed yet ([verify] on the site)
-# `privacy_tier`:
+# `privacy_tier` is an internal group key (not shown on the site):
 #   best  = pools that don't require accounts or KYC (address-as-login)
 #   better = account or email required, no KYC found on the pool's docs
 #   good  = account required; listed for fee structure or network share
@@ -17,7 +17,7 @@ network:
   miner_share_of_subsidy: 0.80    # ZIP 1016, verified
 
 pools:
-  # ---- Best: pools that don't require accounts or KYC ----
+  # ---- Pools that don't require accounts or KYC ----
   - id: zecminingpool
     name: Zec Mining Pool
     privacy_tier: best
@@ -178,7 +178,7 @@ pools:
     notes: "Separate from PowerPool's account-based shared Equihash pool. The solo site says no registration, no email, no KYC. ZEC hashrate was reported as 0 on the solo stats page at this check."
     checks: {account_required: true, shielded_payouts: false, fee: true, min_payout: true, stratum: true, regions: true, tor_friendly: false}
 
-  # ---- Better: account or email required, no KYC found ----
+  # ---- Account or email required, no KYC found ----
   - id: mining-dutch
     name: Mining-Dutch
     privacy_tier: better
@@ -206,7 +206,7 @@ pools:
     notes: "Create or sign in to a CoolMine account. No KYC step found on the pool's ZEC page."
     checks: {account_required: true, shielded_payouts: false, fee: true, min_payout: true, stratum: false}
 
-  # ---- Good: account required; listed for fees or network share ----
+  # ---- Account required; listed for fees or network share ----
   - id: powerpool
     name: PowerPool
     privacy_tier: good
