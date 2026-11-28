@@ -17,6 +17,7 @@ minezec-site/
 │   ├── calculator.js          # revenue/cost estimator (estimates only, never a promise)
 │   ├── donate.js
 │   ├── analytics.js           # GA4 loader (inactive until MEASUREMENT_ID is set)
+│   ├── og/                    # Open Graph / social share images (1200×630 + square)
 │   ├── img/                   # original hashboard drawing + path/heat icons
 │   ├── qr-u1.svg              # donation QR (unified)
 │   └── qr-t1.svg              # donation QR (transparent)
@@ -29,7 +30,8 @@ minezec-site/
 │   ├── build_pools.py
 │   ├── build_pages.py         # stamp header/footer into every page
 │   ├── fetch_market.py        # refresh data/market.json
-│   └── build_qr.py
+│   ├── build_qr.py
+│   └── build_og.py           # render assets/og share images (needs Chrome + Inter)
 ├── docs/screenshots/          # landing and subpage captures
 ├── sitemap.xml
 ├── robots.txt

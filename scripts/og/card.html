@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MineZEC OG card</title>
+<style>
+@font-face {
+  font-family: "Inter";
+  src: url("__INTER__") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0B0B0F;
+}
+body {
+  font-family: Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.frame {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background:
+    radial-gradient(920px 480px at 82% -8%, rgba(243,183,36,.26), transparent 58%),
+    radial-gradient(720px 460px at 8% 108%, rgba(243,183,36,.10), transparent 58%),
+    #0B0B0F;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Center safe area: a square as tall as the canvas, so a 1:1 crop still shows the lockup. */
+.safe {
+  width: min(100%, 100vh);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 6% 7%;
+}
+.logo {
+  width: 268px;
+  height: 268px;
+  display: block;
+  flex: none;
+  filter: drop-shadow(0 18px 40px rgba(243,183,36,.18));
+}
+.wordmark {
+  margin-top: 28px;
+  color: #fff;
+  font-weight: 800;
+  font-size: 92px;
+  letter-spacing: -0.02em;
+  line-height: .95;
+}
+.tagline {
+  margin-top: 16px;
+  color: #9e99a3;
+  font-weight: 500;
+  font-size: 26px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.domain {
+  margin-top: 28px;
+  color: #F3B724;
+  font-weight: 600;
+  font-size: 22px;
+  letter-spacing: .08em;
+  opacity: .9;
+}
+/* Square canvas uses a slightly larger lockup and more breathing room. */
+body.square .logo { width: 340px; height: 340px; }
+body.square .wordmark { font-size: 108px; margin-top: 36px; }
+body.square .tagline { font-size: 30px; margin-top: 20px; }
+body.square .domain { font-size: 26px; margin-top: 36px; }
+</style>
+</head>
+<body class="__SHAPE__">
+  <div class="frame">
+    <div class="safe">
+      <svg class="logo" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 2 36 11v18L20 38 4 29V11z" fill="#F3B724"/>
+        <path d="M13.5 13h13v3l-8.8 9H26.5v3h-13v-3l8.8-9H13.5z" fill="#0B0B0F"/>
+        <rect x="18.6" y="8.5" width="2.8" height="4.5" fill="#0B0B0F"/>
+        <rect x="18.6" y="28" width="2.8" height="4.5" fill="#0B0B0F"/>
+      </svg>
+      <div class="wordmark">minezec</div>
+      <div class="tagline">Permissionless Zcash</div>
+      <div class="domain">minezec.org</div>
+    </div>
+  </div>
+</body>
+</html>
