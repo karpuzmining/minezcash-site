@@ -5,7 +5,7 @@ declare(strict_types=1);
 // Log path sits outside the web root. No IP or user-agent is recorded.
 
 const DESTINATIONS = [
-    'blockops' => 'https://blockopsmining.com/?utm_source=minezcash&utm_medium=referral&utm_campaign=hosting',
+    'blockops' => 'https://blockopsmining.com/?utm_source=minezec&utm_medium=referral&utm_campaign=hosting',
     // Affiliate landing (tinyurl.com/terrahosting resolves here). HTTPS, keeps ref=karpuzmining.
     'terra' => 'https://terrahashes.com/?ref=karpuzmining',
 ];
@@ -25,7 +25,7 @@ if (!isset(DESTINATIONS[$slug])) {
 $docRoot = isset($_SERVER['DOCUMENT_ROOT']) && is_string($_SERVER['DOCUMENT_ROOT'])
     ? $_SERVER['DOCUMENT_ROOT']
     : '';
-$logDir = dirname($docRoot) . '/minezcash-clicks';
+$logDir = dirname($docRoot) . '/minezec-clicks';
 if ($docRoot !== '' && $docRoot !== '/' && !is_dir($logDir)) {
     mkdir($logDir, 0700, true);
 }

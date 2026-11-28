@@ -1,4 +1,4 @@
-/* Google Analytics 4 loader for minezcash.org.
+/* Google Analytics 4 loader for minezec.org.
  *
  * Leave MEASUREMENT_ID empty and nothing is loaded (the default).
  * When Ryan supplies a G- ID, put it in the string below and deploy.

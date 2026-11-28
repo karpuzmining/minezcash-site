@@ -11,7 +11,7 @@ URL = "https://api.coingecko.com/api/v3/simple/price?ids=zcash&vs_currencies=usd
 TZ = ZoneInfo("America/New_York")
 
 def main():
-    req = urllib.request.Request(URL, headers={"User-Agent": "minezcash.org market snapshot"})
+    req = urllib.request.Request(URL, headers={"User-Agent": "minezec.org market snapshot"})
     with urllib.request.urlopen(req, timeout=20) as r:
         data = json.load(r)
     z = data["zcash"]

@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TPL = ROOT / "templates"
-SITE = "https://minezcash.org"
+SITE = "https://minezec.org"
 
 PAGES = [
     {
@@ -26,7 +26,7 @@ PAGES = [
         "out": "index.html",
         "root": "",
         "path": "/",
-        "title": "Zcash home mining — a permissionless way to acquire ZEC | minezcash.org",
+        "title": "Zcash home mining — a permissionless way to acquire ZEC | minezec.org",
         "description": "A guide to Zcash home mining and heat reuse: garage setups, hardware, pools, hosted mining and hashrate rental. Mining is permissionless acquisition, the foundation of the Zcash privacy stack.",
         "scripts": [],
         "nav": "index",
@@ -37,7 +37,7 @@ PAGES = [
         "out": "home-mining/index.html",
         "root": "../",
         "path": "/home-mining/",
-        "title": "Zcash home mining and heat reuse | minezcash.org",
+        "title": "Zcash home mining and heat reuse | minezec.org",
         "description": "How to run a Zcash miner at home: 240 V garage setups, a worked electricity-cost example, smaller 120 V machines, and heat reuse.",
         "scripts": [],
         "nav": "home",
@@ -47,7 +47,7 @@ PAGES = [
         "out": "hosting/index.html",
         "root": "../",
         "path": "/hosting/",
-        "title": "Hosted Zcash mining | minezcash.org",
+        "title": "Hosted Zcash mining | minezec.org",
         "description": "Hosted mining for Zcash ASICs: what a facility handles, and current hosting providers listed with an affiliate disclosure.",
         "scripts": [],
         "nav": "hosting",
@@ -57,7 +57,7 @@ PAGES = [
         "out": "rental/index.html",
         "root": "../",
         "path": "/rental/",
-        "title": "Zcash hashrate rental | minezcash.org",
+        "title": "Zcash hashrate rental | minezec.org",
         "description": "How Equihash hashrate rental works for Zcash: marketplaces, costs, and pointing rented hash at a pool.",
         "scripts": [],
         "nav": "rental",
@@ -67,7 +67,7 @@ PAGES = [
         "out": "pools/index.html",
         "root": "../",
         "path": "/pools/",
-        "title": "Zcash mining pools | minezcash.org",
+        "title": "Zcash mining pools | minezec.org",
         "description": "A directory of Zcash mining pools grouped by privacy: no-account pools first, then account pools, with fees, payout schemes and shielded-payout notes.",
         "scripts": ["calculator.js"],
         "nav": "pools",
@@ -77,7 +77,7 @@ PAGES = [
         "out": "how-it-works/index.html",
         "root": "../",
         "path": "/how-it-works/",
-        "title": "How Zcash mining works | minezcash.org",
+        "title": "How Zcash mining works | minezec.org",
         "description": "How Zcash mining, decentralization and on-chain voting work, and what mining does and does not hide.",
         "scripts": [],
         "nav": "how",
@@ -87,7 +87,7 @@ PAGES = [
         "out": "guide/index.html",
         "root": "../",
         "path": "/guide/",
-        "title": "Zcash mining step-by-step guide | minezcash.org",
+        "title": "Zcash mining step-by-step guide | minezec.org",
         "description": "A here's-how guide from choosing a path to shielding payouts: home, hosted or rental mining, wallets, pools and privacy notes.",
         "scripts": [],
         "nav": "guide",
@@ -97,7 +97,7 @@ PAGES = [
         "out": "calculator/index.html",
         "root": "../",
         "path": "/calculator/",
-        "title": "Zcash mining calculator | minezcash.org",
+        "title": "Zcash mining calculator | minezec.org",
         "description": "Estimate Zcash mining revenue and electricity cost. Figures change with difficulty and price and are not a promise of profit.",
         "scripts": ["calculator.js"],
         "nav": "calc",
@@ -107,7 +107,7 @@ PAGES = [
         "out": "faq/index.html",
         "root": "../",
         "path": "/faq/",
-        "title": "Zcash mining FAQ | minezcash.org",
+        "title": "Zcash mining FAQ | minezec.org",
         "description": "Answers to common Zcash mining questions: pools, home setups, NU7, voting, and what mining does not hide.",
         "scripts": [],
         "nav": "faq",

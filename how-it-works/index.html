@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How Zcash mining works | minezcash.org</title>
+<title>How Zcash mining works | minezec.org</title>
 <meta name="description" content="How Zcash mining, decentralization and on-chain voting work, and what mining does and does not hide.">
-<link rel="canonical" href="https://minezcash.org/how-it-works/">
+<link rel="canonical" href="https://minezec.org/how-it-works/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/site.css?v=7c426295">
+<link rel="stylesheet" href="../assets/site.css?v=6f54d1e3">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="icon" href="../favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -20,7 +20,7 @@
 <nav class="main"><div class="wrap">
   <a class="brand" href="../">
     <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 11v18L20 38 4 29V11z" fill="#F3B724"/><path d="M13.5 13h13v3l-8.8 9H26.5v3h-13v-3l8.8-9H13.5z" fill="#0B0B0F"/><rect x="18.6" y="8.5" width="2.8" height="4.5" fill="#0B0B0F"/><rect x="18.6" y="28" width="2.8" height="4.5" fill="#0B0B0F"/></svg>
-    <div>minezcash<small>Permissionless ZEC</small></div>
+    <div>minezec<small>Permissionless ZEC</small></div>
   </a>
   <div class="nav-links" id="site-nav">
     <a href="../how-it-works/#why" aria-current="page">Why mine</a><a href="../home-mining/">At home</a><a href="../how-it-works/" aria-current="page">How it works</a><a href="../how-it-works/#decentralize">Decentralization</a><a href="../guide/">Guide</a><a href="../pools/">Pools</a><a href="../calculator/">Calculator</a><a href="../hosting/">Hosted</a><a href="../rental/">Rental</a><a href="../faq/">FAQ</a><a href="../#research">Open research</a>
@@ -105,7 +105,7 @@
       <tbody>
         <tr><td><b>Pool</b><br><span style="font-size:.78rem;color:var(--grey)">PPS / PPLNS / TIDES-style</span></td><td>A share for the work you contribute. Steadier payouts, with the details depending on the pool's scheme.</td><td>The pool operator</td><td>Pools that don't require accounts or KYC are listed first in the directory. Some account pools have lower fees or a larger share of the network. Smaller pools help decentralization.</td></tr>
         <tr><td><b>Solo pool</b></td><td>The whole block reward when your hashrate finds a block.</td><td>The pool operator</td><td>Usually the practical way to mine solo today. How often you find a block depends on your share of network hashrate; luck swings both ways. Examples include <a href="https://heliospool.com/" target="_blank" rel="noopener">HeliosPool</a> and <a href="https://pool.kryptex.com/zec" target="_blank" rel="noopener">Kryptex</a>; a fuller list is on <a href="https://miningpoolstats.stream/zcash" target="_blank" rel="noopener">miningpoolstats.stream/zcash</a>.</td></tr>
-        <tr><td><b>Your own node + stratum</b><br><span class="tag gold" style="margin-top:4px">Most self-sovereign</span></td><td>The whole block reward, straight to a shielded coinbase you choose.</td><td>You, with Zebra (or Zakura, in development) and a stratum bridge</td><td>Running a self-hosted node and pool is currently difficult: there aren't many ready-made solutions. MineZcash and others are working on better tooling, with no promised delivery date. A solo pool is the practical option in the meantime.</td></tr>
+        <tr><td><b>Your own node + stratum</b><br><span class="tag gold" style="margin-top:4px">Most self-sovereign</span></td><td>The whole block reward, straight to a shielded coinbase you choose.</td><td>You, with Zebra (or Zakura, in development) and a stratum bridge</td><td>Running a self-hosted node and pool is currently difficult: there aren't many ready-made solutions. MineZEC and others are working on better tooling, with no promised delivery date. A solo pool is the practical option in the meantime.</td></tr>
       </tbody>
     </table></div>
     <div class="callout">Rough rule: expected blocks per day ≈ (your hashrate ÷ network hashrate) × 3,456, which is 86,400 seconds ÷ 25-second blocks. It's an average, not a promise: real results vary with luck, difficulty and uptime. The <a href="../calculator/">calculator</a> does the math for your machine.</div>
@@ -171,7 +171,7 @@
         <p style="margin-top:10px">Miners can also be heard: in late November 2026 a pilot let miners and pools record a non-binding position on NU7.1 questions by putting a ballot in the blocks they mine.</p>
       </div>
     </div>
-    <p class="tnote">Sources: <a href="https://zips.z.cash/zip-1016" target="_blank" rel="noopener">ZIP 1016: Community and Coinholder Funding Model</a> · <a href="https://z.cash/upgrade/nu6-1/" target="_blank" rel="noopener">NU6.1 upgrade page</a> · <a href="https://forum.zcashcommunity.com/t/may-2025-polling-results-megathread/51152" target="_blank" rel="noopener">May 2025 polling results (community forum)</a> · <a href="https://shieldedlabs.net/zcash-coinholders-approve-retroactive-grants-program/" target="_blank" rel="noopener">Sept 2025 coinholder vote results</a> · <a href="https://zfnd.org/miners-have-your-say-on-nu7-1/" target="_blank" rel="noopener">Miners' on-chain NU7.1 poll (pilot)</a> · <a href="https://zeczcash.com/blog/zcash-coinholder-voting" target="_blank" rel="noopener">Coinholder voting explainer (third party)</a>. Governance details change, so check the sources before you rely on them. MineZcash doesn't take a side in any proposal.</p>
+    <p class="tnote">Sources: <a href="https://zips.z.cash/zip-1016" target="_blank" rel="noopener">ZIP 1016: Community and Coinholder Funding Model</a> · <a href="https://z.cash/upgrade/nu6-1/" target="_blank" rel="noopener">NU6.1 upgrade page</a> · <a href="https://forum.zcashcommunity.com/t/may-2025-polling-results-megathread/51152" target="_blank" rel="noopener">May 2025 polling results (community forum)</a> · <a href="https://shieldedlabs.net/zcash-coinholders-approve-retroactive-grants-program/" target="_blank" rel="noopener">Sept 2025 coinholder vote results</a> · <a href="https://zfnd.org/miners-have-your-say-on-nu7-1/" target="_blank" rel="noopener">Miners' on-chain NU7.1 poll (pilot)</a> · <a href="https://zeczcash.com/blog/zcash-coinholder-voting" target="_blank" rel="noopener">Coinholder voting explainer (third party)</a>. Governance details change, so check the sources before you rely on them. MineZEC doesn't take a side in any proposal.</p>
   </div>
 </section>
 
@@ -194,10 +194,10 @@
   <div class="wrap">
     <div class="donate-quiet">
       <h2>Support the work</h2>
-      <p>Donations fund ongoing educational tools and development projects that help move the Zcash community forward: guides, calculators, open-source tooling, and home-mining research and videos. They aren't required, they don't change how pools or hardware are listed, and they aren't a promise of any product or return. Donations to MineZcash are not tax-deductible.</p>
+      <p>Donations fund ongoing educational tools and development projects that help move the Zcash community forward: guides, calculators, open-source tooling, and home-mining research and videos. They aren't required, they don't change how pools or hardware are listed, and they aren't a promise of any product or return. Donations to MineZEC are not tax-deductible.</p>
       <div class="donate-grid">
         <article class="donate-card feature">
-          <div class="donate-qr"><img src="../assets/qr-u1.svg" width="112" height="112" alt="QR code for the shielded MineZcash donation address"></div>
+          <div class="donate-qr"><img src="../assets/qr-u1.svg" width="112" height="112" alt="QR code for the shielded MineZEC donation address"></div>
           <div class="donate-addr-wrap" data-address="u1wjqgm5ux0xf0g47xwnn0h5c8jk0hpe7auje26d7dnsut30v7dh90akq48v339h33tghfvjrx6rfdj78mryux2e6qsdgs4cvwtpucekcmszgur22upnhvg5dhz5k89p0yg92ly09y2xkyp40q7fgw6uhvxuq2wdnt4pf35w6fjqnf9s0g">
             <h3>Shielded address</h3>
             <p>Preferred. A shielded donation keeps the sender and the amount private.</p>
@@ -206,7 +206,7 @@
           </div>
         </article>
         <article class="donate-card">
-          <div class="donate-qr"><img src="../assets/qr-t1.svg" width="112" height="112" alt="QR code for the transparent MineZcash donation address"></div>
+          <div class="donate-qr"><img src="../assets/qr-t1.svg" width="112" height="112" alt="QR code for the transparent MineZEC donation address"></div>
           <div class="donate-addr-wrap" data-address="t1S3Xfe5iqCWz9HZLtUaaxcbZ84j6NbPVg2">
             <h3>Transparent address</h3>
             <p>Use this if your wallet can't send to a unified address. The sender and amount are visible on-chain.</p>
@@ -224,7 +224,7 @@
   <div class="wrap">
     <div class="foot">
       <div>
-        <a class="brand" href="../" style="margin-bottom:16px"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 11v18L20 38 4 29V11z" fill="#F3B724"/><path d="M13.5 13h13v3l-8.8 9H26.5v3h-13v-3l8.8-9H13.5z" fill="#0B0B0F"/><rect x="18.6" y="8.5" width="2.8" height="4.5" fill="#0B0B0F"/><rect x="18.6" y="28" width="2.8" height="4.5" fill="#0B0B0F"/></svg><div>minezcash.org</div></a>
+        <a class="brand" href="../" style="margin-bottom:16px"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 11v18L20 38 4 29V11z" fill="#F3B724"/><path d="M13.5 13h13v3l-8.8 9H26.5v3h-13v-3l8.8-9H13.5z" fill="#0B0B0F"/><rect x="18.6" y="8.5" width="2.8" height="4.5" fill="#0B0B0F"/><rect x="18.6" y="28" width="2.8" height="4.5" fill="#0B0B0F"/></svg><div>minezec.org</div></a>
         <p>A field guide to mining Zcash: permissionless acquisition for the privacy stack.</p>
         <div class="indep"><b>Independent community resource.</b> Not affiliated with or endorsed by ZODL, the Electric Coin Company, Shielded Labs or Bootstrap. “Zcash” is used descriptively. Not affiliated with the @mineZcash account on X.</div>
       </div>
@@ -232,12 +232,12 @@
       <div><h6>Tools</h6><a href="../home-mining/#hardware">Hardware</a><a href="../pools/">Pools</a><a href="../calculator/">Calculator</a><a href="../hosting/">Hosted mining</a><a href="../rental/">Hashrate rental</a><a href="../faq/">FAQ</a></div>
       <div><h6>Community</h6><a href="https://x.com/karpuzmining">X: @karpuzmining</a><a href="https://www.youtube.com/@karpuzmining">YouTube</a><a href="https://forum.zcashcommunity.com/">Zcash Forum</a></div>
     </div>
-    <div class="legal"><span>© 2026 minezcash.org · Content is informational and isn't financial, tax or legal advice.</span><span>The Terra Hosting link is an affiliate link; MineZcash may earn a commission. The BlockOps link is not.</span><span>If analytics are enabled, they are anonymous (IP anonymized, no advertising signals). None is active until a measurement ID is set.</span><span>Data sources and update times are shown next to each figure.</span></div>
+    <div class="legal"><span>© 2026 minezec.org · Content is informational and isn't financial, tax or legal advice.</span><span>The Terra Hosting link is an affiliate link; MineZEC may earn a commission. The BlockOps link is not.</span><span>If analytics are enabled, they are anonymous (IP anonymized, no advertising signals). None is active until a measurement ID is set.</span><span>Data sources and update times are shown next to each figure.</span></div>
   </div>
 </footer>
 
 <script src="../assets/donate.js?v=8ceb24d3" defer></script>
 <script src="../assets/nav.js?v=2d7d8bea" defer></script>
-<script src="../assets/analytics.js?v=a1ba3a44" defer></script>
+<script src="../assets/analytics.js?v=53ca8a2b" defer></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-# MineZcash pool directory seed. Listed, not endorsed.
+# MineZEC pool directory seed. Listed, not endorsed.
 # Every field that can change has a `verified` flag in `checks`:
 #   true  = confirmed from the pool's own page on `checked_on`
 #   false = not confirmed yet ([verify] on the site)
@@ -293,4 +293,4 @@ solo:
     account_required: false
     kyc_required: false
     shielded_payouts: "can mine to a shielded coinbase (ZIP 213)"
-    notes: "Running a self-hosted node and pool is currently difficult; few ready-made solutions exist. MineZcash and others are working on better tooling, with no promised delivery date. A stratum bridge in front of Zebra (or Zakura, in development) is the most self-sovereign path today. Meanwhile, use a solo pool (HeliosPool, Kryptex, 2Miners, PowerPool Solo, and others listed at miningpoolstats.stream/zcash)."
+    notes: "Running a self-hosted node and pool is currently difficult; few ready-made solutions exist. MineZEC and others are working on better tooling, with no promised delivery date. A stratum bridge in front of Zebra (or Zakura, in development) is the most self-sovereign path today. Meanwhile, use a solo pool (HeliosPool, Kryptex, 2Miners, PowerPool Solo, and others listed at miningpoolstats.stream/zcash)."

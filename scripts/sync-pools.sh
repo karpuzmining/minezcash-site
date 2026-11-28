@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Copy the pool directory data from the umbrella repo and rebuild data/pools.json.
-# Usage: scripts/sync-pools.sh [path-to-minezcash-repo]   (default: ../minezcash)
+# Usage: scripts/sync-pools.sh [path-to-minezec-repo]   (default: ../minezcash)
 set -euo pipefail
 SRC="${1:-../minezcash}/data/pools.yaml"
 cp "$SRC" data/pools.yaml
