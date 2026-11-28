@@ -59,7 +59,7 @@ pools:
       to mine, unified address as worker name, shielded or transparent payouts,
       1.5% FPPLNS, auto payouts from 0.05 ZEC, stratum zpool.io:3333. An optional
       "full account" signup asked for a phone number. Homepage live figures that
-      day (ZEC price about $38, network hashrate 8.2 GSol/s) did not match public
+      day (Zcash price about $38, network hashrate 8.2 GSol/s) did not match public
       market data, and we have not independently confirmed payouts or operations.
       Do not confuse with the long-standing zpool.ca / zpool.io multipool.
     checks: {account_required: true, shielded_payouts: false, fee: true, min_payout: true, stratum: true, regions: false, tor_friendly: false}
@@ -120,7 +120,7 @@ pools:
     regions: [Global, EU, NA, SA, SG, HK, RU, AE]
     tor_friendly: null
     share_snapshot: "~0.75%"
-    notes: "An account is only needed if you want payouts in BTC, USDT or similar, not for ZEC wallet login."
+    notes: "An account is only needed if you want payouts in BTC, USDT or similar, not for Zcash wallet login."
     checks: {account_required: true, shielded_payouts: false, fee: true, min_payout: true, stratum: true, regions: true, tor_friendly: false}
 
   - id: grandpool
@@ -175,7 +175,7 @@ pools:
     regions: [US, EU]
     tor_friendly: null
     share_snapshot: "n/a"
-    notes: "Separate from PowerPool's account-based shared Equihash pool. The solo site says no registration, no email, no KYC. ZEC hashrate was reported as 0 on the solo stats page at this check."
+    notes: "Separate from PowerPool's account-based shared Equihash pool. The solo site says no registration, no email, no KYC. Zcash hashrate was reported as 0 on the solo stats page at this check."
     checks: {account_required: true, shielded_payouts: false, fee: true, min_payout: true, stratum: true, regions: true, tor_friendly: false}
 
   # ---- Account or email required, no KYC found ----
@@ -189,7 +189,7 @@ pools:
     scheme: [D-PPS, PROP, PPLNS, SOLO]
     fee: "D-PPS 1.5%, PROP/PPLNS 1%, SOLO 0.5%"
     share_snapshot: "~0.14%"
-    notes: "Sign-up account; payout threshold is set on the account's Wallets page. No KYC step found on the pool's ZEC page."
+    notes: "Sign-up account; payout threshold is set on the account's Wallets page. No KYC step found on the pool's Zcash page."
     checks: {account_required: true, shielded_payouts: false, fee: true, min_payout: false, stratum: false}
 
   - id: coolmine
@@ -203,7 +203,7 @@ pools:
     fee: "0%"
     min_payout_zec: 0.01
     share_snapshot: "<0.01%"
-    notes: "Create or sign in to a CoolMine account. No KYC step found on the pool's ZEC page."
+    notes: "Create or sign in to a CoolMine account. No KYC step found on the pool's Zcash page."
     checks: {account_required: true, shielded_payouts: false, fee: true, min_payout: true, stratum: false}
 
   # ---- Account required; listed for fees or network share ----

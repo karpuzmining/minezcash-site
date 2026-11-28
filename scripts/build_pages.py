@@ -26,7 +26,7 @@ PAGES = [
         "out": "index.html",
         "root": "",
         "path": "/",
-        "title": "Zcash home mining — a permissionless way to acquire ZEC | minezec.org",
+        "title": "Zcash home mining — a permissionless way to acquire Zcash | minezec.org",
         "description": "A guide to Zcash home mining and heat reuse: garage setups, hardware, pools, hosted mining and hashrate rental. Mining is permissionless acquisition, the foundation of the Zcash privacy stack.",
         "scripts": [],
         "nav": "index",
