@@ -383,7 +383,7 @@ footer a:hover{color:var(--gold)}
 /* ---- v6 multi-page, imagery, privacy note ---- */
 .nav-links a[aria-current="page"]{color:var(--gold)}
 .hashboard-band{position:relative;margin:0;background:#0B0B0F;color:var(--gold);overflow:hidden;border-top:1px solid rgba(243,183,36,.18);border-bottom:1px solid rgba(243,183,36,.18)}
-.hashboard-parallax{min-height:clamp(260px,42vw,660px);background-image:url("img/hashboard.svg");background-repeat:no-repeat;background-position:center 50%;background-size:100% auto;background-attachment:fixed}
+.hashboard-parallax{min-height:clamp(260px,42vw,660px);background-image:url("img/hashboard.svg?v=0d455733");background-repeat:no-repeat;background-position:center 50%;background-size:100% auto;background-attachment:fixed}
 .hashboard-caption{position:absolute;bottom:14px;right:24px;left:24px;margin:0;text-align:right;font-family:var(--mono),ui-monospace,monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);opacity:.85}
 @media (max-width:800px){
   .hashboard-parallax{background-attachment:scroll;background-size:auto 150%;background-position:center 40%;min-height:260px}

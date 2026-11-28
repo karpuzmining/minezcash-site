@@ -5,9 +5,15 @@ Bodies live in templates/pages/<slug>.html and may contain {{root}}.
 This script needs no third-party packages. Run from the repo root:
 
     python3 scripts/build_pages.py
+
+Local CSS and JS URLs get a ?v=<sha256-8> query so caches (including
+Cloudflare) pick up a new file after a deploy. The hashboard background
+in site.css is stamped the same way.
 """
 from __future__ import annotations
 
+import hashlib
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -110,6 +116,28 @@ PAGES = [
 NAV_SLOTS = ("how", "home", "guide", "pools", "calc", "hosting", "rental", "faq", "research", "donate")
 
 
+def file_ver(path: Path, length: int = 8) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()[:length]
+
+
+def stamp_css_image_urls() -> None:
+    """Append ?v=<hash> to local images referenced from site.css."""
+    css = ROOT / "assets" / "site.css"
+    text = css.read_text()
+    pattern = re.compile(
+        r'url\((["\'])(img/[^"\'?)]+\.svg)(?:\?v=[0-9a-f]+)?\1\)'
+    )
+
+    def repl(m: re.Match[str]) -> str:
+        quote, rel = m.group(1), m.group(2)
+        ver = file_ver(ROOT / "assets" / rel)
+        return f"url({quote}{rel}?v={ver}{quote})"
+
+    new_text, n = pattern.subn(repl, text)
+    if n and new_text != text:
+        css.write_text(new_text)
+
+
 def subst(template: str, mapping: dict[str, str]) -> str:
     out = template
     # replace longer keys first so {{nav_attr_how}} isn't broken by {{nav}}
@@ -127,11 +155,14 @@ def script_tags(root: str, extras: list[str]) -> str:
         if name in seen:
             continue
         seen.add(name)
-        tags.append(f'<script src="{root}assets/{name}" defer></script>')
+        ver = file_ver(ROOT / "assets" / name)
+        tags.append(f'<script src="{root}assets/{name}?v={ver}" defer></script>')
     return "\n".join(tags)
 
 
 def build() -> None:
+    stamp_css_image_urls()
+    css_ver = file_ver(ROOT / "assets" / "site.css")
     header = (TPL / "header.html").read_text()
     footer = (TPL / "footer.html").read_text()
     written = []
@@ -150,6 +181,7 @@ def build() -> None:
             "description": page["description"],
             "canonical": SITE + page["path"],
             "root": page["root"],
+            "css_ver": css_ver,
             "scripts": script_tags(page["root"], page["scripts"]),
             **nav,
         }
