@@ -1,654 +1,547 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 720" fill="none" role="img" aria-labelledby="title desc">
-
-  <title>Illustration of an Equihash ASIC hashboard</title>
-  <desc>Original technical line drawing of a generic Equihash ASIC hashboard. Not a copy of any manufacturer's artwork. Not to scale. No trademarks.</desc>
-  <defs>
-    <pattern id="bp-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8A7040" stroke-width="0.4" opacity="0.35"/>
-    </pattern>
-    <pattern id="bp-grid-fine" width="8" height="8" patternUnits="userSpaceOnUse">
-      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#8A7040" stroke-width="0.3" opacity="0.18"/>
-    </pattern>
-  </defs>
-  <rect width="2000" height="720" fill="url(#bp-grid-fine)"/>
-  <rect width="2000" height="720" fill="url(#bp-grid)"/>
-
-<rect x="1560" y="560" width="400" height="130" rx="0" fill="rgba(196,163,90,0.04)" stroke="#C4A35A" stroke-width="1.4" />
-<line x1="1560" y1="600" x2="1960" y2="600" stroke="#C4A35A" stroke-width="0.8" />
-<line x1="1560" y1="640" x2="1960" y2="640" stroke="#C4A35A" stroke-width="0.8" />
-<text x="1574" y="586" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="600">ILLUSTRATION</text>
-<text x="1574" y="626" fill="#C4A35A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="13" text-anchor="start" font-weight="600">EQUIHASH ASIC HASHBOARD</text>
-<text x="1574" y="666" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="10" text-anchor="start" font-weight="500">NOT TO SCALE  ·  GENERIC LAYOUT  ·  NO PART NUMBERS</text>
-<text x="40" y="36" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="12" text-anchor="start" font-weight="600">MINEZCASH  /  FIELD GUIDE</text>
-<text x="40" y="58" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="500">SHEET  01  OF  01</text>
-<text x="1960" y="36" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="end" font-weight="500">REV A</text>
-<rect x="70" y="120" width="1860" height="420" rx="6" fill="rgba(196,163,90,0.03)" stroke="#C4A35A" stroke-width="2" />
-<rect x="80" y="130" width="1840" height="400" rx="3" fill="none" stroke="#8A7040" stroke-width="0.6" />
-<circle cx="92" cy="142" r="6" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
-<circle cx="92" cy="142" r="2.2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1908" cy="142" r="6" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
-<circle cx="1908" cy="142" r="2.2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="92" cy="518" r="6" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
-<circle cx="92" cy="518" r="2.2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1908" cy="518" r="6" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
-<circle cx="1908" cy="518" r="2.2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="92" cy="330.0" r="6" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
-<circle cx="92" cy="330.0" r="2.2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1908" cy="330.0" r="6" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
-<circle cx="1908" cy="330.0" r="2.2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<rect x="110" y="190" width="90" height="280" rx="3" fill="rgba(196,163,90,0.05)" stroke="#C4A35A" stroke-width="1.3" />
-<text x="118" y="208" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="10" text-anchor="start" font-weight="600">PWR</text>
-<circle cx="142" cy="260" r="16" fill="none" stroke="#C4A35A" stroke-width="1.6"/>
-<circle cx="142" cy="260" r="8" fill="none" stroke="#E8C97A" stroke-width="1.1"/>
-<text x="166" y="264" fill="#C4A35A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="start" font-weight="500">+12V</text>
-<circle cx="142" cy="320" r="16" fill="none" stroke="#C4A35A" stroke-width="1.6"/>
-<circle cx="142" cy="320" r="8" fill="none" stroke="#C4A35A" stroke-width="1.1"/>
-<text x="166" y="324" fill="#C4A35A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="start" font-weight="500">GND</text>
-<rect x="124" y="360" width="62" height="36" rx="2" fill="none" stroke="#C4A35A" stroke-width="1.3" />
-<rect x="130" y="368" width="8" height="20" rx="0" fill="rgba(232,201,122,0.15)" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="144" y="368" width="8" height="20" rx="0" fill="rgba(232,201,122,0.15)" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="158" y="368" width="8" height="20" rx="0" fill="rgba(232,201,122,0.15)" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="172" y="368" width="8" height="20" rx="0" fill="rgba(232,201,122,0.15)" stroke="#C4A35A" stroke-width="0.9" />
-<text x="126" y="412" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="start" font-weight="500">INPUT</text>
-<circle cx="140" cy="430" r="8" fill="none" stroke="#C4A35A" stroke-width="1.1"/>
-<circle cx="168" cy="430" r="8" fill="none" stroke="#C4A35A" stroke-width="1.1"/>
-<circle cx="140" cy="452" r="8" fill="none" stroke="#C4A35A" stroke-width="1.1"/>
-<circle cx="168" cy="452" r="8" fill="none" stroke="#C4A35A" stroke-width="1.1"/>
-<rect x="210" y="170" width="70" height="320" rx="2" fill="none" stroke="#8A7040" stroke-width="1" />
-<text x="218" y="188" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="10" text-anchor="start" font-weight="600">VRM</text>
-<rect x="222" y="208" width="22" height="16" rx="2" fill="none" stroke="#C4A35A" stroke-width="1" />
-<path d="M224 216 h18" fill="none" stroke="#E8C97A" stroke-width="1" />
-<rect x="250" y="208" width="18" height="16" rx="1" fill="none" stroke="#C4A35A" stroke-width="1" />
-<rect x="222" y="244" width="22" height="16" rx="2" fill="none" stroke="#C4A35A" stroke-width="1" />
-<path d="M224 252 h18" fill="none" stroke="#E8C97A" stroke-width="1" />
-<rect x="250" y="244" width="18" height="16" rx="1" fill="none" stroke="#C4A35A" stroke-width="1" />
-<rect x="222" y="280" width="22" height="16" rx="2" fill="none" stroke="#C4A35A" stroke-width="1" />
-<path d="M224 288 h18" fill="none" stroke="#E8C97A" stroke-width="1" />
-<rect x="250" y="280" width="18" height="16" rx="1" fill="none" stroke="#C4A35A" stroke-width="1" />
-<rect x="222" y="316" width="22" height="16" rx="2" fill="none" stroke="#C4A35A" stroke-width="1" />
-<path d="M224 324 h18" fill="none" stroke="#E8C97A" stroke-width="1" />
-<rect x="250" y="316" width="18" height="16" rx="1" fill="none" stroke="#C4A35A" stroke-width="1" />
-<rect x="222" y="352" width="22" height="16" rx="2" fill="none" stroke="#C4A35A" stroke-width="1" />
-<path d="M224 360 h18" fill="none" stroke="#E8C97A" stroke-width="1" />
-<rect x="250" y="352" width="18" height="16" rx="1" fill="none" stroke="#C4A35A" stroke-width="1" />
-<rect x="222" y="388" width="22" height="16" rx="2" fill="none" stroke="#C4A35A" stroke-width="1" />
-<path d="M224 396 h18" fill="none" stroke="#E8C97A" stroke-width="1" />
-<rect x="250" y="388" width="18" height="16" rx="1" fill="none" stroke="#C4A35A" stroke-width="1" />
-<rect x="222" y="424" width="22" height="16" rx="2" fill="none" stroke="#C4A35A" stroke-width="1" />
-<path d="M224 432 h18" fill="none" stroke="#E8C97A" stroke-width="1" />
-<rect x="250" y="424" width="18" height="16" rx="1" fill="none" stroke="#C4A35A" stroke-width="1" />
-<rect x="222" y="460" width="22" height="16" rx="2" fill="none" stroke="#C4A35A" stroke-width="1" />
-<path d="M224 468 h18" fill="none" stroke="#E8C97A" stroke-width="1" />
-<rect x="250" y="460" width="18" height="16" rx="1" fill="none" stroke="#C4A35A" stroke-width="1" />
-<rect x="300" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="306.0" y1="184" x2="306.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="313.14285714285717" y1="184" x2="313.14285714285717" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="320.2857142857143" y1="184" x2="320.2857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="327.42857142857144" y1="184" x2="327.42857142857144" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="334.57142857142856" y1="184" x2="334.57142857142856" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="341.7142857142857" y1="184" x2="341.7142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="348.8571428571429" y1="184" x2="348.8571428571429" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="356.0" y1="184" x2="356.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M304 188 V182 H310" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<text x="300" y="172" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="8" text-anchor="start" font-weight="500">U01</text>
-<rect x="380" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="386.0" y1="184" x2="386.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="393.14285714285717" y1="184" x2="393.14285714285717" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="400.2857142857143" y1="184" x2="400.2857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="407.42857142857144" y1="184" x2="407.42857142857144" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="414.57142857142856" y1="184" x2="414.57142857142856" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="421.7142857142857" y1="184" x2="421.7142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="428.8571428571429" y1="184" x2="428.8571428571429" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="436.0" y1="184" x2="436.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M384 188 V182 H390" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="460" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="466.0" y1="184" x2="466.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="473.14285714285717" y1="184" x2="473.14285714285717" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="480.2857142857143" y1="184" x2="480.2857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="487.42857142857144" y1="184" x2="487.42857142857144" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="494.57142857142856" y1="184" x2="494.57142857142856" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="501.7142857142857" y1="184" x2="501.7142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="508.8571428571429" y1="184" x2="508.8571428571429" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="516.0" y1="184" x2="516.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M464 188 V182 H470" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="540" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="546.0" y1="184" x2="546.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="553.1428571428571" y1="184" x2="553.1428571428571" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="560.2857142857143" y1="184" x2="560.2857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="567.4285714285714" y1="184" x2="567.4285714285714" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="574.5714285714286" y1="184" x2="574.5714285714286" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="581.7142857142857" y1="184" x2="581.7142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="588.8571428571429" y1="184" x2="588.8571428571429" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="596.0" y1="184" x2="596.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M544 188 V182 H550" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="620" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="626.0" y1="184" x2="626.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="633.1428571428571" y1="184" x2="633.1428571428571" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="640.2857142857143" y1="184" x2="640.2857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="647.4285714285714" y1="184" x2="647.4285714285714" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="654.5714285714286" y1="184" x2="654.5714285714286" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="661.7142857142857" y1="184" x2="661.7142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="668.8571428571429" y1="184" x2="668.8571428571429" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="676.0" y1="184" x2="676.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M624 188 V182 H630" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="700" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="706.0" y1="184" x2="706.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="713.1428571428571" y1="184" x2="713.1428571428571" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="720.2857142857143" y1="184" x2="720.2857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="727.4285714285714" y1="184" x2="727.4285714285714" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="734.5714285714286" y1="184" x2="734.5714285714286" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="741.7142857142857" y1="184" x2="741.7142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="748.8571428571429" y1="184" x2="748.8571428571429" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="756.0" y1="184" x2="756.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M704 188 V182 H710" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="780" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="786.0" y1="184" x2="786.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="793.1428571428571" y1="184" x2="793.1428571428571" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="800.2857142857143" y1="184" x2="800.2857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="807.4285714285714" y1="184" x2="807.4285714285714" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="814.5714285714286" y1="184" x2="814.5714285714286" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="821.7142857142857" y1="184" x2="821.7142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="828.8571428571429" y1="184" x2="828.8571428571429" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="836.0" y1="184" x2="836.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M784 188 V182 H790" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="860" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="866.0" y1="184" x2="866.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="873.1428571428571" y1="184" x2="873.1428571428571" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="880.2857142857143" y1="184" x2="880.2857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="887.4285714285714" y1="184" x2="887.4285714285714" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="894.5714285714286" y1="184" x2="894.5714285714286" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="901.7142857142857" y1="184" x2="901.7142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="908.8571428571429" y1="184" x2="908.8571428571429" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="916.0" y1="184" x2="916.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M864 188 V182 H870" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="940" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="946.0" y1="184" x2="946.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="953.1428571428571" y1="184" x2="953.1428571428571" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="960.2857142857143" y1="184" x2="960.2857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="967.4285714285714" y1="184" x2="967.4285714285714" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="974.5714285714286" y1="184" x2="974.5714285714286" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="981.7142857142857" y1="184" x2="981.7142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="988.8571428571429" y1="184" x2="988.8571428571429" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="996.0" y1="184" x2="996.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M944 188 V182 H950" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1020" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1026.0" y1="184" x2="1026.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1033.142857142857" y1="184" x2="1033.142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1040.2857142857142" y1="184" x2="1040.2857142857142" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1047.4285714285713" y1="184" x2="1047.4285714285713" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1054.5714285714287" y1="184" x2="1054.5714285714287" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1061.7142857142858" y1="184" x2="1061.7142857142858" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1068.857142857143" y1="184" x2="1068.857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1076.0" y1="184" x2="1076.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1024 188 V182 H1030" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1100" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1106.0" y1="184" x2="1106.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1113.142857142857" y1="184" x2="1113.142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1120.2857142857142" y1="184" x2="1120.2857142857142" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1127.4285714285713" y1="184" x2="1127.4285714285713" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1134.5714285714287" y1="184" x2="1134.5714285714287" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1141.7142857142858" y1="184" x2="1141.7142857142858" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1148.857142857143" y1="184" x2="1148.857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1156.0" y1="184" x2="1156.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1104 188 V182 H1110" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1180" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1186.0" y1="184" x2="1186.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1193.142857142857" y1="184" x2="1193.142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1200.2857142857142" y1="184" x2="1200.2857142857142" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1207.4285714285713" y1="184" x2="1207.4285714285713" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1214.5714285714287" y1="184" x2="1214.5714285714287" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1221.7142857142858" y1="184" x2="1221.7142857142858" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1228.857142857143" y1="184" x2="1228.857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1236.0" y1="184" x2="1236.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1184 188 V182 H1190" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1260" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1266.0" y1="184" x2="1266.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1273.142857142857" y1="184" x2="1273.142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1280.2857142857142" y1="184" x2="1280.2857142857142" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1287.4285714285713" y1="184" x2="1287.4285714285713" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1294.5714285714287" y1="184" x2="1294.5714285714287" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1301.7142857142858" y1="184" x2="1301.7142857142858" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1308.857142857143" y1="184" x2="1308.857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1316.0" y1="184" x2="1316.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1264 188 V182 H1270" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1340" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1346.0" y1="184" x2="1346.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1353.142857142857" y1="184" x2="1353.142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1360.2857142857142" y1="184" x2="1360.2857142857142" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1367.4285714285713" y1="184" x2="1367.4285714285713" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1374.5714285714287" y1="184" x2="1374.5714285714287" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1381.7142857142858" y1="184" x2="1381.7142857142858" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1388.857142857143" y1="184" x2="1388.857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1396.0" y1="184" x2="1396.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1344 188 V182 H1350" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1420" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1426.0" y1="184" x2="1426.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1433.142857142857" y1="184" x2="1433.142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1440.2857142857142" y1="184" x2="1440.2857142857142" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1447.4285714285713" y1="184" x2="1447.4285714285713" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1454.5714285714287" y1="184" x2="1454.5714285714287" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1461.7142857142858" y1="184" x2="1461.7142857142858" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1468.857142857143" y1="184" x2="1468.857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1476.0" y1="184" x2="1476.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1424 188 V182 H1430" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1500" y="178" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1506.0" y1="184" x2="1506.0" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1513.142857142857" y1="184" x2="1513.142857142857" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1520.2857142857142" y1="184" x2="1520.2857142857142" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1527.4285714285713" y1="184" x2="1527.4285714285713" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1534.5714285714287" y1="184" x2="1534.5714285714287" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1541.7142857142858" y1="184" x2="1541.7142857142858" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1548.857142857143" y1="184" x2="1548.857142857143" y2="234" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1556.0" y1="184" x2="1556.0" y2="234" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1504 188 V182 H1510" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<text x="1500" y="172" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="8" text-anchor="start" font-weight="500">U16</text>
-<rect x="300" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="306.0" y1="274" x2="306.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="313.14285714285717" y1="274" x2="313.14285714285717" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="320.2857142857143" y1="274" x2="320.2857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="327.42857142857144" y1="274" x2="327.42857142857144" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="334.57142857142856" y1="274" x2="334.57142857142856" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="341.7142857142857" y1="274" x2="341.7142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="348.8571428571429" y1="274" x2="348.8571428571429" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="356.0" y1="274" x2="356.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M304 278 V272 H310" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="380" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="386.0" y1="274" x2="386.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="393.14285714285717" y1="274" x2="393.14285714285717" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="400.2857142857143" y1="274" x2="400.2857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="407.42857142857144" y1="274" x2="407.42857142857144" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="414.57142857142856" y1="274" x2="414.57142857142856" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="421.7142857142857" y1="274" x2="421.7142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="428.8571428571429" y1="274" x2="428.8571428571429" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="436.0" y1="274" x2="436.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M384 278 V272 H390" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="460" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="466.0" y1="274" x2="466.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="473.14285714285717" y1="274" x2="473.14285714285717" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="480.2857142857143" y1="274" x2="480.2857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="487.42857142857144" y1="274" x2="487.42857142857144" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="494.57142857142856" y1="274" x2="494.57142857142856" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="501.7142857142857" y1="274" x2="501.7142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="508.8571428571429" y1="274" x2="508.8571428571429" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="516.0" y1="274" x2="516.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M464 278 V272 H470" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="540" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="546.0" y1="274" x2="546.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="553.1428571428571" y1="274" x2="553.1428571428571" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="560.2857142857143" y1="274" x2="560.2857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="567.4285714285714" y1="274" x2="567.4285714285714" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="574.5714285714286" y1="274" x2="574.5714285714286" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="581.7142857142857" y1="274" x2="581.7142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="588.8571428571429" y1="274" x2="588.8571428571429" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="596.0" y1="274" x2="596.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M544 278 V272 H550" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="620" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="626.0" y1="274" x2="626.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="633.1428571428571" y1="274" x2="633.1428571428571" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="640.2857142857143" y1="274" x2="640.2857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="647.4285714285714" y1="274" x2="647.4285714285714" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="654.5714285714286" y1="274" x2="654.5714285714286" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="661.7142857142857" y1="274" x2="661.7142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="668.8571428571429" y1="274" x2="668.8571428571429" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="676.0" y1="274" x2="676.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M624 278 V272 H630" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="700" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="706.0" y1="274" x2="706.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="713.1428571428571" y1="274" x2="713.1428571428571" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="720.2857142857143" y1="274" x2="720.2857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="727.4285714285714" y1="274" x2="727.4285714285714" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="734.5714285714286" y1="274" x2="734.5714285714286" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="741.7142857142857" y1="274" x2="741.7142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="748.8571428571429" y1="274" x2="748.8571428571429" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="756.0" y1="274" x2="756.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M704 278 V272 H710" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="780" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="786.0" y1="274" x2="786.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="793.1428571428571" y1="274" x2="793.1428571428571" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="800.2857142857143" y1="274" x2="800.2857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="807.4285714285714" y1="274" x2="807.4285714285714" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="814.5714285714286" y1="274" x2="814.5714285714286" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="821.7142857142857" y1="274" x2="821.7142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="828.8571428571429" y1="274" x2="828.8571428571429" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="836.0" y1="274" x2="836.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M784 278 V272 H790" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="860" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="866.0" y1="274" x2="866.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="873.1428571428571" y1="274" x2="873.1428571428571" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="880.2857142857143" y1="274" x2="880.2857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="887.4285714285714" y1="274" x2="887.4285714285714" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="894.5714285714286" y1="274" x2="894.5714285714286" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="901.7142857142857" y1="274" x2="901.7142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="908.8571428571429" y1="274" x2="908.8571428571429" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="916.0" y1="274" x2="916.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M864 278 V272 H870" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="940" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="946.0" y1="274" x2="946.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="953.1428571428571" y1="274" x2="953.1428571428571" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="960.2857142857143" y1="274" x2="960.2857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="967.4285714285714" y1="274" x2="967.4285714285714" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="974.5714285714286" y1="274" x2="974.5714285714286" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="981.7142857142857" y1="274" x2="981.7142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="988.8571428571429" y1="274" x2="988.8571428571429" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="996.0" y1="274" x2="996.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M944 278 V272 H950" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1020" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1026.0" y1="274" x2="1026.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1033.142857142857" y1="274" x2="1033.142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1040.2857142857142" y1="274" x2="1040.2857142857142" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1047.4285714285713" y1="274" x2="1047.4285714285713" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1054.5714285714287" y1="274" x2="1054.5714285714287" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1061.7142857142858" y1="274" x2="1061.7142857142858" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1068.857142857143" y1="274" x2="1068.857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1076.0" y1="274" x2="1076.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1024 278 V272 H1030" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1100" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1106.0" y1="274" x2="1106.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1113.142857142857" y1="274" x2="1113.142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1120.2857142857142" y1="274" x2="1120.2857142857142" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1127.4285714285713" y1="274" x2="1127.4285714285713" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1134.5714285714287" y1="274" x2="1134.5714285714287" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1141.7142857142858" y1="274" x2="1141.7142857142858" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1148.857142857143" y1="274" x2="1148.857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1156.0" y1="274" x2="1156.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1104 278 V272 H1110" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1180" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1186.0" y1="274" x2="1186.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1193.142857142857" y1="274" x2="1193.142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1200.2857142857142" y1="274" x2="1200.2857142857142" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1207.4285714285713" y1="274" x2="1207.4285714285713" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1214.5714285714287" y1="274" x2="1214.5714285714287" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1221.7142857142858" y1="274" x2="1221.7142857142858" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1228.857142857143" y1="274" x2="1228.857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1236.0" y1="274" x2="1236.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1184 278 V272 H1190" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1260" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1266.0" y1="274" x2="1266.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1273.142857142857" y1="274" x2="1273.142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1280.2857142857142" y1="274" x2="1280.2857142857142" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1287.4285714285713" y1="274" x2="1287.4285714285713" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1294.5714285714287" y1="274" x2="1294.5714285714287" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1301.7142857142858" y1="274" x2="1301.7142857142858" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1308.857142857143" y1="274" x2="1308.857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1316.0" y1="274" x2="1316.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1264 278 V272 H1270" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1340" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1346.0" y1="274" x2="1346.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1353.142857142857" y1="274" x2="1353.142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1360.2857142857142" y1="274" x2="1360.2857142857142" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1367.4285714285713" y1="274" x2="1367.4285714285713" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1374.5714285714287" y1="274" x2="1374.5714285714287" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1381.7142857142858" y1="274" x2="1381.7142857142858" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1388.857142857143" y1="274" x2="1388.857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1396.0" y1="274" x2="1396.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1344 278 V272 H1350" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1420" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1426.0" y1="274" x2="1426.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1433.142857142857" y1="274" x2="1433.142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1440.2857142857142" y1="274" x2="1440.2857142857142" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1447.4285714285713" y1="274" x2="1447.4285714285713" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1454.5714285714287" y1="274" x2="1454.5714285714287" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1461.7142857142858" y1="274" x2="1461.7142857142858" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1468.857142857143" y1="274" x2="1468.857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1476.0" y1="274" x2="1476.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1424 278 V272 H1430" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1500" y="268" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1506.0" y1="274" x2="1506.0" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1513.142857142857" y1="274" x2="1513.142857142857" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1520.2857142857142" y1="274" x2="1520.2857142857142" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1527.4285714285713" y1="274" x2="1527.4285714285713" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1534.5714285714287" y1="274" x2="1534.5714285714287" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1541.7142857142858" y1="274" x2="1541.7142857142858" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1548.857142857143" y1="274" x2="1548.857142857143" y2="324" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1556.0" y1="274" x2="1556.0" y2="324" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1504 278 V272 H1510" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="300" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="306.0" y1="364" x2="306.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="313.14285714285717" y1="364" x2="313.14285714285717" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="320.2857142857143" y1="364" x2="320.2857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="327.42857142857144" y1="364" x2="327.42857142857144" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="334.57142857142856" y1="364" x2="334.57142857142856" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="341.7142857142857" y1="364" x2="341.7142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="348.8571428571429" y1="364" x2="348.8571428571429" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="356.0" y1="364" x2="356.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M304 368 V362 H310" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="380" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="386.0" y1="364" x2="386.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="393.14285714285717" y1="364" x2="393.14285714285717" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="400.2857142857143" y1="364" x2="400.2857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="407.42857142857144" y1="364" x2="407.42857142857144" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="414.57142857142856" y1="364" x2="414.57142857142856" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="421.7142857142857" y1="364" x2="421.7142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="428.8571428571429" y1="364" x2="428.8571428571429" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="436.0" y1="364" x2="436.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M384 368 V362 H390" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="460" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="466.0" y1="364" x2="466.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="473.14285714285717" y1="364" x2="473.14285714285717" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="480.2857142857143" y1="364" x2="480.2857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="487.42857142857144" y1="364" x2="487.42857142857144" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="494.57142857142856" y1="364" x2="494.57142857142856" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="501.7142857142857" y1="364" x2="501.7142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="508.8571428571429" y1="364" x2="508.8571428571429" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="516.0" y1="364" x2="516.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M464 368 V362 H470" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="540" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="546.0" y1="364" x2="546.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="553.1428571428571" y1="364" x2="553.1428571428571" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="560.2857142857143" y1="364" x2="560.2857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="567.4285714285714" y1="364" x2="567.4285714285714" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="574.5714285714286" y1="364" x2="574.5714285714286" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="581.7142857142857" y1="364" x2="581.7142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="588.8571428571429" y1="364" x2="588.8571428571429" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="596.0" y1="364" x2="596.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M544 368 V362 H550" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="620" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="626.0" y1="364" x2="626.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="633.1428571428571" y1="364" x2="633.1428571428571" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="640.2857142857143" y1="364" x2="640.2857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="647.4285714285714" y1="364" x2="647.4285714285714" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="654.5714285714286" y1="364" x2="654.5714285714286" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="661.7142857142857" y1="364" x2="661.7142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="668.8571428571429" y1="364" x2="668.8571428571429" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="676.0" y1="364" x2="676.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M624 368 V362 H630" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="700" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="706.0" y1="364" x2="706.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="713.1428571428571" y1="364" x2="713.1428571428571" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="720.2857142857143" y1="364" x2="720.2857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="727.4285714285714" y1="364" x2="727.4285714285714" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="734.5714285714286" y1="364" x2="734.5714285714286" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="741.7142857142857" y1="364" x2="741.7142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="748.8571428571429" y1="364" x2="748.8571428571429" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="756.0" y1="364" x2="756.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M704 368 V362 H710" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="780" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="786.0" y1="364" x2="786.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="793.1428571428571" y1="364" x2="793.1428571428571" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="800.2857142857143" y1="364" x2="800.2857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="807.4285714285714" y1="364" x2="807.4285714285714" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="814.5714285714286" y1="364" x2="814.5714285714286" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="821.7142857142857" y1="364" x2="821.7142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="828.8571428571429" y1="364" x2="828.8571428571429" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="836.0" y1="364" x2="836.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M784 368 V362 H790" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="860" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="866.0" y1="364" x2="866.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="873.1428571428571" y1="364" x2="873.1428571428571" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="880.2857142857143" y1="364" x2="880.2857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="887.4285714285714" y1="364" x2="887.4285714285714" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="894.5714285714286" y1="364" x2="894.5714285714286" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="901.7142857142857" y1="364" x2="901.7142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="908.8571428571429" y1="364" x2="908.8571428571429" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="916.0" y1="364" x2="916.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M864 368 V362 H870" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="940" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="946.0" y1="364" x2="946.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="953.1428571428571" y1="364" x2="953.1428571428571" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="960.2857142857143" y1="364" x2="960.2857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="967.4285714285714" y1="364" x2="967.4285714285714" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="974.5714285714286" y1="364" x2="974.5714285714286" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="981.7142857142857" y1="364" x2="981.7142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="988.8571428571429" y1="364" x2="988.8571428571429" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="996.0" y1="364" x2="996.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M944 368 V362 H950" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1020" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1026.0" y1="364" x2="1026.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1033.142857142857" y1="364" x2="1033.142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1040.2857142857142" y1="364" x2="1040.2857142857142" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1047.4285714285713" y1="364" x2="1047.4285714285713" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1054.5714285714287" y1="364" x2="1054.5714285714287" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1061.7142857142858" y1="364" x2="1061.7142857142858" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1068.857142857143" y1="364" x2="1068.857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1076.0" y1="364" x2="1076.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1024 368 V362 H1030" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1100" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1106.0" y1="364" x2="1106.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1113.142857142857" y1="364" x2="1113.142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1120.2857142857142" y1="364" x2="1120.2857142857142" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1127.4285714285713" y1="364" x2="1127.4285714285713" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1134.5714285714287" y1="364" x2="1134.5714285714287" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1141.7142857142858" y1="364" x2="1141.7142857142858" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1148.857142857143" y1="364" x2="1148.857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1156.0" y1="364" x2="1156.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1104 368 V362 H1110" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1180" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1186.0" y1="364" x2="1186.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1193.142857142857" y1="364" x2="1193.142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1200.2857142857142" y1="364" x2="1200.2857142857142" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1207.4285714285713" y1="364" x2="1207.4285714285713" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1214.5714285714287" y1="364" x2="1214.5714285714287" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1221.7142857142858" y1="364" x2="1221.7142857142858" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1228.857142857143" y1="364" x2="1228.857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1236.0" y1="364" x2="1236.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1184 368 V362 H1190" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1260" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1266.0" y1="364" x2="1266.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1273.142857142857" y1="364" x2="1273.142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1280.2857142857142" y1="364" x2="1280.2857142857142" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1287.4285714285713" y1="364" x2="1287.4285714285713" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1294.5714285714287" y1="364" x2="1294.5714285714287" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1301.7142857142858" y1="364" x2="1301.7142857142858" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1308.857142857143" y1="364" x2="1308.857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1316.0" y1="364" x2="1316.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1264 368 V362 H1270" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1340" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1346.0" y1="364" x2="1346.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1353.142857142857" y1="364" x2="1353.142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1360.2857142857142" y1="364" x2="1360.2857142857142" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1367.4285714285713" y1="364" x2="1367.4285714285713" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1374.5714285714287" y1="364" x2="1374.5714285714287" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1381.7142857142858" y1="364" x2="1381.7142857142858" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1388.857142857143" y1="364" x2="1388.857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1396.0" y1="364" x2="1396.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1344 368 V362 H1350" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1420" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1426.0" y1="364" x2="1426.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1433.142857142857" y1="364" x2="1433.142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1440.2857142857142" y1="364" x2="1440.2857142857142" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1447.4285714285713" y1="364" x2="1447.4285714285713" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1454.5714285714287" y1="364" x2="1454.5714285714287" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1461.7142857142858" y1="364" x2="1461.7142857142858" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1468.857142857143" y1="364" x2="1468.857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1476.0" y1="364" x2="1476.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1424 368 V362 H1430" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<rect x="1500" y="358" width="62" height="62" rx="2" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.15" />
-<line x1="1506.0" y1="364" x2="1506.0" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1513.142857142857" y1="364" x2="1513.142857142857" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1520.2857142857142" y1="364" x2="1520.2857142857142" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1527.4285714285713" y1="364" x2="1527.4285714285713" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1534.5714285714287" y1="364" x2="1534.5714285714287" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1541.7142857142858" y1="364" x2="1541.7142857142858" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<line x1="1548.857142857143" y1="364" x2="1548.857142857143" y2="414" stroke="#E8C97A" stroke-width="1.05" />
-<line x1="1556.0" y1="364" x2="1556.0" y2="414" stroke="#C4A35A" stroke-width="1.05" />
-<path d="M1504 368 V362 H1510" fill="none" stroke="#C4A35A" stroke-width="0.9" />
-<path d="M300 248 H1562" fill="none" stroke="#8A7040" stroke-width="0.6" stroke-dasharray="4 3"/>
-<path d="M300 350 H1562" fill="none" stroke="#8A7040" stroke-width="0.6" stroke-dasharray="4 3"/>
-<rect x="1680" y="170" width="210" height="320" rx="3" fill="rgba(196,163,90,0.05)" stroke="#C4A35A" stroke-width="1.3" />
-<text x="1690" y="190" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="10" text-anchor="start" font-weight="600">CONTROL / DATA</text>
-<rect x="1888" y="210" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="224" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="238" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="252" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="266" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="280" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="294" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="308" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="322" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="336" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="350" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="364" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="378" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="392" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="406" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="420" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="434" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<rect x="1888" y="448" width="28" height="8" rx="0" fill="rgba(232,201,122,0.25)" stroke="#E8C97A" stroke-width="0.9" />
-<text x="1690" y="220" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="start" font-weight="500">EDGE I/O</text>
-<rect x="1696" y="250" width="120" height="28" rx="1" fill="none" stroke="#C4A35A" stroke-width="1.2" />
-<circle cx="1706" cy="259" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1706" cy="269" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1717" cy="259" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1717" cy="269" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1728" cy="259" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1728" cy="269" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1739" cy="259" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1739" cy="269" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1750" cy="259" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1750" cy="269" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1761" cy="259" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1761" cy="269" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1772" cy="259" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1772" cy="269" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1783" cy="259" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1783" cy="269" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1794" cy="259" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1794" cy="269" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1805" cy="259" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<circle cx="1805" cy="269" r="2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
-<text x="1696" y="296" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="8" text-anchor="start" font-weight="500">2×10 HEADER</text>
-<circle cx="1710" cy="330" r="7" fill="rgba(232,201,122,0.15)" stroke="#C4A35A" stroke-width="1.2"/>
-<text x="1710" y="350" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="8" text-anchor="middle" font-weight="500">PWR</text>
-<circle cx="1760" cy="330" r="7" fill="rgba(232,201,122,0.15)" stroke="#C4A35A" stroke-width="1.2"/>
-<text x="1760" y="350" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="8" text-anchor="middle" font-weight="500">RDY</text>
-<circle cx="1810" cy="330" r="7" fill="rgba(232,201,122,0.15)" stroke="#C4A35A" stroke-width="1.2"/>
-<text x="1810" y="350" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="8" text-anchor="middle" font-weight="500">ERR</text>
-<rect x="1696" y="370" width="70" height="22" rx="1" fill="none" stroke="#C4A35A" stroke-width="1.1" />
-<text x="1696" y="410" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="8" text-anchor="start" font-weight="500">FAN / SENSE</text>
-<rect x="1780" y="370" width="80" height="50" rx="1" fill="none" stroke="#C4A35A" stroke-width="1.1" />
-<text x="1788" y="398" fill="#C4A35A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="10" text-anchor="start" font-weight="600">MCU</text>
-<rect x="1696" y="440" width="90" height="30" rx="1" fill="none" stroke="#C4A35A" stroke-width="1.1" />
-<text x="1704" y="459" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="start" font-weight="500">UART</text>
-<line x1="70" y1="92" x2="1930" y2="92" stroke="#C4A35A" stroke-width="0.9" />
-<line x1="70" y1="84" x2="70" y2="100" stroke="#C4A35A" stroke-width="0.9" />
-<line x1="1930" y1="84" x2="1930" y2="100" stroke="#C4A35A" stroke-width="0.9" />
-<text x="1000.0" y="84" fill="#C4A35A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="middle" font-weight="600">BOARD LENGTH  (NOT TO SCALE)</text>
-<line x1="42" y1="120" x2="42" y2="540" stroke="#C4A35A" stroke-width="0.9" />
-<line x1="34" y1="120" x2="50" y2="120" stroke="#C4A35A" stroke-width="0.9" />
-<line x1="34" y1="540" x2="50" y2="540" stroke="#C4A35A" stroke-width="0.9" />
-<text x="32" y="330.0" fill="#C4A35A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="middle" transform="rotate(-90 32 330.0)" font-weight="600">WIDTH</text>
-<line x1="300" y1="456" x2="1562" y2="456" stroke="#8A7040" stroke-width="0.8" />
-<line x1="300" y1="450" x2="300" y2="462" stroke="#8A7040" stroke-width="0.8" />
-<line x1="1562" y1="450" x2="1562" y2="462" stroke="#8A7040" stroke-width="0.8" />
-<text x="931.0" y="474" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="10" text-anchor="middle" font-weight="500">ASIC ARRAY  ·  3 × 16  (ILLUSTRATIVE)</text>
-<line x1="142" y1="260" x2="200" y2="80" stroke="#C4A35A" stroke-width="0.9" />
-<circle cx="142" cy="260" r="2.4" fill="#C4A35A" stroke="#C4A35A" stroke-width="0"/>
-<text x="200" y="74" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="600">01  POWER INPUT</text>
-<line x1="245" y1="260" x2="250" y2="96" stroke="#C4A35A" stroke-width="0.9" />
-<circle cx="245" cy="260" r="2.4" fill="#C4A35A" stroke="#C4A35A" stroke-width="0"/>
-<text x="250" y="90" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="600">02  VOLTAGE REGULATORS</text>
-<line x1="971.0" y1="209.0" x2="980" y2="80" stroke="#C4A35A" stroke-width="0.9" />
-<circle cx="971.0" cy="209.0" r="2.4" fill="#C4A35A" stroke="#C4A35A" stroke-width="0"/>
-<text x="980" y="74" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="end" font-weight="600">03  ASIC DIE + HEATSINK FINS</text>
-<line x1="1880" y1="320" x2="1880" y2="80" stroke="#C4A35A" stroke-width="0.9" />
-<circle cx="1880" cy="320" r="2.4" fill="#C4A35A" stroke="#C4A35A" stroke-width="0"/>
-<text x="1880" y="74" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="end" font-weight="600">04  CONTROL / DATA EDGE</text>
-<line x1="331.0" y1="416" x2="360" y2="560" stroke="#C4A35A" stroke-width="0.9" />
-<circle cx="331.0" cy="416" r="2.4" fill="#C4A35A" stroke="#C4A35A" stroke-width="0"/>
-<text x="360" y="554" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="600">05  HASHING ARRAY</text>
-<path d="M22 80 H38 M30 72 V88" fill="none" stroke="#8A7040" stroke-width="0.9" />
-<path d="M1962 80 H1978 M1970 72 V88" fill="none" stroke="#8A7040" stroke-width="0.9" />
-<path d="M22 640 H38 M30 632 V648" fill="none" stroke="#8A7040" stroke-width="0.9" />
-<path d="M1512 640 H1528 M1520 632 V648" fill="none" stroke="#8A7040" stroke-width="0.9" />
+<title>Antminer Z15 Pro hashboard (illustration)</title>
+<desc>Simplified technical line drawing of the Bitmain Antminer Z15 Pro hashboard (board marking BEZ36501_3x2_HashBoard_V2.0): six BM1746AA Equihash ASICs in a 3 by 2 layout, two power groups of three, a temperature sensor beside each ASIC, one heatsink per ASIC, a power stage, a DC power input and a signal connector. Drawn from published repair documentation; component placement is simplified and not to scale. Not affiliated with Bitmain.</desc>
+<defs><pattern id="bp-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8A7040" stroke-width="0.4" opacity="0.35"/></pattern><pattern id="bp-grid-fine" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M 8 0 L 0 0 0 8" fill="none" stroke="#8A7040" stroke-width="0.3" opacity="0.18"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 9 L5 0 L10 9" fill="none" stroke="#8A7040" stroke-width="1.2"/></marker></defs>
+<rect width="2000" height="720" fill="url(#bp-grid-fine)"/>
+<rect width="2000" height="720" fill="url(#bp-grid)"/>
+<text x="40" y="36" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="12" text-anchor="start" font-weight="600" letter-spacing=".06em" >MINEZCASH  /  FIELD GUIDE</text>
+<text x="40" y="58" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="500" letter-spacing=".06em" >SHEET  01  OF  01</text>
+<text x="1960" y="36" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="end" font-weight="500" letter-spacing=".06em" >REV B</text>
+<rect x="90" y="170" width="1820" height="370" rx="6" fill="rgba(196,163,90,0.03)" stroke="#C4A35A" stroke-width="2"/>
+<rect x="100" y="180" width="1800" height="350" rx="3" fill="none" stroke="#8A7040" stroke-width="0.6"/>
+<circle cx="114" cy="194" r="6" fill="none" stroke="#C4A35A" stroke-width="1.2"/>
+<circle cx="114" cy="194" r="2.2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
+<circle cx="1886" cy="194" r="6" fill="none" stroke="#C4A35A" stroke-width="1.2"/>
+<circle cx="1886" cy="194" r="2.2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
+<circle cx="114" cy="516" r="6" fill="none" stroke="#C4A35A" stroke-width="1.2"/>
+<circle cx="114" cy="516" r="2.2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
+<circle cx="1886" cy="516" r="6" fill="none" stroke="#C4A35A" stroke-width="1.2"/>
+<circle cx="1886" cy="516" r="2.2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
+<circle cx="640" cy="194" r="6" fill="none" stroke="#C4A35A" stroke-width="1.2"/>
+<circle cx="640" cy="194" r="2.2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
+<circle cx="640" cy="516" r="6" fill="none" stroke="#C4A35A" stroke-width="1.2"/>
+<circle cx="640" cy="516" r="2.2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
+<circle cx="1840" cy="194" r="6" fill="none" stroke="#C4A35A" stroke-width="1.2"/>
+<circle cx="1840" cy="194" r="2.2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
+<circle cx="1840" cy="516" r="6" fill="none" stroke="#C4A35A" stroke-width="1.2"/>
+<circle cx="1840" cy="516" r="2.2" fill="#C4A35A" stroke="#C4A35A" stroke-width="0.8"/>
+<circle cx="152" cy="250" r="22" fill="none" stroke="#C4A35A" stroke-width="1.8"/>
+<circle cx="152" cy="250" r="11" fill="none" stroke="#E8C97A" stroke-width="1.1"/>
+<text x="152" y="254" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="14" text-anchor="middle" font-weight="700" letter-spacing=".06em" >+</text>
+<circle cx="152" cy="320" r="22" fill="none" stroke="#C4A35A" stroke-width="1.8"/>
+<circle cx="152" cy="320" r="11" fill="none" stroke="#E8C97A" stroke-width="1.1"/>
+<text x="152" y="324" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="14" text-anchor="middle" font-weight="700" letter-spacing=".06em" >−</text>
+<rect x="214" y="196" width="10" height="316" rx="0" fill="rgba(232,201,122,0.12)" stroke="#C4A35A" stroke-width="1.2"/>
+<rect x="232" y="196" width="10" height="316" rx="0" fill="rgba(196,163,90,0.08)" stroke="#C4A35A" stroke-width="1.2"/>
+<line x1="174" y1="250" x2="214" y2="250" stroke="#E8C97A" stroke-width="2.2"/>
+<line x1="174" y1="320" x2="232" y2="320" stroke="#C4A35A" stroke-width="2.2"/>
+<line x1="224" y1="232" x2="262" y2="232" stroke="#E8C97A" stroke-width="1.4"/>
+<line x1="242" y1="250" x2="262" y2="250" stroke="#C4A35A" stroke-width="1.4"/>
+<line x1="224" y1="392" x2="262" y2="392" stroke="#E8C97A" stroke-width="1.4"/>
+<line x1="242" y1="410" x2="262" y2="410" stroke="#C4A35A" stroke-width="1.4"/>
+<rect x="112" y="392" width="74" height="92" rx="2" fill="rgba(196,163,90,0.05)" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="130" cy="404.0" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="168" cy="404.0" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="130" cy="414.5" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="168" cy="414.5" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="130" cy="425.0" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="168" cy="425.0" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="130" cy="435.5" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="168" cy="435.5" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="130" cy="446.0" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="168" cy="446.0" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="130" cy="456.5" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="168" cy="456.5" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="130" cy="467.0" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="168" cy="467.0" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="130" cy="477.5" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="168" cy="477.5" r="2.3" fill="none" stroke="#E8C97A" stroke-width="0.9"/>
+<circle cx="128" cy="508" r="4" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<circle cx="128" cy="508" r="1.3" fill="#E8C97A" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="144" cy="508" r="4" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<circle cx="144" cy="508" r="1.3" fill="#E8C97A" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="160" cy="508" r="4" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<circle cx="160" cy="508" r="1.3" fill="#E8C97A" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="176" cy="508" r="4" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<circle cx="176" cy="508" r="1.3" fill="#E8C97A" stroke="#E8C97A" stroke-width="0.8"/>
+<rect x="262" y="196" width="358" height="150" rx="3" fill="rgba(196,163,90,0.02)" stroke="#8A7040" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="272" y="212" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="600" letter-spacing=".06em" >POWER GROUP 1</text>
+<rect x="276" y="230" width="46" height="46" rx="2" fill="rgba(196,163,90,0.07)" stroke="#C4A35A" stroke-width="1.3"/>
+<line x1="276" y1="238" x2="322" y2="238" stroke="#8A7040" stroke-width="0.6"/>
+<line x1="276" y1="268" x2="322" y2="268" stroke="#8A7040" stroke-width="0.6"/>
+<circle cx="284" cy="242" r="2" fill="#E8C97A" stroke="#E8C97A" stroke-width="0.8"/>
+<rect x="330" y="230" width="12" height="12" rx="1" fill="none" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="336" cy="236" r="2" fill="#E8C97A" stroke="#E8C97A" stroke-width="0.8"/>
+<rect x="352" y="250" width="16" height="26" rx="1" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.1"/>
+<line x1="352" y1="258" x2="368" y2="258" stroke="#8A7040" stroke-width="0.6"/>
+<rect x="376" y="250" width="16" height="26" rx="1" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.1"/>
+<line x1="376" y1="258" x2="392" y2="258" stroke="#8A7040" stroke-width="0.6"/>
+<rect x="400" y="250" width="16" height="26" rx="1" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.1"/>
+<line x1="400" y1="258" x2="416" y2="258" stroke="#8A7040" stroke-width="0.6"/>
+<rect x="424" y="250" width="16" height="26" rx="1" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.1"/>
+<line x1="424" y1="258" x2="440" y2="258" stroke="#8A7040" stroke-width="0.6"/>
+<rect x="448" y="250" width="16" height="26" rx="1" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.1"/>
+<line x1="448" y1="258" x2="464" y2="258" stroke="#8A7040" stroke-width="0.6"/>
+<rect x="472" y="250" width="16" height="26" rx="1" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.1"/>
+<line x1="472" y1="258" x2="488" y2="258" stroke="#8A7040" stroke-width="0.6"/>
+<rect x="500" y="226" width="50" height="34" rx="5" fill="rgba(232,201,122,0.06)" stroke="#C4A35A" stroke-width="1.2"/>
+<path d="M508 243 q6 -10 11 0 t11 0 t11 0" fill="none" stroke="#E8C97A" stroke-width="1"/>
+<rect x="560" y="226" width="50" height="34" rx="5" fill="rgba(232,201,122,0.06)" stroke="#C4A35A" stroke-width="1.2"/>
+<path d="M568 243 q6 -10 11 0 t11 0 t11 0" fill="none" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="292" cy="314" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="292" cy="314" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="287" y1="314" x2="297" y2="314" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="332" cy="314" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="332" cy="314" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="327" y1="314" x2="337" y2="314" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="372" cy="314" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="372" cy="314" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="367" y1="314" x2="377" y2="314" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="412" cy="314" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="412" cy="314" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="407" y1="314" x2="417" y2="314" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="452" cy="314" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="452" cy="314" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="447" y1="314" x2="457" y2="314" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="492" cy="314" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="492" cy="314" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="487" y1="314" x2="497" y2="314" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="532" cy="314" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="532" cy="314" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="527" y1="314" x2="537" y2="314" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="572" cy="314" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="572" cy="314" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="567" y1="314" x2="577" y2="314" stroke="#E8C97A" stroke-width="1"/>
+<rect x="296" y="288" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="324" y="288" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="352" y="288" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="380" y="288" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="408" y="288" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="436" y="288" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="464" y="288" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="492" y="288" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="520" y="288" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="548" y="288" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="262" y="362" width="358" height="150" rx="3" fill="rgba(196,163,90,0.02)" stroke="#8A7040" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="272" y="378" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="600" letter-spacing=".06em" >POWER GROUP 2</text>
+<rect x="276" y="396" width="46" height="46" rx="2" fill="rgba(196,163,90,0.07)" stroke="#C4A35A" stroke-width="1.3"/>
+<line x1="276" y1="404" x2="322" y2="404" stroke="#8A7040" stroke-width="0.6"/>
+<line x1="276" y1="434" x2="322" y2="434" stroke="#8A7040" stroke-width="0.6"/>
+<circle cx="284" cy="408" r="2" fill="#E8C97A" stroke="#E8C97A" stroke-width="0.8"/>
+<rect x="330" y="396" width="12" height="12" rx="1" fill="none" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="336" cy="402" r="2" fill="#E8C97A" stroke="#E8C97A" stroke-width="0.8"/>
+<rect x="352" y="416" width="16" height="26" rx="1" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.1"/>
+<line x1="352" y1="424" x2="368" y2="424" stroke="#8A7040" stroke-width="0.6"/>
+<rect x="376" y="416" width="16" height="26" rx="1" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.1"/>
+<line x1="376" y1="424" x2="392" y2="424" stroke="#8A7040" stroke-width="0.6"/>
+<rect x="400" y="416" width="16" height="26" rx="1" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.1"/>
+<line x1="400" y1="424" x2="416" y2="424" stroke="#8A7040" stroke-width="0.6"/>
+<rect x="424" y="416" width="16" height="26" rx="1" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.1"/>
+<line x1="424" y1="424" x2="440" y2="424" stroke="#8A7040" stroke-width="0.6"/>
+<rect x="448" y="416" width="16" height="26" rx="1" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.1"/>
+<line x1="448" y1="424" x2="464" y2="424" stroke="#8A7040" stroke-width="0.6"/>
+<rect x="472" y="416" width="16" height="26" rx="1" fill="rgba(196,163,90,0.06)" stroke="#C4A35A" stroke-width="1.1"/>
+<line x1="472" y1="424" x2="488" y2="424" stroke="#8A7040" stroke-width="0.6"/>
+<rect x="500" y="392" width="50" height="34" rx="5" fill="rgba(232,201,122,0.06)" stroke="#C4A35A" stroke-width="1.2"/>
+<path d="M508 409 q6 -10 11 0 t11 0 t11 0" fill="none" stroke="#E8C97A" stroke-width="1"/>
+<rect x="560" y="392" width="50" height="34" rx="5" fill="rgba(232,201,122,0.06)" stroke="#C4A35A" stroke-width="1.2"/>
+<path d="M568 409 q6 -10 11 0 t11 0 t11 0" fill="none" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="292" cy="480" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="292" cy="480" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="287" y1="480" x2="297" y2="480" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="332" cy="480" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="332" cy="480" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="327" y1="480" x2="337" y2="480" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="372" cy="480" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="372" cy="480" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="367" y1="480" x2="377" y2="480" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="412" cy="480" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="412" cy="480" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="407" y1="480" x2="417" y2="480" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="452" cy="480" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="452" cy="480" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="447" y1="480" x2="457" y2="480" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="492" cy="480" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="492" cy="480" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="487" y1="480" x2="497" y2="480" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="532" cy="480" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="532" cy="480" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="527" y1="480" x2="537" y2="480" stroke="#E8C97A" stroke-width="1"/>
+<circle cx="572" cy="480" r="14" fill="none" stroke="#C4A35A" stroke-width="1.3"/>
+<circle cx="572" cy="480" r="8" fill="none" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="567" y1="480" x2="577" y2="480" stroke="#E8C97A" stroke-width="1"/>
+<rect x="296" y="454" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="324" y="454" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="352" y="454" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="380" y="454" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="408" y="454" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="436" y="454" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="464" y="454" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="492" y="454" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="520" y="454" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<rect x="548" y="454" width="10" height="5" rx="0" fill="none" stroke="#8A7040" stroke-width="0.9"/>
+<polyline points="830.0,275.0 830.0,435.0 1230.0,435.0 1230.0,275.0 1630.0,275.0 1630.0,435.0" fill="none" stroke="#8A7040" stroke-width="1.2" stroke-dasharray="3 5"/>
+<rect x="660" y="200" width="340" height="150" rx="4" fill="rgba(196,163,90,0.025)" stroke="#8A7040" stroke-width="1.1" stroke-dasharray="7 4"/>
+<line x1="685.1428571428571" y1="212" x2="685.1428571428571" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="696.2857142857143" y1="212" x2="696.2857142857143" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="707.4285714285714" y1="212" x2="707.4285714285714" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="718.5714285714286" y1="212" x2="718.5714285714286" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="729.7142857142857" y1="212" x2="729.7142857142857" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="740.8571428571429" y1="212" x2="740.8571428571429" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="752.0" y1="212" x2="752.0" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="763.1428571428571" y1="212" x2="763.1428571428571" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="774.2857142857142" y1="212" x2="774.2857142857142" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="785.4285714285714" y1="212" x2="785.4285714285714" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="796.5714285714286" y1="212" x2="796.5714285714286" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="807.7142857142858" y1="212" x2="807.7142857142858" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="818.8571428571429" y1="212" x2="818.8571428571429" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="830.0" y1="212" x2="830.0" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="841.1428571428571" y1="212" x2="841.1428571428571" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="852.2857142857142" y1="212" x2="852.2857142857142" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="863.4285714285714" y1="212" x2="863.4285714285714" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="874.5714285714286" y1="212" x2="874.5714285714286" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="885.7142857142857" y1="212" x2="885.7142857142857" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="896.8571428571429" y1="212" x2="896.8571428571429" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="908.0" y1="212" x2="908.0" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="919.1428571428571" y1="212" x2="919.1428571428571" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="930.2857142857142" y1="212" x2="930.2857142857142" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="941.4285714285714" y1="212" x2="941.4285714285714" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="952.5714285714286" y1="212" x2="952.5714285714286" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="963.7142857142858" y1="212" x2="963.7142857142858" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="974.8571428571429" y1="212" x2="974.8571428571429" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<circle cx="668" cy="208" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="665.4" y1="208" x2="670.6" y2="208" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="992" cy="208" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="989.4" y1="208" x2="994.6" y2="208" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="668" cy="342" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="665.4" y1="342" x2="670.6" y2="342" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="992" cy="342" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="989.4" y1="342" x2="994.6" y2="342" stroke="#E8C97A" stroke-width="0.8"/>
+<rect x="778.0" y="223.0" width="104" height="104" rx="3" fill="#0B0B0F" stroke="#C4A35A" stroke-width="1.6"/>
+<rect x="786.0" y="231.0" width="88" height="88" rx="2" fill="rgba(196,163,90,0.06)" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="794.0" y1="239.0" x2="794.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="803.0" y1="239.0" x2="803.0" y2="311.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="812.0" y1="239.0" x2="812.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="821.0" y1="239.0" x2="821.0" y2="311.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="830.0" y1="239.0" x2="830.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="839.0" y1="239.0" x2="839.0" y2="311.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="848.0" y1="239.0" x2="848.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="857.0" y1="239.0" x2="857.0" y2="311.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="866.0" y1="239.0" x2="866.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<path d="M782.0 237.0 V227.0 H792.0" fill="none" stroke="#E8C97A" stroke-width="1"/>
+<text x="830.0" y="343.0" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="12" text-anchor="middle" font-weight="600" letter-spacing=".06em" >ASIC 0</text>
+<rect x="893.0" y="230.0" width="14" height="14" rx="1" fill="#0B0B0F" stroke="#E8C97A" stroke-width="1.1"/>
+<circle cx="900.0" cy="237.0" r="2.4" fill="#E8C97A" stroke="#E8C97A" stroke-width="0.8"/>
+<path d="M690 330 H970" stroke="#8A7040" stroke-width=".8" stroke-dasharray="2 4"/>
+<rect x="660" y="360" width="340" height="150" rx="4" fill="rgba(196,163,90,0.025)" stroke="#8A7040" stroke-width="1.1" stroke-dasharray="7 4"/>
+<line x1="685.1428571428571" y1="372" x2="685.1428571428571" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="696.2857142857143" y1="372" x2="696.2857142857143" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="707.4285714285714" y1="372" x2="707.4285714285714" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="718.5714285714286" y1="372" x2="718.5714285714286" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="729.7142857142857" y1="372" x2="729.7142857142857" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="740.8571428571429" y1="372" x2="740.8571428571429" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="752.0" y1="372" x2="752.0" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="763.1428571428571" y1="372" x2="763.1428571428571" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="774.2857142857142" y1="372" x2="774.2857142857142" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="785.4285714285714" y1="372" x2="785.4285714285714" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="796.5714285714286" y1="372" x2="796.5714285714286" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="807.7142857142858" y1="372" x2="807.7142857142858" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="818.8571428571429" y1="372" x2="818.8571428571429" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="830.0" y1="372" x2="830.0" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="841.1428571428571" y1="372" x2="841.1428571428571" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="852.2857142857142" y1="372" x2="852.2857142857142" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="863.4285714285714" y1="372" x2="863.4285714285714" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="874.5714285714286" y1="372" x2="874.5714285714286" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="885.7142857142857" y1="372" x2="885.7142857142857" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="896.8571428571429" y1="372" x2="896.8571428571429" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="908.0" y1="372" x2="908.0" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="919.1428571428571" y1="372" x2="919.1428571428571" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="930.2857142857142" y1="372" x2="930.2857142857142" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="941.4285714285714" y1="372" x2="941.4285714285714" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="952.5714285714286" y1="372" x2="952.5714285714286" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="963.7142857142858" y1="372" x2="963.7142857142858" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="974.8571428571429" y1="372" x2="974.8571428571429" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<circle cx="668" cy="368" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="665.4" y1="368" x2="670.6" y2="368" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="992" cy="368" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="989.4" y1="368" x2="994.6" y2="368" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="668" cy="502" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="665.4" y1="502" x2="670.6" y2="502" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="992" cy="502" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="989.4" y1="502" x2="994.6" y2="502" stroke="#E8C97A" stroke-width="0.8"/>
+<rect x="778.0" y="383.0" width="104" height="104" rx="3" fill="#0B0B0F" stroke="#C4A35A" stroke-width="1.6"/>
+<rect x="786.0" y="391.0" width="88" height="88" rx="2" fill="rgba(196,163,90,0.06)" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="794.0" y1="399.0" x2="794.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="803.0" y1="399.0" x2="803.0" y2="471.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="812.0" y1="399.0" x2="812.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="821.0" y1="399.0" x2="821.0" y2="471.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="830.0" y1="399.0" x2="830.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="839.0" y1="399.0" x2="839.0" y2="471.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="848.0" y1="399.0" x2="848.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="857.0" y1="399.0" x2="857.0" y2="471.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="866.0" y1="399.0" x2="866.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<path d="M782.0 397.0 V387.0 H792.0" fill="none" stroke="#E8C97A" stroke-width="1"/>
+<text x="830.0" y="503.0" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="12" text-anchor="middle" font-weight="600" letter-spacing=".06em" >ASIC 1</text>
+<rect x="893.0" y="390.0" width="14" height="14" rx="1" fill="#0B0B0F" stroke="#E8C97A" stroke-width="1.1"/>
+<circle cx="900.0" cy="397.0" r="2.4" fill="#E8C97A" stroke="#E8C97A" stroke-width="0.8"/>
+<path d="M690 490 H970" stroke="#8A7040" stroke-width=".8" stroke-dasharray="2 4"/>
+<rect x="1060" y="360" width="340" height="150" rx="4" fill="rgba(196,163,90,0.025)" stroke="#8A7040" stroke-width="1.1" stroke-dasharray="7 4"/>
+<line x1="1085.142857142857" y1="372" x2="1085.142857142857" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1096.2857142857142" y1="372" x2="1096.2857142857142" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1107.4285714285713" y1="372" x2="1107.4285714285713" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1118.5714285714287" y1="372" x2="1118.5714285714287" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1129.7142857142858" y1="372" x2="1129.7142857142858" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1140.857142857143" y1="372" x2="1140.857142857143" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1152.0" y1="372" x2="1152.0" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1163.142857142857" y1="372" x2="1163.142857142857" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1174.2857142857142" y1="372" x2="1174.2857142857142" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1185.4285714285713" y1="372" x2="1185.4285714285713" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1196.5714285714287" y1="372" x2="1196.5714285714287" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1207.7142857142858" y1="372" x2="1207.7142857142858" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1218.857142857143" y1="372" x2="1218.857142857143" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1230.0" y1="372" x2="1230.0" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1241.142857142857" y1="372" x2="1241.142857142857" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1252.2857142857142" y1="372" x2="1252.2857142857142" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1263.4285714285713" y1="372" x2="1263.4285714285713" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1274.5714285714284" y1="372" x2="1274.5714285714284" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1285.7142857142858" y1="372" x2="1285.7142857142858" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1296.857142857143" y1="372" x2="1296.857142857143" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1308.0" y1="372" x2="1308.0" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1319.142857142857" y1="372" x2="1319.142857142857" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1330.2857142857142" y1="372" x2="1330.2857142857142" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1341.4285714285716" y1="372" x2="1341.4285714285716" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1352.5714285714284" y1="372" x2="1352.5714285714284" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1363.7142857142858" y1="372" x2="1363.7142857142858" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1374.857142857143" y1="372" x2="1374.857142857143" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<circle cx="1068" cy="368" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1065.4" y1="368" x2="1070.6" y2="368" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="1392" cy="368" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1389.4" y1="368" x2="1394.6" y2="368" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="1068" cy="502" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1065.4" y1="502" x2="1070.6" y2="502" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="1392" cy="502" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1389.4" y1="502" x2="1394.6" y2="502" stroke="#E8C97A" stroke-width="0.8"/>
+<rect x="1178.0" y="383.0" width="104" height="104" rx="3" fill="#0B0B0F" stroke="#C4A35A" stroke-width="1.6"/>
+<rect x="1186.0" y="391.0" width="88" height="88" rx="2" fill="rgba(196,163,90,0.06)" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="1194.0" y1="399.0" x2="1194.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1203.0" y1="399.0" x2="1203.0" y2="471.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1212.0" y1="399.0" x2="1212.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1221.0" y1="399.0" x2="1221.0" y2="471.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1230.0" y1="399.0" x2="1230.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1239.0" y1="399.0" x2="1239.0" y2="471.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1248.0" y1="399.0" x2="1248.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1257.0" y1="399.0" x2="1257.0" y2="471.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1266.0" y1="399.0" x2="1266.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<path d="M1182.0 397.0 V387.0 H1192.0" fill="none" stroke="#E8C97A" stroke-width="1"/>
+<text x="1230.0" y="503.0" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="12" text-anchor="middle" font-weight="600" letter-spacing=".06em" >ASIC 2</text>
+<rect x="1293.0" y="390.0" width="14" height="14" rx="1" fill="#0B0B0F" stroke="#E8C97A" stroke-width="1.1"/>
+<circle cx="1300.0" cy="397.0" r="2.4" fill="#E8C97A" stroke="#E8C97A" stroke-width="0.8"/>
+<path d="M1090 490 H1370" stroke="#8A7040" stroke-width=".8" stroke-dasharray="2 4"/>
+<rect x="1060" y="200" width="340" height="150" rx="4" fill="rgba(196,163,90,0.025)" stroke="#8A7040" stroke-width="1.1" stroke-dasharray="7 4"/>
+<line x1="1085.142857142857" y1="212" x2="1085.142857142857" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1096.2857142857142" y1="212" x2="1096.2857142857142" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1107.4285714285713" y1="212" x2="1107.4285714285713" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1118.5714285714287" y1="212" x2="1118.5714285714287" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1129.7142857142858" y1="212" x2="1129.7142857142858" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1140.857142857143" y1="212" x2="1140.857142857143" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1152.0" y1="212" x2="1152.0" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1163.142857142857" y1="212" x2="1163.142857142857" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1174.2857142857142" y1="212" x2="1174.2857142857142" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1185.4285714285713" y1="212" x2="1185.4285714285713" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1196.5714285714287" y1="212" x2="1196.5714285714287" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1207.7142857142858" y1="212" x2="1207.7142857142858" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1218.857142857143" y1="212" x2="1218.857142857143" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1230.0" y1="212" x2="1230.0" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1241.142857142857" y1="212" x2="1241.142857142857" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1252.2857142857142" y1="212" x2="1252.2857142857142" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1263.4285714285713" y1="212" x2="1263.4285714285713" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1274.5714285714284" y1="212" x2="1274.5714285714284" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1285.7142857142858" y1="212" x2="1285.7142857142858" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1296.857142857143" y1="212" x2="1296.857142857143" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1308.0" y1="212" x2="1308.0" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1319.142857142857" y1="212" x2="1319.142857142857" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1330.2857142857142" y1="212" x2="1330.2857142857142" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1341.4285714285716" y1="212" x2="1341.4285714285716" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1352.5714285714284" y1="212" x2="1352.5714285714284" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1363.7142857142858" y1="212" x2="1363.7142857142858" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1374.857142857143" y1="212" x2="1374.857142857143" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<circle cx="1068" cy="208" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1065.4" y1="208" x2="1070.6" y2="208" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="1392" cy="208" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1389.4" y1="208" x2="1394.6" y2="208" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="1068" cy="342" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1065.4" y1="342" x2="1070.6" y2="342" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="1392" cy="342" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1389.4" y1="342" x2="1394.6" y2="342" stroke="#E8C97A" stroke-width="0.8"/>
+<rect x="1178.0" y="223.0" width="104" height="104" rx="3" fill="#0B0B0F" stroke="#C4A35A" stroke-width="1.6"/>
+<rect x="1186.0" y="231.0" width="88" height="88" rx="2" fill="rgba(196,163,90,0.06)" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="1194.0" y1="239.0" x2="1194.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1203.0" y1="239.0" x2="1203.0" y2="311.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1212.0" y1="239.0" x2="1212.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1221.0" y1="239.0" x2="1221.0" y2="311.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1230.0" y1="239.0" x2="1230.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1239.0" y1="239.0" x2="1239.0" y2="311.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1248.0" y1="239.0" x2="1248.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1257.0" y1="239.0" x2="1257.0" y2="311.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1266.0" y1="239.0" x2="1266.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<path d="M1182.0 237.0 V227.0 H1192.0" fill="none" stroke="#E8C97A" stroke-width="1"/>
+<text x="1230.0" y="343.0" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="12" text-anchor="middle" font-weight="600" letter-spacing=".06em" >ASIC 3</text>
+<rect x="1293.0" y="230.0" width="14" height="14" rx="1" fill="#0B0B0F" stroke="#E8C97A" stroke-width="1.1"/>
+<circle cx="1300.0" cy="237.0" r="2.4" fill="#E8C97A" stroke="#E8C97A" stroke-width="0.8"/>
+<path d="M1090 330 H1370" stroke="#8A7040" stroke-width=".8" stroke-dasharray="2 4"/>
+<rect x="1460" y="200" width="340" height="150" rx="4" fill="rgba(196,163,90,0.025)" stroke="#8A7040" stroke-width="1.1" stroke-dasharray="7 4"/>
+<line x1="1485.142857142857" y1="212" x2="1485.142857142857" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1496.2857142857142" y1="212" x2="1496.2857142857142" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1507.4285714285713" y1="212" x2="1507.4285714285713" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1518.5714285714287" y1="212" x2="1518.5714285714287" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1529.7142857142858" y1="212" x2="1529.7142857142858" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1540.857142857143" y1="212" x2="1540.857142857143" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1552.0" y1="212" x2="1552.0" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1563.142857142857" y1="212" x2="1563.142857142857" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1574.2857142857142" y1="212" x2="1574.2857142857142" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1585.4285714285713" y1="212" x2="1585.4285714285713" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1596.5714285714287" y1="212" x2="1596.5714285714287" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1607.7142857142858" y1="212" x2="1607.7142857142858" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1618.857142857143" y1="212" x2="1618.857142857143" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1630.0" y1="212" x2="1630.0" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1641.142857142857" y1="212" x2="1641.142857142857" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1652.2857142857142" y1="212" x2="1652.2857142857142" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1663.4285714285713" y1="212" x2="1663.4285714285713" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1674.5714285714284" y1="212" x2="1674.5714285714284" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1685.7142857142858" y1="212" x2="1685.7142857142858" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1696.857142857143" y1="212" x2="1696.857142857143" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1708.0" y1="212" x2="1708.0" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1719.142857142857" y1="212" x2="1719.142857142857" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1730.2857142857142" y1="212" x2="1730.2857142857142" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1741.4285714285716" y1="212" x2="1741.4285714285716" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1752.5714285714284" y1="212" x2="1752.5714285714284" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1763.7142857142858" y1="212" x2="1763.7142857142858" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1774.857142857143" y1="212" x2="1774.857142857143" y2="338" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<circle cx="1468" cy="208" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1465.4" y1="208" x2="1470.6" y2="208" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="1792" cy="208" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1789.4" y1="208" x2="1794.6" y2="208" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="1468" cy="342" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1465.4" y1="342" x2="1470.6" y2="342" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="1792" cy="342" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1789.4" y1="342" x2="1794.6" y2="342" stroke="#E8C97A" stroke-width="0.8"/>
+<rect x="1578.0" y="223.0" width="104" height="104" rx="3" fill="#0B0B0F" stroke="#C4A35A" stroke-width="1.6"/>
+<rect x="1586.0" y="231.0" width="88" height="88" rx="2" fill="rgba(196,163,90,0.06)" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="1594.0" y1="239.0" x2="1594.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1603.0" y1="239.0" x2="1603.0" y2="311.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1612.0" y1="239.0" x2="1612.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1621.0" y1="239.0" x2="1621.0" y2="311.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1630.0" y1="239.0" x2="1630.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1639.0" y1="239.0" x2="1639.0" y2="311.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1648.0" y1="239.0" x2="1648.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1657.0" y1="239.0" x2="1657.0" y2="311.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1666.0" y1="239.0" x2="1666.0" y2="311.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<path d="M1582.0 237.0 V227.0 H1592.0" fill="none" stroke="#E8C97A" stroke-width="1"/>
+<text x="1630.0" y="343.0" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="12" text-anchor="middle" font-weight="600" letter-spacing=".06em" >ASIC 4</text>
+<rect x="1693.0" y="230.0" width="14" height="14" rx="1" fill="#0B0B0F" stroke="#E8C97A" stroke-width="1.1"/>
+<circle cx="1700.0" cy="237.0" r="2.4" fill="#E8C97A" stroke="#E8C97A" stroke-width="0.8"/>
+<path d="M1490 330 H1770" stroke="#8A7040" stroke-width=".8" stroke-dasharray="2 4"/>
+<rect x="1460" y="360" width="340" height="150" rx="4" fill="rgba(196,163,90,0.025)" stroke="#8A7040" stroke-width="1.1" stroke-dasharray="7 4"/>
+<line x1="1485.142857142857" y1="372" x2="1485.142857142857" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1496.2857142857142" y1="372" x2="1496.2857142857142" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1507.4285714285713" y1="372" x2="1507.4285714285713" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1518.5714285714287" y1="372" x2="1518.5714285714287" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1529.7142857142858" y1="372" x2="1529.7142857142858" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1540.857142857143" y1="372" x2="1540.857142857143" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1552.0" y1="372" x2="1552.0" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1563.142857142857" y1="372" x2="1563.142857142857" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1574.2857142857142" y1="372" x2="1574.2857142857142" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1585.4285714285713" y1="372" x2="1585.4285714285713" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1596.5714285714287" y1="372" x2="1596.5714285714287" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1607.7142857142858" y1="372" x2="1607.7142857142858" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1618.857142857143" y1="372" x2="1618.857142857143" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1630.0" y1="372" x2="1630.0" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1641.142857142857" y1="372" x2="1641.142857142857" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1652.2857142857142" y1="372" x2="1652.2857142857142" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1663.4285714285713" y1="372" x2="1663.4285714285713" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1674.5714285714284" y1="372" x2="1674.5714285714284" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1685.7142857142858" y1="372" x2="1685.7142857142858" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1696.857142857143" y1="372" x2="1696.857142857143" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1708.0" y1="372" x2="1708.0" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1719.142857142857" y1="372" x2="1719.142857142857" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1730.2857142857142" y1="372" x2="1730.2857142857142" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1741.4285714285716" y1="372" x2="1741.4285714285716" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1752.5714285714284" y1="372" x2="1752.5714285714284" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1763.7142857142858" y1="372" x2="1763.7142857142858" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<line x1="1774.857142857143" y1="372" x2="1774.857142857143" y2="498" stroke="#8A7040" stroke-width="0.5" opacity="0.45"/>
+<circle cx="1468" cy="368" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1465.4" y1="368" x2="1470.6" y2="368" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="1792" cy="368" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1789.4" y1="368" x2="1794.6" y2="368" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="1468" cy="502" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1465.4" y1="502" x2="1470.6" y2="502" stroke="#E8C97A" stroke-width="0.8"/>
+<circle cx="1792" cy="502" r="4.5" fill="none" stroke="#C4A35A" stroke-width="1"/>
+<line x1="1789.4" y1="502" x2="1794.6" y2="502" stroke="#E8C97A" stroke-width="0.8"/>
+<rect x="1578.0" y="383.0" width="104" height="104" rx="3" fill="#0B0B0F" stroke="#C4A35A" stroke-width="1.6"/>
+<rect x="1586.0" y="391.0" width="88" height="88" rx="2" fill="rgba(196,163,90,0.06)" stroke="#8A7040" stroke-width="0.7"/>
+<line x1="1594.0" y1="399.0" x2="1594.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1603.0" y1="399.0" x2="1603.0" y2="471.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1612.0" y1="399.0" x2="1612.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1621.0" y1="399.0" x2="1621.0" y2="471.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1630.0" y1="399.0" x2="1630.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1639.0" y1="399.0" x2="1639.0" y2="471.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1648.0" y1="399.0" x2="1648.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1657.0" y1="399.0" x2="1657.0" y2="471.0" stroke="#C4A35A" stroke-width="0.9" opacity="0.8"/>
+<line x1="1666.0" y1="399.0" x2="1666.0" y2="471.0" stroke="#E8C97A" stroke-width="0.9" opacity="0.8"/>
+<path d="M1582.0 397.0 V387.0 H1592.0" fill="none" stroke="#E8C97A" stroke-width="1"/>
+<text x="1630.0" y="503.0" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="12" text-anchor="middle" font-weight="600" letter-spacing=".06em" >ASIC 5</text>
+<rect x="1693.0" y="390.0" width="14" height="14" rx="1" fill="#0B0B0F" stroke="#E8C97A" stroke-width="1.1"/>
+<circle cx="1700.0" cy="397.0" r="2.4" fill="#E8C97A" stroke="#E8C97A" stroke-width="0.8"/>
+<path d="M1490 490 H1770" stroke="#8A7040" stroke-width=".8" stroke-dasharray="2 4"/>
+<text x="660" y="531" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="12" text-anchor="start" font-weight="600" letter-spacing=".06em" >BEZ36501_3x2_HashBoard_V2.0</text>
+<text x="1905" y="215" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="end" font-weight="600" letter-spacing=".06em" >EXHAUST</text>
+<text x="1905" y="513" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="end" font-weight="600" letter-spacing=".06em" >INTAKE</text>
+<line x1="1868" y1="490" x2="1868" y2="248" stroke="#8A7040" stroke-width="1.2" stroke-dasharray="4 4"/>
+<path d="M1868 248 l-5 10 M1868 248 l5 10" stroke="#8A7040" stroke-width="1.2" fill="none"/>
+<text x="1850" y="372" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle" font-weight="600" letter-spacing=".06em" transform="rotate(-90 1850 372)">AIRFLOW</text>
+<text x="960" y="112" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="14" text-anchor="start" font-weight="600" letter-spacing=".06em" >EQUIHASH ASIC</text>
+<text x="960" y="130" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="500" letter-spacing=".06em" >BM1746AA · 6 PER BOARD</text>
+<line x1="970" y1="136" x2="1268" y2="252" stroke="#E8C97A" stroke-width="0.8" opacity="0.8"/>
+<circle cx="1268" cy="252" r="2.6" fill="#E8C97A" stroke="#E8C97A" stroke-width="1"/>
+<text x="1420" y="112" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="14" text-anchor="start" font-weight="600" letter-spacing=".06em" >HEATSINK</text>
+<text x="1420" y="130" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="500" letter-spacing=".06em" >ONE PER ASIC</text>
+<line x1="1430" y1="136" x2="1792" y2="204" stroke="#E8C97A" stroke-width="0.8" opacity="0.8"/>
+<circle cx="1792" cy="204" r="2.6" fill="#E8C97A" stroke="#E8C97A" stroke-width="1"/>
+<text x="1660" y="150" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="14" text-anchor="start" font-weight="600" letter-spacing=".06em" >TEMP SENSOR</text>
+<text x="1660" y="168" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="500" letter-spacing=".06em" >BESIDE EACH ASIC</text>
+<line x1="1670" y1="174" x2="1700" y2="237" stroke="#E8C97A" stroke-width="0.8" opacity="0.8"/>
+<circle cx="1700" cy="237" r="2.6" fill="#E8C97A" stroke="#E8C97A" stroke-width="1"/>
+<text x="112" y="112" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="14" text-anchor="start" font-weight="600" letter-spacing=".06em" >POWER INPUT</text>
+<text x="112" y="130" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="500" letter-spacing=".06em" >DC · +  /  −</text>
+<line x1="122" y1="136" x2="152" y2="228" stroke="#E8C97A" stroke-width="0.8" opacity="0.8"/>
+<circle cx="152" cy="228" r="2.6" fill="#E8C97A" stroke="#E8C97A" stroke-width="1"/>
+<text x="312" y="112" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="14" text-anchor="start" font-weight="600" letter-spacing=".06em" >VOLTAGE DOMAIN</text>
+<text x="312" y="130" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="500" letter-spacing=".06em" >POWER GROUP · 3 ASICs</text>
+<line x1="322" y1="136" x2="440" y2="200" stroke="#E8C97A" stroke-width="0.8" opacity="0.8"/>
+<circle cx="440" cy="200" r="2.6" fill="#E8C97A" stroke="#E8C97A" stroke-width="1"/>
+<text x="540" y="140" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="14" text-anchor="start" font-weight="600" letter-spacing=".06em" >PMIC + MOSFETS</text>
+<line x1="550" y1="146" x2="460" y2="262" stroke="#E8C97A" stroke-width="0.8" opacity="0.8"/>
+<circle cx="460" cy="262" r="2.6" fill="#E8C97A" stroke="#E8C97A" stroke-width="1"/>
+<text x="330" y="585" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="14" text-anchor="start" font-weight="600" letter-spacing=".06em" >REGULATOR TEMP</text>
+<line x1="340" y1="567" x2="336" y2="402" stroke="#E8C97A" stroke-width="0.8" opacity="0.8"/>
+<circle cx="336" cy="402" r="2.6" fill="#E8C97A" stroke="#E8C97A" stroke-width="1"/>
+<text x="112" y="585" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="14" text-anchor="start" font-weight="600" letter-spacing=".06em" >SIGNAL CONNECTOR</text>
+<text x="112" y="603" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="500" letter-spacing=".06em" >+ TEST POINTS</text>
+<line x1="122" y1="567" x2="148" y2="488" stroke="#E8C97A" stroke-width="0.8" opacity="0.8"/>
+<circle cx="148" cy="488" r="2.6" fill="#E8C97A" stroke="#E8C97A" stroke-width="1"/>
+<text x="640" y="585" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="14" text-anchor="start" font-weight="600" letter-spacing=".06em" >BULK CAPACITORS</text>
+<line x1="650" y1="567" x2="530" y2="478" stroke="#E8C97A" stroke-width="0.8" opacity="0.8"/>
+<circle cx="530" cy="478" r="2.6" fill="#E8C97A" stroke="#E8C97A" stroke-width="1"/>
+<text x="910" y="585" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="14" text-anchor="start" font-weight="600" letter-spacing=".06em" >SERIAL CHAIN</text>
+<text x="910" y="603" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="500" letter-spacing=".06em" >ASIC 0 → 5</text>
+<line x1="920" y1="567" x2="1030" y2="435" stroke="#E8C97A" stroke-width="0.8" opacity="0.8"/>
+<circle cx="1030" cy="435" r="2.6" fill="#E8C97A" stroke="#E8C97A" stroke-width="1"/>
+<rect x="1500" y="566" width="460" height="128" rx="0" fill="rgba(196,163,90,0.04)" stroke="#C4A35A" stroke-width="1.4"/>
+<line x1="1500" y1="604" x2="1960" y2="604" stroke="#C4A35A" stroke-width="0.8"/>
+<line x1="1500" y1="644" x2="1960" y2="644" stroke="#C4A35A" stroke-width="0.8"/>
+<text x="1514" y="592" fill="#E8C97A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="11" text-anchor="start" font-weight="600" letter-spacing=".06em" >ILLUSTRATION</text>
+<text x="1514" y="630" fill="#C4A35A" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="13" text-anchor="start" font-weight="600" letter-spacing=".06em" >ANTMINER Z15 PRO HASHBOARD</text>
+<text x="1514" y="656" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="10.5" text-anchor="start" font-weight="500" letter-spacing=".06em" >BEZ36501  ·  6 × BM1746AA  ·  2 POWER GROUPS × 3 ASICs</text>
+<text x="1514" y="676" fill="#8A7040" font-family="IBM Plex Mono, JetBrains Mono, ui-monospace, monospace" font-size="9.5" text-anchor="start" font-weight="500" letter-spacing=".06em" >SIMPLIFIED PLACEMENT · NOT TO SCALE · NOT AFFILIATED WITH BITMAIN</text>
 </svg>
