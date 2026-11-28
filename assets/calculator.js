@@ -16,8 +16,11 @@ function calc(){
   $('o-be').textContent='$'+fmt(be,3)+'/kWh';
   $('o-eff').textContent=hr>0?fmt(pw/(hr/1e3),2)+' J/kSol':'n/a';
 }
-$('preset').addEventListener('change',e=>{if(e.target.value!=='custom'){const[h,p]=e.target.value.split(',');$('hr').value=h;$('pw').value=p;}calc();});
-document.querySelectorAll('#calc input').forEach(i=>i.addEventListener('input',()=>{if(i.id==='hr'||i.id==='pw')$('preset').value='custom';calc();}));
+const preset=$('preset');
+if(preset && $('hr')){
+  preset.addEventListener('change',e=>{if(e.target.value!=='custom'){const[h,p]=e.target.value.split(',');$('hr').value=h;$('pw').value=p;}calc();});
+  document.querySelectorAll('#calc input, #calculator input').forEach(i=>i.addEventListener('input',()=>{if(i.id==='hr'||i.id==='pw')preset.value='custom';calc();}));
+}
 (function(){
   const chips=[...document.querySelectorAll('#pools .chip')];
   if(!chips.length) return;
@@ -38,4 +41,4 @@ document.querySelectorAll('#calc input').forEach(i=>i.addEventListener('input',(
     apply(c.getAttribute('data-filter')||'all');
   }));
 })();
-calc();
+if($('hr') && $('net')) calc();

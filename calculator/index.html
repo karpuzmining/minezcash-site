@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zcash mining calculator | minezcash.org</title>
+<meta name="description" content="Estimate Zcash mining revenue and electricity cost. Figures change with difficulty and price and are not a promise of profit.">
+<link rel="canonical" href="https://minezcash.org/calculator/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+</head>
+<body>
+
+<div class="topbar">NU7 is live: 25-second blocks and a per-block subsidy divided by three. Daily issuance is unchanged. <a href="../how-it-works/">What changed for miners →</a></div>
+
+<nav class="main"><div class="wrap">
+  <a class="brand" href="../">
+    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 11v18L20 38 4 29V11z" fill="#F3B724"/><path d="M13.5 13h13v3l-8.8 9H26.5v3h-13v-3l8.8-9H13.5z" fill="#0B0B0F"/><rect x="18.6" y="8.5" width="2.8" height="4.5" fill="#0B0B0F"/><rect x="18.6" y="28" width="2.8" height="4.5" fill="#0B0B0F"/></svg>
+    <div>minezcash<small>Permissionless ZEC</small></div>
+  </a>
+  <div class="nav-links" id="site-nav">
+    <a href="../how-it-works/#why">Why mine</a><a href="../home-mining/">At home</a><a href="../how-it-works/">How it works</a><a href="../how-it-works/#decentralize">Decentralization</a><a href="../guide/">Guide</a><a href="../pools/">Pools</a><a href="../calculator/" aria-current="page">Calculator</a><a href="../hosting/">Hosted</a><a href="../rental/">Rental</a><a href="../faq/">FAQ</a><a href="../#research">Open research</a><a href="../#donate">Donate</a>
+    <a class="btn btn-gold" href="../home-mining/">Start</a>
+  </div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+</div></nav>
+
+<section class="calc" id="calculator">
+  <div class="wrap">
+    <div class="eyebrow gold">Profitability calculator</div>
+    <h2 class="display" style="margin-top:14px">Estimate costs and revenue.</h2>
+    <p class="lead" style="margin-top:14px">Defaults are <b>example values</b> (a Z15 Pro at $0.08/kWh, plus a Nov 25 2026 network and price snapshot). Edit any field. The live site will pull network hashrate and price automatically.</p>
+    <div class="calc-grid">
+      <form class="calc-in" id="calc" onsubmit="return false">
+        <div class="field full"><label>Miner preset</label>
+          <select id="preset">
+            <option value="840,2780">Antminer Z15 Pro: 840 kSol/s · 2,780 W</option>
+            <option value="565,2483">Antminer Z15K: 565 kSol/s · 2,483 W</option>
+            <option value="525,2483">Antminer Z15K: 525 kSol/s · 2,483 W</option>
+            <option value="420,1510">Antminer Z15: 420 kSol/s · 1,510 W</option>
+            <option value="320,1510">Antminer Z15j: 320 kSol/s · 1,510 W</option>
+            <option value="135,1418">Antminer Z11: 135 kSol/s · 1,418 W</option>
+            <option value="custom">Custom</option>
+          </select></div>
+        <div class="field"><label>Your hashrate (kSol/s)</label><input id="hr" type="number" value="840" step="1"></div>
+        <div class="field"><label>Power draw (W)</label><input id="pw" type="number" value="2780" step="10"></div>
+        <div class="field"><label>Electricity ($/kWh)</label><input id="kwh" type="number" value="0.08" step="0.005"><div class="hint">Example rate. Use your all-in rate.</div></div>
+        <div class="field"><label>Pool fee (%)</label><input id="fee" type="number" value="1" step="0.1"></div>
+        <div class="field"><label>ZEC price (USD)</label><input id="px" type="number" value="765" step="1"><div class="hint">Example: snapshot, Nov 25 2026</div></div>
+        <div class="field"><label>Network hashrate (GSol/s)</label><input id="net" type="number" value="44.24" step="0.01"><div class="hint">Network hashrate, Nov 27 2026</div></div>
+        <div class="field"><label>Block subsidy (ZEC)</label><input id="sub" type="number" value="0.520833" step="0.0001"></div>
+        <div class="field"><label>Miner share of subsidy (%)</label><input id="share" type="number" value="80" step="1"></div>
+        <div class="field"><label>Block time (s)</label><input id="bt" type="number" value="25" step="1"></div>
+        <div class="field"><label>Uptime (%)</label><input id="up" type="number" value="98" step="1"></div>
+      </form>
+      <div class="calc-out">
+        <div>
+          <div class="k">Estimated net profit / day</div>
+          <div class="profit" id="o-profit">$0</div>
+          <div id="o-month" style="font-weight:600">≈ $0 / month</div>
+          <div class="calc-rows">
+            <div><span>ZEC mined / day</span><span id="o-zec">0</span></div>
+            <div><span>Revenue / day</span><span id="o-rev">$0</span></div>
+            <div><span>Power cost / day</span><span id="o-pow">$0</span></div>
+            <div><span>Break-even electricity</span><span id="o-be">$0/kWh</span></div>
+            <div><span>Efficiency</span><span id="o-eff">0 J/kSol</span></div>
+          </div>
+        </div>
+        <div class="disc">Estimate only, not a promise of returns. It leaves out transaction fees (miners keep 40% after NU7), pool luck, hardware cost, cooling, taxes and difficulty changes. This isn't financial advice.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="../" style="margin-bottom:16px"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 11v18L20 38 4 29V11z" fill="#F3B724"/><path d="M13.5 13h13v3l-8.8 9H26.5v3h-13v-3l8.8-9H13.5z" fill="#0B0B0F"/><rect x="18.6" y="8.5" width="2.8" height="4.5" fill="#0B0B0F"/><rect x="18.6" y="28" width="2.8" height="4.5" fill="#0B0B0F"/></svg><div>minezcash.org</div></a>
+        <p>A field guide to mining Zcash: permissionless acquisition for the privacy stack.</p>
+        <div class="indep"><b>Independent community resource.</b> Not affiliated with or endorsed by ZODL, the Electric Coin Company, Shielded Labs or Bootstrap. “Zcash” is used descriptively. Not affiliated with the @mineZcash account on X.</div>
+      </div>
+      <div><h6>Guide</h6><a href="../how-it-works/#why">Why mine</a><a href="../home-mining/">Mining at home</a><a href="../#research">Open research</a><a href="../how-it-works/">How mining works</a><a href="../how-it-works/#decentralize">Decentralization</a><a href="../pools/#account-free">No-account pools</a><a href="../guide/">Step by step</a><a href="../guide/#step-shield">Shield rewards</a></div>
+      <div><h6>Tools</h6><a href="../home-mining/#hardware">Hardware</a><a href="../pools/">Pools</a><a href="../calculator/">Calculator</a><a href="../hosting/">Hosted mining</a><a href="../rental/">Hashrate rental</a><a href="../faq/">FAQ</a><a href="../#donate">Donate</a></div>
+      <div><h6>Community</h6><a href="https://x.com/karpuzmining">X: @karpuzmining</a><a href="https://www.youtube.com/@karpuzmining">YouTube</a><a href="https://forum.zcashcommunity.com/">Zcash Forum</a><a href="../#donate">Support MineZcash</a></div>
+    </div>
+    <div class="legal"><span>© 2026 minezcash.org · Content is informational and isn't financial, tax or legal advice.</span><span>The Terra Hosting link is an affiliate link; MineZcash may earn a commission. The BlockOps link is not.</span><span>If analytics are enabled, they are anonymous (IP anonymized, no advertising signals). None is active until a measurement ID is set.</span><span>Data sources and update times are shown next to each figure.</span></div>
+  </div>
+</footer>
+
+<script src="../assets/calculator.js" defer></script>
+<script src="../assets/nav.js" defer></script>
+<script src="../assets/analytics.js" defer></script>
+</body>
+</html>

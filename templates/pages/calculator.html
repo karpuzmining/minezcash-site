@@ -1,0 +1,47 @@
+<section class="calc" id="calculator">
+  <div class="wrap">
+    <div class="eyebrow gold">Profitability calculator</div>
+    <h2 class="display" style="margin-top:14px">Estimate costs and revenue.</h2>
+    <p class="lead" style="margin-top:14px">Defaults are <b>example values</b> (a Z15 Pro at $0.08/kWh, plus a Nov 25 2026 network and price snapshot). Edit any field. The live site will pull network hashrate and price automatically.</p>
+    <div class="calc-grid">
+      <form class="calc-in" id="calc" onsubmit="return false">
+        <div class="field full"><label>Miner preset</label>
+          <select id="preset">
+            <option value="840,2780">Antminer Z15 Pro: 840 kSol/s · 2,780 W</option>
+            <option value="565,2483">Antminer Z15K: 565 kSol/s · 2,483 W</option>
+            <option value="525,2483">Antminer Z15K: 525 kSol/s · 2,483 W</option>
+            <option value="420,1510">Antminer Z15: 420 kSol/s · 1,510 W</option>
+            <option value="320,1510">Antminer Z15j: 320 kSol/s · 1,510 W</option>
+            <option value="135,1418">Antminer Z11: 135 kSol/s · 1,418 W</option>
+            <option value="custom">Custom</option>
+          </select></div>
+        <div class="field"><label>Your hashrate (kSol/s)</label><input id="hr" type="number" value="840" step="1"></div>
+        <div class="field"><label>Power draw (W)</label><input id="pw" type="number" value="2780" step="10"></div>
+        <div class="field"><label>Electricity ($/kWh)</label><input id="kwh" type="number" value="0.08" step="0.005"><div class="hint">Example rate. Use your all-in rate.</div></div>
+        <div class="field"><label>Pool fee (%)</label><input id="fee" type="number" value="1" step="0.1"></div>
+        <div class="field"><label>ZEC price (USD)</label><input id="px" type="number" value="765" step="1"><div class="hint">Example: snapshot, Nov 25 2026</div></div>
+        <div class="field"><label>Network hashrate (GSol/s)</label><input id="net" type="number" value="44.24" step="0.01"><div class="hint">Network hashrate, Nov 27 2026</div></div>
+        <div class="field"><label>Block subsidy (ZEC)</label><input id="sub" type="number" value="0.520833" step="0.0001"></div>
+        <div class="field"><label>Miner share of subsidy (%)</label><input id="share" type="number" value="80" step="1"></div>
+        <div class="field"><label>Block time (s)</label><input id="bt" type="number" value="25" step="1"></div>
+        <div class="field"><label>Uptime (%)</label><input id="up" type="number" value="98" step="1"></div>
+      </form>
+      <div class="calc-out">
+        <div>
+          <div class="k">Estimated net profit / day</div>
+          <div class="profit" id="o-profit">$0</div>
+          <div id="o-month" style="font-weight:600">≈ $0 / month</div>
+          <div class="calc-rows">
+            <div><span>ZEC mined / day</span><span id="o-zec">0</span></div>
+            <div><span>Revenue / day</span><span id="o-rev">$0</span></div>
+            <div><span>Power cost / day</span><span id="o-pow">$0</span></div>
+            <div><span>Break-even electricity</span><span id="o-be">$0/kWh</span></div>
+            <div><span>Efficiency</span><span id="o-eff">0 J/kSol</span></div>
+          </div>
+        </div>
+        <div class="disc">Estimate only, not a promise of returns. It leaves out transaction fees (miners keep 40% after NU7), pool luck, hardware cost, cooling, taxes and difficulty changes. This isn't financial advice.</div>
+      </div>
+    </div>
+  </div>
+</section>
+

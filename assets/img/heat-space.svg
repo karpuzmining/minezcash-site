@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none" role="img">
+
+  <title>Space heating</title>
+  <rect x="16" y="36" width="48" height="22" rx="2" stroke="#C4A35A" stroke-width="1.6"/>
+  <path d="M20 36 V28 H24 V36 M28 36 V26 H32 V36 M36 36 V28 H40 V36 M44 36 V26 H48 V36 M52 36 V28 H56 V36" stroke="#C4A35A" stroke-width="1.2"/>
+  <path d="M16 58 H64" stroke="#C4A35A" stroke-width="1.4"/>
+  <path d="M22 22 C24 18 26 18 28 22 C30 26 32 26 34 22" stroke="#E8C97A" stroke-width="1.25" stroke-linecap="round"/>
+  <path d="M36 18 C38 14 40 14 42 18 C44 22 46 22 48 18" stroke="#E8C97A" stroke-width="1.25" stroke-linecap="round"/>
+  <path d="M50 22 C52 18 54 18 56 22 C58 26 60 26 62 22" stroke="#E8C97A" stroke-width="1.25" stroke-linecap="round"/>
+
+</svg>

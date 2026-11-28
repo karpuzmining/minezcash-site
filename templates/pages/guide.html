@@ -1,0 +1,92 @@
+<section class="guide" id="guide">
+  <div class="wrap">
+    <div class="eyebrow">Step-by-step guide</div>
+    <h2 class="display" style="margin-top:14px">From unboxing to shielded payouts.</h2>
+    <p class="lead" style="margin-top:16px">Written for home miners first, covering a pool, a solo pool or your own node. Everything here also applies at hosting-facility scale.</p>
+    <div class="steps">
+
+      <div class="step" id="step-choose">
+        <div class="num">01</div>
+        <div><h3>Choose your path</h3><p>Start by picking how you'll mine. The steps after this — hardware, power, wallet, pool and payouts — follow the same idea on every path, whether the machine is in your garage, at a host, or you're renting hashrate.</p>
+          <div class="path-picks">
+            <a class="path-pick" href="{{root}}home-mining/"><img class="path-illu" src="{{root}}assets/img/path-home.svg" width="72" height="72" alt=""><span class="tag">Path</span><h4>Mining at home</h4><p>A garage miner on a 240 V circuit, and heat reuse when you can put that electricity to a second job.</p></a>
+            <a class="path-pick" href="{{root}}hosting/"><img class="path-illu" src="{{root}}assets/img/path-hosted.svg" width="72" height="72" alt=""><span class="tag">Path</span><h4>Hosted mining</h4><p>You own the hardware; a facility supplies power, cooling and often repairs.</p></a>
+            <a class="path-pick" href="{{root}}rental/"><img class="path-illu" src="{{root}}assets/img/path-rental.svg" width="72" height="72" alt=""><span class="tag">Path</span><h4>Hashrate rental</h4><p>You rent Equihash hashrate for a period and point it at a pool you choose.</p></a>
+          </div>
+        </div>
+        <div class="side"><h5>Jump to a path</h5><ul class="ticks"><li><a href="{{root}}home-mining/" style="font-weight:600">Mining at home →</a></li><li><a href="{{root}}hosting/" style="font-weight:600">Hosted mining →</a></li><li><a href="{{root}}rental/" style="font-weight:600">Hashrate rental →</a></li></ul></div>
+      </div>
+
+      <div class="step" id="step-hardware">
+        <div class="num">02</div>
+        <div><h3>Choose your hardware</h3><p>GPU mining of Equihash 200,9 hasn't been competitive for years. Today's network is ASIC-only in practice. Compare <b>efficiency (J/kSol)</b> first, because power is your biggest ongoing cost. The Z15 Pro (3.31 J/kSol) is the efficiency leader. Older Z15s and Z11s can still make sense if you have cheap or surplus power.</p>
+          <div class="callout">Buy from reputable resellers, check the hashboards' warranty, and ask for a hashrate screenshot or video before you pay for used units.</div></div>
+        <div class="side"><h5>Quick pick</h5><ul class="ticks"><li><b>Best efficiency:</b> Antminer Z15 Pro, 840 kSol/s</li><li><b>Mid-range:</b> Z15K, 525 or 565 kSol/s</li><li><b>Budget / used:</b> Z15, Z11</li></ul><p style="margin-top:12px"><a href="{{root}}home-mining/#hardware" style="font-weight:600">See the full comparison table →</a></p></div>
+      </div>
+
+      <div class="step" id="step-power">
+        <div class="num">03</div>
+        <div><h3>Power, cooling &amp; noise at home</h3><p>Current full-size Equihash ASICs need <b>200–240 V AC</b>. Plan for a dedicated 240 V circuit, like a dryer outlet, installed by a licensed electrician. A Z15 Pro draws about 2,780 W at the wall. Bitmain rates it at <b>75 dB</b>, about as loud as a vacuum cleaner, and every watt comes out as heat. Announced compact home units are a different power class; see the <a href="{{root}}home-mining/#hardware">hardware comparison</a>.</p>
+          <div class="callout">Home setups that work: a garage or basement with ducted intake and exhaust, a sound-dampened enclosure, or putting the heat to use (winter space heating). If noise or power is a dealbreaker, see <a href="{{root}}hosting/">hosting</a>.</div></div>
+        <div class="side"><h5>Pre-flight checklist</h5><ul class="ticks"><li>240 V circuit sized for continuous load (NEC 80% rule)</li><li>PDU or C13/C19 cords rated for the draw</li><li>Intake air below 40 °C; operating range 0–40 °C</li><li>Ethernet (RJ45). Current full-size ASICs have no Wi-Fi</li><li>Your utility rate in $/kWh, including delivery charges</li></ul></div>
+      </div>
+
+      <div class="step" id="step-wallet">
+        <div class="num">04</div>
+        <div><h3>Set up a shielded wallet first</h3><p>Before you configure the miner, create the wallet that will receive your rewards. Use a wallet that generates a <b>unified address (u1…)</b>, which carries shielded receivers. Since NU6.3, new Orchard-protocol funds land in the <b>Ironwood</b> pool, so use an up-to-date, Ironwood-ready wallet.</p>
+          <div class="callout">Write down your seed phrase offline. Note your wallet's birthday height so a restore is fast.</div></div>
+        <div class="side"><h5>Recommended wallets</h5><ul class="ticks"><li><b>Zodl</b> (formerly Zashi): simple, shielded-by-default mobile</li><li><b>Zingo!</b>: mobile and desktop, memos, power features</li><li><b>Zkool</b>: Ywallet's successor, multi-account, Ledger, desktop</li><li>Hardware: Keystone (with Zodl), Ledger</li></ul><p style="margin-top:10px;font-size:.85rem;color:var(--grey)">Ywallet no longer supports Zcash after Ironwood. Migrate your seed to Zkool.</p></div>
+      </div>
+
+      <div class="step" id="step-path">
+        <div class="num">05</div>
+        <div><h3>Choose how you'll mine: pool, solo pool or your own node</h3><p><b>Pool:</b> steadier payouts. The directory lists <a href="{{root}}pools/#account-free">pools that don't require accounts or KYC</a> first — your address is the login. Some account pools, such as PowerPool, have a lower fee. Compare fee, payout scheme (PPS/FPPS/RTPPS steadier, PPLNS/TIDES luck-based), minimum payout, server region and <b>whether it pays to shielded addresses</b>.</p>
+          <p style="margin-top:12px"><b>Solo pool:</b> usually the practical way to mine solo today. You keep the whole block reward when your hashrate finds a block, and how often that happens depends on your share of network hashrate. The pool builds the block templates. <a href="https://heliospool.com/" target="_blank" rel="noopener">HeliosPool</a>, <a href="https://pool.kryptex.com/zec" target="_blank" rel="noopener">Kryptex</a> and others offer this; see the directory or <a href="https://miningpoolstats.stream/zcash" target="_blank" rel="noopener">miningpoolstats.stream/zcash</a>.</p>
+          <p style="margin-top:12px"><b>Your own node:</b> run <b>Zebra</b> (zcashd is deprecated), or Zakura (in development), put a stratum bridge in front of its <code>getblocktemplate</code>, and mine to your own shielded coinbase. It's the most self-sovereign setup, but self-hosting a node and pool still takes more work, and ready-made tools are limited. MineZcash and others are working on better tooling, with no promised delivery date. A solo pool is the practical option for most home miners today.</p>
+          <div class="callout">Decentralization matters: a handful of pools find most blocks. The directory lists no-account pools first; larger account pools are listed too, with their tradeoffs.</div></div>
+        <div class="side"><h5>Side by side</h5><ul class="ticks"><li><b>Pool:</b> steady payouts · fees vary · trust the pool's accounting</li><li><b>Solo pool:</b> whole block reward when you find one · solo fees are in the directory</li><li><b>Own node:</b> you build the templates and the coinbase · tooling still limited</li><li><b>Privacy:</b> no-account pools are listed first; shielded rewards are possible on several of them</li></ul><p style="margin-top:12px"><a href="{{root}}pools/#account-free" style="font-weight:600">No-account pools first →</a> · <a href="{{root}}pools/" style="font-weight:600">Directory →</a></p></div>
+      </div>
+
+      <div class="step" id="step-config">
+        <div class="num">06</div>
+        <div><h3>Configure the miner</h3><p>Connect the ASIC to your network, find its IP in your router's client list, and open the web dashboard. Default credentials are printed in the manual. <b>Change them immediately.</b> Under <i>Miner Configuration</i>, add up to three pools. On an account-free pool, the username is simply your ZEC address plus a worker name. Account-based pools use an account name instead.</p></div>
+        <div><pre class="code"><span class="c"># Pool 1: account-free, shielded payouts (example)</span>
+URL:      <span class="g">stratum+tcp://pool.zecminingpool.com:3334</span>
+Worker:   u1yourunifiedaddress….<span class="g">garage-z15pro-1</span>
+Password: x
+
+<span class="c"># Pool 2: account-free failover (example: 2Miners US)</span>
+URL:      <span class="g">stratum+tcp://us-zec.2miners.com:1010</span>
+Worker:   t1yourminingaddress….<span class="g">garage-z15pro-1</span>
+Password: x
+
+<span class="c"># Pool 3: account-free failover (example: Kryptex US)</span>
+URL:      <span class="g">stratum+tcp://zec-us.kryptex.network:7042</span>
+Worker:   youraddress/<span class="g">garage-z15pro-1</span></pre>
+          <p style="font-size:.82rem;color:var(--grey);margin-top:10px">Use one worker name per machine so a failing hashboard is easy to spot. Each pool decides whether it accepts u1 unified addresses or only t1 addresses, so check its docs. Solo-pool miners follow the pool's own solo instructions. Node runners point this at their own stratum bridge instead.</p></div>
+      </div>
+
+      <div class="step" id="step-shield">
+        <div class="num">07</div>
+        <div><h3>Shield your rewards</h3><p>This is how the coins themselves can stay private on-chain. It does not hide that you may be a miner — see <a href="#doesnt-hide" style="font-weight:600">What mining doesn't hide</a>. <b>Best case:</b> an account-free pool that pays shielded (to your u1 address, or directly from a shielded coinbase), or your own node (through a stratum bridge) mining to a shielded coinbase. In that path the coins are never transparent on-chain. Under ZIP 213 shielded coinbase notes are spendable after normal confirmations, without the 100-block transparent coinbase maturity wait.</p>
+          <div class="flowline"><span class="p">Block found</span>→<span class="p s">Shielded coinbase</span>→<span class="p s">Shielded payout</span>→<span class="p s">Your u1 wallet</span></div>
+          <p style="margin-top:18px"><b>If your pool only pays transparent (t1…):</b> use a dedicated transparent address for payouts, shield every payout into your own shielded balance (Zodl and Zingo! have a one-tap “Shield” action), and never spend directly from the t-address.</p>
+          <div class="flowline"><span class="p">Pool payout</span>→<span class="p">t1 address</span>→<span class="p s">Shield</span>→<span class="p s">Shielded balance</span></div></div>
+        <div class="side"><h5>Privacy hygiene</h5><ul class="ticks"><li>Don't reuse a transparent payout address across pools or exchanges</li><li>Shield before you spend, and spend only from your shielded balance</li><li>Shield on a schedule rather than at the moment each payout lands, to cut timing links</li><li>Keep mining and exchange activity on separate addresses</li><li>Know your local tax rules. Mined coins are often taxable income</li></ul></div>
+      </div>
+
+    </div>
+    <aside class="callout privacy-trail" id="doesnt-hide">
+  <h3>What mining doesn't hide</h3>
+  <p>Mining can be a more private way to acquire ZEC than buying on a KYC exchange: the coins themselves have no purchase history on the chain. That is not the same as being unidentifiable as a miner. A trail can still exist off-chain.</p>
+  <ul class="ticks">
+    <li><b>ASIC purchase records.</b> Buying a miner can leave a payment, shipping or invoice record.</li>
+    <li><b>Utility bills.</b> A large residential power bill can stand out.</li>
+    <li><b>Permits and electricians.</b> A 240&nbsp;V circuit or an electrician's permit can identify a miner at an address.</li>
+    <li><b>Your IP address.</b> The pool you connect to can see the IP your miner uses.</li>
+  </ul>
+  <p>Practical mitigations, where they fit your situation: pay for hardware privately where possible; point your miner through Tor or a VPN if the pool supports it; take payouts to a shielded address; and remember that heat, noise and a dryer-style outlet are still visible at the property. This guide is about how mining works, not a promise of perfect privacy.</p>
+</aside>
+
+  </div>
+</section>

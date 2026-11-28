@@ -25,7 +25,7 @@ pools:
     account_required: false
     kyc_required: false
     login: "address.worker (t1 or u1)"
-    shielded_payouts: "shielded coinbase; u1 addresses get shielded payouts"
+    shielded_payouts: "operator: every block is mined to a shielded coinbase; u1 payouts arrive shielded, t1 if you prefer"
     scheme: [PPS]
     fee: "0.1%"
     min_payout_zec: 0.01
@@ -34,8 +34,35 @@ pools:
     regions: []
     tor_friendly: null
     share_snapshot: "~1.9%"
-    notes: "Newer pool (blocks since March 2026)."
+    notes: "Operator states every block is mined to a shielded coinbase, and unified-address payouts arrive shielded (zecminingpool.com, checked 2026-11-28). Newer pool (blocks since March 2026)."
     checks: {account_required: true, shielded_payouts: true, fee: true, min_payout: true, stratum: true, regions: false, tor_friendly: false}
+
+
+  - id: zpooling
+    name: ZPooling
+    privacy_tier: best
+    url: https://zpooling.com/
+    account_required: false
+    kyc_required: false
+    login: "Zcash unified address as worker name (advertised)"
+    shielded_payouts: "site advertises a choice of shielded or transparent payouts; not independently confirmed"
+    scheme: [FPPLNS]
+    fee: "1.5%"
+    min_payout_zec: 0.05
+    payout_frequency: "auto at 0.05 ZEC; site also says 4h payouts"
+    stratum: ["stratum+tcp://zpool.io:3333"]
+    regions: []
+    tor_friendly: null
+    share_snapshot: null
+    notes: >
+      Operator claims (zpooling.com, checked 2026-11-28): no KYC, no account required
+      to mine, unified address as worker name, shielded or transparent payouts,
+      1.5% FPPLNS, auto payouts from 0.05 ZEC, stratum zpool.io:3333. An optional
+      "full account" signup asked for a phone number. Homepage live figures that
+      day (ZEC price about $38, network hashrate 8.2 GSol/s) did not match public
+      market data, and we have not independently confirmed payouts or operations.
+      Do not confuse with the long-standing zpool.ca / zpool.io multipool.
+    checks: {account_required: true, shielded_payouts: false, fee: true, min_payout: true, stratum: true, regions: false, tor_friendly: false}
 
   - id: sluicey
     name: Sluicey

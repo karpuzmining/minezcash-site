@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zcash mining FAQ | minezcash.org</title>
+<meta name="description" content="Answers to common Zcash mining questions: pools, home setups, NU7, voting, and what mining does not hide.">
+<link rel="canonical" href="https://minezcash.org/faq/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+</head>
+<body>
+
+<div class="topbar">NU7 is live: 25-second blocks and a per-block subsidy divided by three. Daily issuance is unchanged. <a href="../how-it-works/">What changed for miners →</a></div>
+
+<nav class="main"><div class="wrap">
+  <a class="brand" href="../">
+    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 11v18L20 38 4 29V11z" fill="#F3B724"/><path d="M13.5 13h13v3l-8.8 9H26.5v3h-13v-3l8.8-9H13.5z" fill="#0B0B0F"/><rect x="18.6" y="8.5" width="2.8" height="4.5" fill="#0B0B0F"/><rect x="18.6" y="28" width="2.8" height="4.5" fill="#0B0B0F"/></svg>
+    <div>minezcash<small>Permissionless ZEC</small></div>
+  </a>
+  <div class="nav-links" id="site-nav">
+    <a href="../how-it-works/#why">Why mine</a><a href="../home-mining/">At home</a><a href="../how-it-works/">How it works</a><a href="../how-it-works/#decentralize">Decentralization</a><a href="../guide/">Guide</a><a href="../pools/">Pools</a><a href="../calculator/">Calculator</a><a href="../hosting/">Hosted</a><a href="../rental/">Rental</a><a href="../faq/" aria-current="page">FAQ</a><a href="../#research">Open research</a><a href="../#donate">Donate</a>
+    <a class="btn btn-gold" href="../home-mining/">Start</a>
+  </div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+</div></nav>
+
+<section class="faq" id="faq">
+  <div class="wrap faq-grid">
+    <div>
+      <div class="eyebrow">FAQ</div>
+      <h2 class="display" style="margin-top:14px">Questions miners ask</h2>
+      <p style="margin-top:16px;color:#4b4852">Still stuck? Ask in the community forum or the Zcash R&amp;D Discord. Don't share your seed phrase with anyone who DMs you offering help.</p>
+    </div>
+    <div>
+      <details open><summary>Why call mining “permissionless acquisition”?</summary><p>It's the only way with no counterparty at all. Peer-to-peer trades and being paid in ZEC also avoid exchanges, but they need someone on the other side. A block subsidy comes straight from the protocol, so nobody can refuse or reverse a valid block. That does not mean mining is invisible: ASIC purchases, power bills and a pool IP can still identify a miner. See <a href="../how-it-works/#doesnt-hide">What mining doesn't hide</a>.</p></details>
+      <details><summary>Can I mine Zcash with a GPU or CPU?</summary><p>Technically yes. Equihash 200,9 runs on GPUs. But the network is dominated by ASICs that are orders of magnitude more efficient, so GPU mining ZEC directly isn't profitable at normal power prices.</p></details>
+      <details><summary>What does an account-free pool see?</summary><p>It sees your payout address, your IP address and your hashrate, but no name, email or ID. Use a shielded (u1) payout address where supported, consider a VPN or Tor for stratum and dashboard access, and avoid pools that require an account or identity verification if privacy is your goal.</p></details>
+      <details><summary>Pool, solo pool or my own node: which should I pick?</summary><p>Most home miners start on a smaller pool that doesn't require an account or KYC, for steady payouts. Some account pools have a lower fee; the directory lists the tradeoffs. A solo pool pays the whole block reward when your hashrate finds a block. How often that happens depends on your share of the network's hashrate, so check the <a href="../calculator/">calculator</a> and remember luck swings both ways. Running your own node (Zebra, or Zakura, in development) is the most self-sovereign option, but self-hosting a node and pool still takes more work, and ready-made tools are limited. MineZcash and others are working on better tooling, with no promised delivery date. Solo pools such as HeliosPool or Kryptex are available today; a fuller list is on <a href="https://miningpoolstats.stream/zcash" target="_blank" rel="noopener">miningpoolstats.stream/zcash</a>.</p></details>
+      <details><summary>How does mining secure Zcash?</summary><p>Miners spend real electricity to build blocks, and full nodes check every block against the rules. To rewrite history an attacker would have to redo that work faster than everyone else, which gets more expensive as total hashrate grows. See <a href="../how-it-works/">How mining works</a>.</p></details>
+      <details><summary>Do miners or node operators get a vote on Zcash?</summary><p>ZEC holders vote on grants from the Coinholder-Controlled Fund, weighted by ZEC. Those votes don't change consensus rules. Network upgrades follow the ZIP process and need adoption by the network, so node operators decide what software they run and miners choose which pools build blocks. See <a href="../how-it-works/#decentralize">Decentralization</a> for sources.</p></details>
+      <details><summary>What changed for miners with NU7?</summary><p>Blocks come every ~25 seconds and pay about 0.52 ZEC instead of 1.5625, so you earn the same per day, spread across more blocks. Fees are split 40% to miners and 60% to the sustainability reserve. Your ASIC doesn't change. Your pool or node software does.</p></details>
+      <details><summary>Can a miner really heat my home?</summary><p>Yes, in the same way a resistive space heater can: almost all of the electricity a miner uses turns into heat. Whether that covers a room, a basement, or just takes the edge off depends on the machine's power draw, how well you duct or plumb the heat, and how well the space is insulated. It can supplement a heating system. It may not replace a furnace in a large or drafty house. Use the <a href="../calculator/">calculator</a> for the electricity side, and size the heat against the room you want to warm.</p></details>
+      <details><summary>Is it safe to heat my home or water with a miner?</summary><p>It can be, if you treat it as electrical and heating equipment: a dedicated 240 V circuit installed to code by a licensed electrician, proper ventilation or a designed water loop, and a plan for noise and for summer heat. Don't modify gas appliances, and don't run a miner in a sealed room with no exhaust path. If you're unsure about wiring, airflow or a hydro conversion, get professional help before you switch it on.</p></details>
+      <details><summary>Do I have to pay tax on mined ZEC?</summary><p>In many countries mined coins are taxed as income when received. Keep records of your rewards and costs. Shielded doesn't mean exempt. Talk to a tax professional where you live.</p></details>
+      <details><summary>Will Zcash move to proof-of-stake?</summary><p>No change has been activated. Crosslink, a hybrid PoW/PoS proposal, is in testing. Any activation would require a network upgrade with broad community and coinholder support. We'll update this page as decisions are made.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="resources" style="background:#fff">
+  <div class="wrap">
+    <div class="eyebrow">Resources</div>
+    <h2 class="caps" style="margin-top:14px">Go deeper</h2>
+    <div class="res-grid">
+      <a class="res" href="https://zips.z.cash/" target="_blank" rel="noopener"><b>Zcash Improvement Proposals</b><span>ZIP 218 (25s blocks), 1016 (funding), 213 (shielded coinbase)</span></a>
+      <a class="res" href="https://zfnd.org/" target="_blank" rel="noopener"><b>Zebra full node</b><span>Zcash node software and mining RPCs</span></a>
+      <a class="res" href="https://zechub.wiki/" target="_blank" rel="noopener"><b>ZecHub wiki</b><span>Community-run explainers and wallet directory</span></a>
+      <a class="res" href="https://forum.zcashcommunity.com/" target="_blank" rel="noopener"><b>Community forum</b><span>Governance, upgrades and mining threads</span></a>
+      <a class="res" href="https://z.cash/" target="_blank" rel="noopener"><b>z.cash</b><span>Learn Zcash, network stats, ecosystem</span></a>
+      <a class="res" href="https://zodl.com/" target="_blank" rel="noopener"><b>Zodl wallet</b><span>Shielded-by-default mobile wallet</span></a>
+      <a class="res" href="https://shieldedlabs.net/" target="_blank" rel="noopener"><b>Shielded Labs</b><span>Crosslink research and roadmap</span></a>
+      <a class="res" href="https://www.youtube.com/@karpuzmining" target="_blank" rel="noopener"><b>Karpuz Mining on YouTube</b><span>Home-mining builds, tests and teardowns</span></a>
+    </div>
+    <div class="cta-band">
+      <h3>Every hash from a home miner is a vote for open money.</h3>
+      <a class="btn btn-dark" href="../pools/">Compare pools →</a>
+    </div>
+  </div>
+</section>
+
+
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="../" style="margin-bottom:16px"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 11v18L20 38 4 29V11z" fill="#F3B724"/><path d="M13.5 13h13v3l-8.8 9H26.5v3h-13v-3l8.8-9H13.5z" fill="#0B0B0F"/><rect x="18.6" y="8.5" width="2.8" height="4.5" fill="#0B0B0F"/><rect x="18.6" y="28" width="2.8" height="4.5" fill="#0B0B0F"/></svg><div>minezcash.org</div></a>
+        <p>A field guide to mining Zcash: permissionless acquisition for the privacy stack.</p>
+        <div class="indep"><b>Independent community resource.</b> Not affiliated with or endorsed by ZODL, the Electric Coin Company, Shielded Labs or Bootstrap. “Zcash” is used descriptively. Not affiliated with the @mineZcash account on X.</div>
+      </div>
+      <div><h6>Guide</h6><a href="../how-it-works/#why">Why mine</a><a href="../home-mining/">Mining at home</a><a href="../#research">Open research</a><a href="../how-it-works/">How mining works</a><a href="../how-it-works/#decentralize">Decentralization</a><a href="../pools/#account-free">No-account pools</a><a href="../guide/">Step by step</a><a href="../guide/#step-shield">Shield rewards</a></div>
+      <div><h6>Tools</h6><a href="../home-mining/#hardware">Hardware</a><a href="../pools/">Pools</a><a href="../calculator/">Calculator</a><a href="../hosting/">Hosted mining</a><a href="../rental/">Hashrate rental</a><a href="../faq/">FAQ</a><a href="../#donate">Donate</a></div>
+      <div><h6>Community</h6><a href="https://x.com/karpuzmining">X: @karpuzmining</a><a href="https://www.youtube.com/@karpuzmining">YouTube</a><a href="https://forum.zcashcommunity.com/">Zcash Forum</a><a href="../#donate">Support MineZcash</a></div>
+    </div>
+    <div class="legal"><span>© 2026 minezcash.org · Content is informational and isn't financial, tax or legal advice.</span><span>The Terra Hosting link is an affiliate link; MineZcash may earn a commission. The BlockOps link is not.</span><span>If analytics are enabled, they are anonymous (IP anonymized, no advertising signals). None is active until a measurement ID is set.</span><span>Data sources and update times are shown next to each figure.</span></div>
+  </div>
+</footer>
+
+<script src="../assets/nav.js" defer></script>
+<script src="../assets/analytics.js" defer></script>
+</body>
+</html>

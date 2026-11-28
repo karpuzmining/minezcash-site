@@ -1,0 +1,12 @@
+{
+  "fetched_on": "2026-11-28T01:40:21-05:00",
+  "fetched_on_label": "Nov 28, 2026, 1:40 AM America/New_York",
+  "zec_usd": 741.69,
+  "price_source": "CoinGecko",
+  "price_source_url": "https://api.coingecko.com/api/v3/simple/price?ids=zcash&vs_currencies=usd&include_last_updated_at=true",
+  "network_hashrate_gsols": 44.24,
+  "network_hashrate_as_of": "Nov 27, 2026",
+  "block_subsidy_zec": 0.520833,
+  "miner_share_of_subsidy": 0.8,
+  "block_time_seconds": 25
+}

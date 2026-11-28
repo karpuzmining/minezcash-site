@@ -1,0 +1,148 @@
+<section class="home" id="home">
+  <div class="wrap">
+    <div class="eyebrow gold">Mining at home</div>
+    <h2 class="display" style="margin-top:14px">A garage miner can cover its power bill. Heat reuse is the next step.</h2>
+    <p class="lead" style="margin-top:16px">Current Equihash ASICs need a dedicated 240 V circuit, like a dryer outlet. At today's difficulty and price, a garage miner can cover its electricity cost even at residential rates. Those figures are dated below; they change daily, and they aren't a promise of profit. Manufacturers are also working on smaller, lower-power home machines, and heat reuse — warming a room or a water tank with electricity you were going to spend anyway — is the direction we want to help build.</p>
+
+    <h3 style="font-size:1.4rem;margin-top:56px">A garage setup</h3>
+    <p class="lead" style="margin-top:14px">Most home miners today put a full-size ASIC in a garage, a basement, a workshop or outdoors — not in the living room. The machine is loud, it needs air, and it wants 200–240 V.</p>
+    <div class="split" style="margin-top:22px">
+      <div class="panel">
+        <span class="tag">Power</span>
+        <h3>A 240 V circuit, like a dryer outlet</h3>
+        <p>Current full-size Equihash ASICs — the Z15 family and the other machines in the <a href="#hardware">hardware comparison</a> — need 200–240 V AC. Plan on a dedicated 240 V circuit, sized for continuous load, installed by a licensed electrician to code. A Z15 Pro draws about 2,780 W at the wall. Announced compact units are a different power class; don't assume a 120 V outlet will run a current ASIC.</p>
+      </div>
+      <div class="panel">
+        <span class="tag">Noise and air</span>
+        <h3>It's loud, and it needs to breathe</h3>
+        <p>A Z15 Pro is listed at 75 dB, about as loud as a vacuum cleaner, which is too much for a living room. Give it a clear intake of cool air and a path for exhaust, so it doesn't recirculate its own heat. In winter you can duct that exhaust into a space you want to warm; in summer you need a way to dump it outdoors, run less, or move the machine.</p>
+      </div>
+    </div>
+
+    <aside class="callout privacy-trail" id="doesnt-hide">
+  <h3>What mining doesn't hide</h3>
+  <p>Mining can be a more private way to acquire ZEC than buying on a KYC exchange: the coins themselves have no purchase history on the chain. That is not the same as being unidentifiable as a miner. A trail can still exist off-chain.</p>
+  <ul class="ticks">
+    <li><b>ASIC purchase records.</b> Buying a miner can leave a payment, shipping or invoice record.</li>
+    <li><b>Utility bills.</b> A large residential power bill can stand out.</li>
+    <li><b>Permits and electricians.</b> A 240&nbsp;V circuit or an electrician's permit can identify a miner at an address.</li>
+    <li><b>Your IP address.</b> The pool you connect to can see the IP your miner uses.</li>
+  </ul>
+  <p>Practical mitigations, where they fit your situation: pay for hardware privately where possible; point your miner through Tor or a VPN if the pool supports it; take payouts to a shielded address; and remember that heat, noise and a dryer-style outlet are still visible at the property. This guide is about how mining works, not a promise of perfect privacy.</p>
+</aside>
+
+    <div class="example" id="home-example">
+      <div class="eyebrow">Worked example · electricity only</div>
+      <h3>At today's difficulty and price, a garage miner can cover its electricity cost even at residential rates.</h3>
+      <p>This uses a <a href="https://miningnow.com/asic-miner/bitmain-antminer-z15-pro-840ksol-s/" target="_blank" rel="noopener">Bitmain Antminer Z15 Pro</a> (840 kSol/s, 2,780 W, from miningnow.com), the 44.24 GSol/s network hashrate shown on this site (as of Nov 27, 2026), and a ZEC price of <b>$741.69</b> from <a href="https://www.coingecko.com/en/coins/zcash" target="_blank" rel="noopener">CoinGecko</a>, fetched Nov 28, 2026, 1:40 AM America/New_York. It assumes 100% uptime and no pool fee, and it counts only the miner's 80% share of the 0.520833 ZEC block subsidy — not transaction fees, hardware cost, repairs or tax.</p>
+      <pre class="math">expected ZEC/day ≈ (your hashrate ÷ network hashrate) × 3,456 × 0.4167
+                 = (840 kSol/s ÷ 44.24 GSol/s) × 3,456 × 0.4167
+                 = 0.0273 ZEC/day
+revenue/day     = 0.0273 ZEC × $741.69 = $20.28
+electricity/day = 2.780 kW × 24 h = 66.72 kWh</pre>
+      <div class="example-grid">
+        <div class="example-stat">
+          <div class="l">At $0.15 / kWh</div>
+          <div class="v">$10.01<span> power / day</span></div>
+          <div class="s">$20.28 revenue − $10.01 electricity = $10.27 left after power</div>
+        </div>
+        <div class="example-stat">
+          <div class="l">At $0.20 / kWh</div>
+          <div class="v">$13.34<span> power / day</span></div>
+          <div class="s">$20.28 revenue − $13.34 electricity = $6.94 left after power. $0.20 is a higher residential-rate example, not a quote for your utility.</div>
+        </div>
+      </div>
+      <p class="tnote" style="margin-top:18px">These numbers change daily with ZEC's price, network difficulty and your uptime. They are not a promise of profit, and they do not include what you paid for the machine. A 1% pool fee would take the revenue to about $20.08/day; use the <a href="{{root}}calculator/" style="font-weight:600">calculator</a> with your all-in rate (including delivery charges) and your actual hardware. Snapshot: data/market.json, rebuilt when we fetch a new price.</p>
+    </div>
+
+    <h3 style="font-size:1.4rem;margin-top:56px">What's coming for home miners</h3>
+    <p class="lead" style="margin-top:14px">Full-size 200–240 V machines are what you can buy and run today. The next wave is smaller, lower-power hardware that can live in more homes, and using the heat those machines already make.</p>
+    <div class="split">
+      <div class="panel">
+        <span class="tag">Smaller machines</span>
+        <h3>Lower power, some on 120 V</h3>
+        <p>Manufacturers and small builders are working on compact Equihash miners that draw far less than a Z15-class unit. In November 2026, <a href="https://x.com/VIMUsolominer/status/2125471820841119810" target="_blank" rel="noopener">VIMU announced the Z1 Mini</a>, a lottery-style or solo home miner listed at about 60 kSol/s and 230 W at the wall. 805 Mining listed a <a href="https://805mining.com/product/805mining-zecash-solo-miner-preorder/" target="_blank" rel="noopener">ZEC Solo Miner</a> for preorder at 49 kSol/s and 160 W on a 120 V outlet. These are announcements and seller figures, not yet listed on Mining Now, and they may not be shipping. Details are in the <a href="#hardware">hardware section</a>.</p>
+      </div>
+      <div class="panel">
+        <span class="tag">Heat reuse</span>
+        <h3>Warm a room, or heat water</h3>
+        <p>Almost every watt a miner draws becomes heat, the same as a resistive heater (about 3.412 BTU/h per watt). A Z15 Pro rated at 2,780 W releases about 2,780 W of heat, or roughly 9,500 BTU/h. Duct the exhaust into a workshop or basement in winter, or move the heat into a water loop to pre-heat a tank. We think this is the future of home mining and of decentralization: electricity you were already going to spend, doing two jobs at once. See <a href="{{root}}#research">the open research we want to publish</a>.</p>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top:22px">
+      <div class="panel">
+        <span class="tag">Space heating</span>
+        <h3>Warm a room with the exhaust</h3>
+        <p>In winter, duct a Z15-class unit's exhaust into a room, a workshop or a basement, and you can stand in for a space heater. Keep the intake on cool air, send the warm exhaust where you want it, and give the machine a clear path to dump heat outdoors when you don't.</p>
+      </div>
+      <div class="panel">
+        <span class="tag">Water heating</span>
+        <h3>Put the heat into water</h3>
+        <p>Immersion and hydro-cooled setups move the heat into water instead of air. That can pre-heat a water-heater tank, or add warmth to a pool or hot tub. Keep the miner's loop separate from the rest of the plumbing, and don't modify gas appliances.</p>
+      </div>
+    </div>
+
+    <h3 style="font-size:1.4rem;margin-top:56px">Why home mining matters for Zcash</h3>
+    <p class="lead" style="margin-top:14px">Zcash is only as hard to censor as the people who build its blocks. Home miners spread hashrate into more hands and more places than a few warehouses and a handful of large pools can.</p>
+    <div class="split">
+      <div class="panel">
+        <h3>More independent miners</h3>
+        <p>When many people run their own machines — on a smaller pool that doesn't require an account, on a solo pool, or toward a node they run themselves — fewer operators decide what goes into a block. That's the opposite of concentrating hashrate in two or three pools.</p>
+      </div>
+      <div class="panel">
+        <h3>Geographic spread</h3>
+        <p>Thousands of garages and basements can't be switched off, pressured or breached the way a handful of facilities can. Heat reuse gives people a reason to keep a miner at home even when the power rate is ordinary residential power. That's the network we want to help document and build. <a href="{{root}}how-it-works/#decentralize" style="font-weight:600">Read more about decentralization →</a></p>
+      </div>
+    </div>
+
+    <div class="box red">
+      <h3>Before you plug it in</h3>
+      <ul class="ticks">
+        <li><b>Noise.</b> A Z15 Pro is listed at 75 dB, which is loud for a living room. Plan on ducting, an acoustic enclosure or a hydro conversion if the machine will sit near people.</li>
+        <li><b>Power.</b> Current full-size Equihash ASICs need 200–240 V. Plan on a dedicated 240 V circuit, like a dryer outlet, installed by a licensed electrician to code. Announced smaller home-class units are a different power class; see the <a href="#hardware" style="font-weight:600">hardware comparison</a> for what is shipping and what is still a preorder.</li>
+        <li><b>Airflow.</b> Give the miner the intake air it needs and a path for exhaust, so it doesn't overheat or recirculate its own hot air.</li>
+        <li><b>Summer.</b> You'll need a way to dump heat outdoors, run less, or move the machine to a space that can take the warmth.</li>
+        <li><b>Gas appliances.</b> Don't modify them. Keep any water loop separate from gas-fired equipment.</li>
+      </ul>
+    </div>
+
+    <div class="conc">
+      <div class="eyebrow gold">The future we see</div>
+      <p style="color:#fff;font-size:1.15rem;line-height:1.55;margin-top:12px">We believe the future of home mining, and of decentralization, is using electricity we're already spending to heat rooms and water. Thousands of homes, each running a miner on an account-free pool, a solo pool, or against a node they run themselves, spread hashrate far wider than a few warehouses ever will. That's the network we want to help build.</p>
+      <p style="margin-top:14px">Home miners, Bitcoin miners among them, pioneered this kind of heat reuse. We're applying the same idea to Zcash.</p>
+    </div>
+
+    <div class="home-ctas">
+      <a class="btn btn-gold" href="{{root}}calculator/">Estimate your power cost →</a>
+      <a class="btn btn-dark" href="{{root}}#research">Help build this →</a>
+      <a class="btn btn-dark" href="{{root}}pools/">Compare pools →</a>
+    </div>
+  </div>
+</section>
+
+<section class="hardware" id="hardware">
+  <div class="wrap">
+    <div class="eyebrow">Hardware comparison</div>
+    <h2 class="caps" style="margin-top:14px">Equihash ASICs</h2>
+    <p class="lead" style="margin-top:16px">Figures are from <a href="https://miningnow.com/" target="_blank" rel="noopener">miningnow.com</a> unless noted. Efficiency (joules per kilosol) is the figure that most affects your ongoing power cost once the machine is paid for.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Model</th><th>Released</th><th>Hashrate</th><th>Power</th><th>Efficiency</th><th>Input</th><th>Noise</th><th>Price</th></tr></thead>
+      <tbody>
+        <tr><td><b><a href="https://miningnow.com/asic-miner/bitmain-antminer-z15-pro-840ksol-s/" target="_blank" rel="noopener">Antminer Z15 Pro</a></b> <span class="tag gold">Best efficiency</span></td><td>May 2023</td><td>840 kSol/s</td><td>2,780 W</td><td><div class="eff">3.31 J/kSol<div class="track"><i style="width:100%"></i></div></div></td><td>200–240 V</td><td>75 dB</td><td>from $8,800</td></tr>
+        <tr><td><b><a href="https://miningnow.com/asic-miner/bitmain-antminer-z15k-565-ksol-s/" target="_blank" rel="noopener">Antminer Z15K (565)</a></b></td><td>Sep 2026</td><td>565 kSol/s</td><td>2,483 W</td><td><div class="eff">4.39 J/kSol<div class="track"><i style="width:75%"></i></div></div></td><td>200–240 V</td><td>72 dB</td><td>from $6,400</td></tr>
+        <tr><td><b><a href="https://miningnow.com/asic-miner/bitmain-antminer-z15k-525-ksol-s/" target="_blank" rel="noopener">Antminer Z15K (525)</a></b></td><td>Aug 2026</td><td>525 kSol/s</td><td>2,483 W</td><td><div class="eff">4.73 J/kSol<div class="track"><i style="width:70%"></i></div></div></td><td>200–240 V</td><td>72 dB</td><td>from $4,900</td></tr>
+        <tr><td><b><a href="https://miningnow.com/asic-miner/bitmain-antminer-z15-420-ksol-s/" target="_blank" rel="noopener">Antminer Z15</a></b></td><td>May 2020</td><td>420 kSol/s</td><td>1,510 W</td><td><div class="eff">3.60 J/kSol<div class="track"><i style="width:92%"></i></div></div></td><td>200–240 V</td><td>72 dB</td><td>from $2,399</td></tr>
+        <tr><td><b>Antminer Z15j</b> <span class="tag">Not on Mining Now</span></td><td>Jun 2020</td><td>320 kSol/s</td><td>1,510 W</td><td><div class="eff">4.72 J/kSol<div class="track"><i style="width:70%"></i></div></div></td><td>200–240 V</td><td>n/a</td><td>n/a</td></tr>
+        <tr><td><b>Antminer Z15e</b> <span class="tag">Not on Mining Now</span></td><td>Jun 2020</td><td>200 kSol/s</td><td>1,510 W</td><td><div class="eff">7.55 J/kSol<div class="track"><i style="width:44%"></i></div></div></td><td>200–240 V</td><td>n/a</td><td>n/a</td></tr>
+        <tr><td><b><a href="https://miningnow.com/asic-miner/innosilicon-a9-plus-plus-zmaster-140-ksol-s/" target="_blank" rel="noopener">Innosilicon A9++ ZMaster</a></b></td><td>May 2019</td><td>140 kSol/s</td><td>1,550 W</td><td><div class="eff">11.07 J/kSol<div class="track"><i style="width:30%"></i></div></div></td><td>200–240 V</td><td>75 dB</td><td>from $1,269</td></tr>
+        <tr><td><b><a href="https://miningnow.com/asic-miner/bitmain-antminer-z11-135-ksol-s/" target="_blank" rel="noopener">Antminer Z11</a></b></td><td>Mar 2019</td><td>135 kSol/s</td><td>1,418 W</td><td><div class="eff">10.50 J/kSol<div class="track"><i style="width:32%"></i></div></div></td><td>200–240 V</td><td>70 dB</td><td>from $1,430</td></tr>
+      </tbody>
+    </table></div>
+    <div class="callout" style="margin-top:22px">New Equihash miners are in development, and smaller home-class units have been announced. Current full-size Equihash ASICs need <b>200–240 V</b> — a dedicated 240 V circuit, like a dryer outlet. The announced compact units below are a different power class.<br><br>
+      <b>VIMU Z1 Mini.</b> Announced in November 2026 as a compact, lottery-style or solo home Zcash miner. VIMU's own post lists about 60 kSol/s and 230 W at the wall, a built-in display, Wi-Fi, in-house firmware, and a $799 price, and says lab units are already hashing. The announcement does not give an AC input rating. At 230 W, a standard 120 V household outlet would be electrically sufficient, but confirm the label before you plug one in. It is not listed on Mining Now, and these figures are VIMU's, not independent measurements. Source: <a href="https://x.com/VIMUsolominer/status/2125471820841119810" target="_blank" rel="noopener">VIMU's announcement (Nov 25, 2026)</a>.<br><br>
+      Bitmain's <a href="https://miningnow.com/asic-miner/bitmain-antminer-z15k-525-ksol-s/" target="_blank" rel="noopener">Antminer Z15K</a> shipped in two ratings in 2026: <a href="https://miningnow.com/asic-miner/bitmain-antminer-z15k-525-ksol-s/" target="_blank" rel="noopener">525 kSol/s</a> (first batch August 2026) and <a href="https://miningnow.com/asic-miner/bitmain-antminer-z15k-565-ksol-s/" target="_blank" rel="noopener">565 kSol/s</a> (first batch September 2026). A next-generation Bitmain Zcash miner has been described in a September 2026 <a href="https://www.cypherpunk.com/investors/releases/cypherpunk-technologies-reports-third-quarter-2026-financial" target="_blank" rel="noopener">letter of intent</a>, with delivery expected mid-2027, but Bitmain has not published specs and that letter of intent is not a completed purchase. In November 2026, 805 Mining also listed a <a href="https://805mining.com/product/805mining-zecash-solo-miner-preorder/" target="_blank" rel="noopener">ZEC Solo Miner</a> for preorder, rated by the seller at 49 kSol/s and 160 W on a 120 V outlet. It is not listed on Mining Now, the figures are the seller's, and the product page does not give a product-specific shipping date.</div>
+    <p class="tnote">Sources: <a href="https://miningnow.com/" target="_blank" rel="noopener">miningnow.com</a> (Nov 28, 2026 snapshot), with a source link on each listed model. Hashrate, power, efficiency, noise and input come from that model's Mining Now page. Prices are the lowest in-stock listing Mining Now showed that day, and they change; they aren't a quote. <b>n/a</b> means Mining Now does not list that figure. Mining Now sometimes lists voltage as 12 V, which is the board voltage, not the wall input. For current full-size Equihash ASICs we show 200–240 V wall input (a 240 V circuit, like a dryer outlet). The Antminer Z15j and Z15e rows are not listed on Mining Now, so their hashrate, power, efficiency and input are unverified against that source, and noise and price are n/a. Typical hashrate varies ±3% and power ±5% per Bitmain. Check a reseller for a current price.</p>
+  </div>
+</section>
+

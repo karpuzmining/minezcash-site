@@ -1,0 +1,159 @@
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="why-head">
+      <div>
+        <div class="eyebrow">Why mining matters</div>
+        <h2 class="display" style="margin-top:14px">Privacy is only as strong as the way you got your coins.</h2>
+      </div>
+      <p class="lead">Shielded transactions hide sender, receiver and amount. Buying ZEC on a KYC exchange can still leave a record of who acquired those coins. Mining is a way to acquire ZEC without that exchange relationship, whether you join a pool that doesn't require an account or KYC or mine solo through a solo pool or your own node. Home miners have more private options than a year ago, including address-login pools and pools that pay to shielded addresses. It is not perfectly private — hardware purchases, power bills and an IP to a pool can still identify a miner. <a href="#doesnt-hide" style="font-weight:600">What mining doesn't hide →</a> At home, the same machine can heat a room or a tank of water you'd have paid to heat anyway. <a href="{{root}}home-mining/" style="font-weight:600">Home heat reuse →</a></p>
+    </div>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F3B724" stroke-width="2"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <h3>Permissionless acquisition</h3>
+        <p>A block reward comes from the protocol, not a seller. On a pool that doesn't require an account, hardware, electricity and an address are all you need: no signup, no withdrawal approvals, no frozen accounts. On a solo pool or your own node, the whole block reward is yours when your hashrate finds a block.</p>
+      </div>
+      <div class="pillar">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F3B724" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+        <h3>Clean, shielded from issuance</h3>
+        <p>A growing set of pools pay to shielded addresses, and miners running their own node can mine straight to a shielded coinbase. If your pool only pays transparent, shield each payout promptly. Coins that are never transparent leave nothing on-chain to trace — though you may still be identifiable as a miner off-chain.</p>
+      </div>
+      <div class="pillar">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F3B724" stroke-width="2"><path d="M12 3 3 8v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div>
+        <h3>Security from many hands</h3>
+        <p>Every home miner on a smaller pool, a solo pool or their own node makes block production harder to censor. Moving hashrate away from the two or three largest pools helps everyone.</p>
+      </div>
+    </div>
+    <div class="stack">
+      <div>
+        <div class="eyebrow gold">The Zcash privacy stack</div>
+        <h3 style="margin-top:12px">Mining sits at the bottom of the stack. Everything else builds on it.</h3>
+        <p>Zero-knowledge proofs protect what you do with ZEC. Account-free pools, solo pools and running your own node protect how you got it. Without an open way in, privacy turns into a privilege someone else hands out.</p>
+      </div>
+      <div class="layers">
+        <div class="layer">Private payments &amp; memos <span>Wallets: Zodl, Zingo!, Zkool</span></div>
+        <div class="layer">Shielded pools <span>Sapling · Orchard → Ironwood</span></div>
+        <div class="layer">Zero-knowledge proofs <span>Halo 2, no trusted setup</span></div>
+        <div class="layer">Consensus &amp; issuance <span>Proof-of-work, Equihash</span></div>
+        <div class="layer base">Permissionless acquisition <span>Account-free pools · solo pools · own node</span></div>
+      </div>
+    </div>
+    <aside class="callout privacy-trail" id="doesnt-hide">
+  <h3>What mining doesn't hide</h3>
+  <p>Mining can be a more private way to acquire ZEC than buying on a KYC exchange: the coins themselves have no purchase history on the chain. That is not the same as being unidentifiable as a miner. A trail can still exist off-chain.</p>
+  <ul class="ticks">
+    <li><b>ASIC purchase records.</b> Buying a miner can leave a payment, shipping or invoice record.</li>
+    <li><b>Utility bills.</b> A large residential power bill can stand out.</li>
+    <li><b>Permits and electricians.</b> A 240&nbsp;V circuit or an electrician's permit can identify a miner at an address.</li>
+    <li><b>Your IP address.</b> The pool you connect to can see the IP your miner uses.</li>
+  </ul>
+  <p>Practical mitigations, where they fit your situation: pay for hardware privately where possible; point your miner through Tor or a VPN if the pool supports it; take payouts to a shielded address; and remember that heat, noise and a dryer-style outlet are still visible at the property. This guide is about how mining works, not a promise of perfect privacy.</p>
+</aside>
+  </div>
+</section>
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="eyebrow">How mining works</div>
+    <h2 class="display" style="margin-top:14px">Work anyone can check, rewards anyone can earn.</h2>
+    <p class="lead" style="margin-top:18px">Miners bundle pending transactions into a block and race to find an Equihash solution for it. About every 25 seconds, one miner wins: the network checks the work and the block's subsidy and part of its fees go to that miner. Total supply is capped at 21 million ZEC, and the subsidy halves about every four years.</p>
+
+    <div class="split">
+      <div class="panel">
+        <h3>What a miner does</h3>
+        <ol class="connect"><li><b>Bundle.</b> Collect pending transactions into a block template.</li><li><b>Work.</b> Hash the block with Equihash (200,9), a memory-hard proof-of-work, over and over until a solution meets the network's difficulty.</li><li><b>Announce.</b> Broadcast the block. Full nodes check every rule and accept it, or reject it.</li><li><b>Get paid.</b> The winning miner (or pool) receives the block subsidy and its share of fees.</li></ol>
+      </div>
+      <div class="panel">
+        <h3>How proof-of-work secures the network</h3>
+        <ul class="ticks"><li><b>Cost to rewrite history.</b> Changing an old block means redoing the work of every block after it, faster than the rest of the network. That gets more expensive as total hashrate grows.</li><li><b>51% risk.</b> Someone controlling a majority of hashrate could censor transactions or reverse recent ones by building a competing chain. Spreading hashrate across many miners and pools makes that harder.</li><li><b>Nodes keep miners honest.</b> Full nodes reject blocks that break the rules, so even a majority of hashrate can't mint extra coins or break shielded privacy.</li></ul>
+      </div>
+    </div>
+
+    <h3 style="font-size:1.4rem;margin-top:56px">Types of mining</h3>
+    <div class="tablewrap" id="types"><table>
+      <thead><tr><th>Type</th><th>How you're paid</th><th>Who builds the block templates</th><th>Good to know</th></tr></thead>
+      <tbody>
+        <tr><td><b>Pool</b><br><span style="font-size:.78rem;color:var(--grey)">PPS / PPLNS / TIDES-style</span></td><td>A share for the work you contribute. Steadier payouts, with the details depending on the pool's scheme.</td><td>The pool operator</td><td>Pools that don't require accounts or KYC are listed first in the directory. Some account pools have lower fees or a larger share of the network. Smaller pools help decentralization.</td></tr>
+        <tr><td><b>Solo pool</b></td><td>The whole block reward when your hashrate finds a block.</td><td>The pool operator</td><td>Usually the practical way to mine solo today. How often you find a block depends on your share of network hashrate; luck swings both ways. Examples include <a href="https://heliospool.com/" target="_blank" rel="noopener">HeliosPool</a> and <a href="https://pool.kryptex.com/zec" target="_blank" rel="noopener">Kryptex</a>; a fuller list is on <a href="https://miningpoolstats.stream/zcash" target="_blank" rel="noopener">miningpoolstats.stream/zcash</a>.</td></tr>
+        <tr><td><b>Your own node + stratum</b><br><span class="tag gold" style="margin-top:4px">Most self-sovereign</span></td><td>The whole block reward, straight to a shielded coinbase you choose.</td><td>You, with Zebra (or Zakura, in development) and a stratum bridge</td><td>Running a self-hosted node and pool is currently difficult: there aren't many ready-made solutions. MineZcash and others are working on better tooling, with no promised delivery date. A solo pool is the practical option in the meantime.</td></tr>
+      </tbody>
+    </table></div>
+    <div class="callout">Rough rule: expected blocks per day ≈ (your hashrate ÷ network hashrate) × 3,456, which is 86,400 seconds ÷ 25-second blocks. It's an average, not a promise: real results vary with luck, difficulty and uptime. The <a href="{{root}}calculator/">calculator</a> does the math for your machine.</div>
+
+    <h3 style="font-size:1.4rem;margin-top:56px">The numbers</h3>
+    <div class="how-grid">
+      <div class="fact"><h4>Algorithm</h4><div class="big">Equihash <small>(200,9)</small></div><p>A memory-hard proof-of-work. Hashrate is measured in solutions per second (Sol/s, kSol/s).</p></div>
+      <div class="fact"><h4>Block time</h4><div class="big">25 <small>sec</small></div><p>Down from 75s since NU7 (block 3,543,405, Nov 2026). Halving intervals tripled to match.</p></div>
+      <div class="fact"><h4>Block subsidy</h4><div class="big">0.5208 <small>ZEC</small></div><p>1.5625 ZEC per 75s block after the Nov 2024 halving, divided by three under NU7. About 1,800 ZEC is issued per day.</p></div>
+      <div class="fact"><h4>Supply cap</h4><div class="big">21M <small>ZEC</small></div><p>Same cap as Bitcoin. NU7 left the four-year halving schedule unchanged.</p></div>
+    </div>
+    <div class="split">
+      <div class="panel">
+        <h3>Where each block's subsidy goes</h3>
+        <p style="color:#56525c;font-size:.95rem">Under ZIP 1016 (activated with NU6.1, Nov 2025), running until the third halving:</p>
+        <div class="bar"><div style="flex:80;background:var(--ink);color:var(--gold)">80% Miners</div><div style="flex:12;background:var(--gold);color:var(--ink)">12%</div><div style="flex:8;background:var(--sand-2);color:var(--ink)">8%</div></div>
+        <div class="legend"><span><i style="background:var(--ink)"></i>Miners</span><span><i style="background:var(--gold)"></i>Coinholder-Controlled Fund</span><span><i style="background:var(--sand-2)"></i>Zcash Community Grants</span></div>
+        <p style="color:#56525c;font-size:.88rem;margin-top:16px">The Deferred Dev Fund Lockbox created by NU6 (2024) seeded the coinholder fund: 78,750 ZEC went to a 2-of-3 key-holder multisig when NU6.1 activated. An Oct 2026 draft ZIP proposes redirecting the 8% ZCG stream. It's still under discussion.</p>
+      </div>
+      <div class="panel">
+        <h3>Fees after NU7</h3>
+        <ul class="ticks">
+          <li><b>Miners keep 40%</b> of each block's transaction fees.</li>
+          <li><b>60% goes into a reserve</b> under the Network Sustainability Mechanism (ZIP 235).</li>
+          <li>The reserve will be slowly reissued through future block rewards starting at block 8,939,664 (ZIP 237), expected around 2031.</li>
+          <li>The goal is a fee-funded security budget as subsidies keep halving.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="decentral" id="decentralize">
+  <div class="wrap">
+    <div class="eyebrow">Decentralization</div>
+    <h2 class="display" style="margin-top:14px">Many small miners beat a few big pools.</h2>
+    <p class="lead" style="margin-top:16px">Zcash is only as censorship-resistant as the people who build its blocks and check its rules. Lots of little miners and nodes are better than a few centralized pools and nodes.</p>
+
+    <div class="crit">
+      <div class="c"><h4>Harder to censor</h4><p>In pool mining the operator usually decides what goes into a block. If a few pools find most blocks, a few operators decide.</p></div>
+      <div class="c"><h4>No single point of failure</h4><p>Thousands of homes can't be switched off, pressured or breached the way a handful of warehouses and pool servers can.</p></div>
+      <div class="c"><h4>Verify for yourself</h4><p>A node you run checks every block against the rules, so you don't have to trust someone else's word for the state of the chain.</p></div>
+    </div>
+
+    <div class="conc">
+      <div class="eyebrow gold">Where the hashrate is today</div>
+      <div class="bar"><div style="flex:29.3;background:#3a3940;color:#fff">ViaBTC 29%</div><div style="flex:23.4;background:#4b4a52;color:#fff">Foundry 23%</div><div style="flex:14.1;background:#5c5b63;color:#fff">F2Pool 14%</div><div style="flex:33.2;background:var(--gold);color:var(--ink)">Everyone else 33%</div></div>
+      <p>Three pools report about two-thirds of Zcash's pool hashrate (snapshot, equihash.com, Nov 25 2026). If your numbers work just as well on a smaller account-free pool, a solo pool or your own node, point your machines there. Home miners using the electricity they already spend on heat, spread across thousands of homes, are how hashrate gets wide. <a href="{{root}}home-mining/" style="color:var(--gold);font-weight:600">Home mining →</a></p>
+    </div>
+
+    <h3 style="font-size:1.4rem;margin-top:56px">Who gets a say?</h3>
+    <p class="lead" style="margin-top:12px">Voting in Zcash happens in ZEC, by coinholders. We looked at the sources, and here's what they support.</p>
+    <div class="split">
+      <div class="panel">
+        <span class="tag gold">Coinholders</span>
+        <h3>ZEC holders vote on funding</h3>
+        <p>Under ZIP 1016, activated with NU6.1 in November 2025, 12% of each block's subsidy goes to a Coinholder-Controlled Fund and 8% to Zcash Community Grants. ZEC holders vote on grants from that fund, weighted by ZEC: a proposal needs at least 420,000 ZEC voted and a simple majority. The three key-holder organizations that hold the multisig can veto only in narrow cases, and they can't override a rejection. The 2025 funding model came out of several polls, including a coinholder poll, in which the Community and Coinholder model was the favorite.</p>
+      </div>
+      <div class="panel">
+        <span class="tag">Nodes and miners</span>
+        <h3>No formal vote, but real choices</h3>
+        <p>Those coinholder votes decide funding. They don't change consensus rules or activate upgrades. Protocol changes follow the ZIP process and take effect when the network adopts them, and ZIP 1016 itself notes that nothing forces node developers to implement a proposal and that it can't affect node operators' autonomy to run, or not run, any software. In practice, <b>node operators choose which software and upgrades they run</b>, and <b>miners choose which pools build their blocks</b>. Mining or running a node doesn't by itself give a vote in those polls, though anyone who holds ZEC can take part.</p>
+        <p style="margin-top:10px">Miners can also be heard: in late November 2026 a pilot let miners and pools record a non-binding position on NU7.1 questions by putting a ballot in the blocks they mine.</p>
+      </div>
+    </div>
+    <p class="tnote">Sources: <a href="https://zips.z.cash/zip-1016" target="_blank" rel="noopener">ZIP 1016: Community and Coinholder Funding Model</a> · <a href="https://z.cash/upgrade/nu6-1/" target="_blank" rel="noopener">NU6.1 upgrade page</a> · <a href="https://forum.zcashcommunity.com/t/may-2025-polling-results-megathread/51152" target="_blank" rel="noopener">May 2025 polling results (community forum)</a> · <a href="https://shieldedlabs.net/zcash-coinholders-approve-retroactive-grants-program/" target="_blank" rel="noopener">Sept 2025 coinholder vote results</a> · <a href="https://zfnd.org/miners-have-your-say-on-nu7-1/" target="_blank" rel="noopener">Miners' on-chain NU7.1 poll (pilot)</a> · <a href="https://zeczcash.com/blog/zcash-coinholder-voting" target="_blank" rel="noopener">Coinholder voting explainer (third party)</a>. Governance details change, so check the sources before you rely on them. MineZcash doesn't take a side in any proposal.</p>
+  </div>
+</section>
+
+<section class="future" id="future">
+  <div class="wrap">
+    <div class="eyebrow">The road ahead</div>
+    <h2 class="display" style="margin-top:14px">What's changing for miners</h2>
+    <p class="lead" style="margin-top:14px">Zcash ships network upgrades regularly. Here's where things stand, presented neutrally. Follow the ZIPs and the community forum for the latest.</p>
+    <div class="future-grid">
+      <div class="future-card"><span class="tag green">Live · Nov 2026</span><h3>NU7: 25-second blocks</h3><p>Blocks are three times faster and the per-block subsidy is a third of what it was, so daily issuance is unchanged. NU7 also brought the Network Sustainability Mechanism (60% of fees into a reserve, 40% to miners) and per-pool shielded action limits. Miners and pools had to upgrade nodes (e.g. Zebra 7.0.0).</p></div>
+      <div class="future-card"><span class="tag green">Live · 2026</span><h3>NU6.3: the Ironwood pool</h3><p>Ironwood is a new Orchard-protocol shielded pool with quantum recoverability. The old Orchard pool can only be spent from, and coinbase can no longer create Orchard outputs. Pools that pay shielded coinbase now target Ironwood, and wallets have to be Ironwood-ready.</p></div>
+      <div class="future-card"><span class="tag gold">Proposed · not activated</span><h3>Crosslink: hybrid PoW/PoS</h3><p>Shielded Labs is developing Crosslink, a hybrid design that keeps proof-of-work block production and adds a proof-of-stake finality layer. It's in incentivized feature-net testing. Mainnet activation and any change to the reward split depend on community and coinholder consensus. Supporters point to faster finality and staking yield for holders. Others want PoW's permissionless issuance kept intact. Both views are worth reading.</p></div>
+    </div>
+  </div>
+</section>
+
